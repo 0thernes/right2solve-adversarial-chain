@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "right2solve-adversarial-chain"
+version = "1.0.0"
+description = "Zero-Mathlib six-kernel Lean 4.35.0 formal refutations, continuum bounds, and live 2026-12-07 Left to Solve errata"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Alexander Stephen Donahue", email = "0_0@0thernes.art" }
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true

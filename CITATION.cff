@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these formal proofs, polyglot oracles, errata reports, or research monograph, please cite this artifact."
+type: software
+title: "right2solve-adversarial-chain: Zero-Mathlib Six-Kernel Formal Refutations, Continuum Bounds, and Live Governance Errata for Left to Solve"
+version: 1.0.0
+date-released: "2026-12-07"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/0thernes/right2solve-adversarial-chain"
+url: "https://0thernes.art"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    email: "0_0@0thernes.art"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+keywords:
+  - lean4
+  - formal-verification
+  - errata
+  - murakami-yano
+  - q-bottcher-wenzel
+  - quantum-orthogonal-representations
+  - stabilizer-purity
+  - lefttosolve
+  - right2solve

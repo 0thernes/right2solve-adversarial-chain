@@ -1,0 +1,62 @@
+'Right2SolveChain.Core.poly_eq_of_norm' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Core.int_sq_nonneg' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Core.int_sq_pos_of_ne_zero' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link1.murakami_yano_universal_syzygy' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link1.lts_duality_transposition_witness' does not depend on any axioms
+'Right2SolveChain.Link1.s6_orbit_classification' depends on axioms: [propext]
+'Right2SolveChain.Link1.codim2_infinity_collapse' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link1.codim2_zero_collapse' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link1.nondegenerate_double_root_witness' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link1.repaired_nonzero_double_root_iff' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.matAContinuum_traceless' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_parametric_excess_identity' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.denomQBW_pos' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_continuum_exact_excess' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_continuum_refutation_all_q' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_q2_concrete_witness' depends on axioms: [propext]
+'Right2SolveChain.Link2.qbw_dim2_exact_sos_identity' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_dim2_universal_bound' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_rank1_symmetric_universal_bound' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link2.qbw_rank1_nilpotent_universal_bound' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link3.u3_zero_diag_monomial_rigidity' depends on axioms: [propext]
+'Right2SolveChain.Link3.u3_strict_rep_forbids_p4' depends on axioms: [propext]
+'Right2SolveChain.Link3.u3_complete_kpartite_classification' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link3.s4_p4_and_p8_realizable' depends on axioms: [propext]
+'Right2SolveChain.Link3.s4DerMask_sound' depends on axioms: [propext]
+'Right2SolveChain.Link3.s4_derangement_classes' does not depend on any axioms
+'Right2SolveChain.Link3.s4_exact_path_census_and_p9_impossibility' depends on axioms: [propext]
+'Right2SolveChain.Link3.one_way_u2_p4_witness' does not depend on any axioms
+'Right2SolveChain.Link4.mo288872_minor_poset_separation' depends on axioms: [propext]
+'Right2SolveChain.Link4.mo288872_isolated_entry_13_antichain' depends on axioms: [propext]
+'Right2SolveChain.Link4.alltop_two_ququint_hessian_nondegenerate' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link4.degenerate_variant_has_8_null_displacements' does not depend on any axioms
+'Right2SolveChain.Link4.two_ququint_purity_exact_arithmetic' does not depend on any axioms
+'Right2SolveChain.Link4.three_qubit_stabilizer_invariants' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link5.buggy_blocks_young_objection' depends on axioms: [propext]
+'Right2SolveChain.Link5.buggy_blocks_young_maintainer' depends on axioms: [propext]
+'Right2SolveChain.Link5.fixed_matches_spec' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link5.fixed_agrees_on_mature_accounts' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link5.lts_snapshot_2026_12_07_conservation' does not depend on any axioms
+'Right2SolveChain.NonVacuity.link3_star_domain_nonvacuous' depends on axioms: [propext]
+'Right2SolveChain.NonVacuity.link1_repaired_double_root_inhabited' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.NonVacuity.link2_continuum_witness_inhabited_at_q_half_and_neg2' depends on axioms: [propext,
+ Quot.sound]
+'Right2SolveChain.NonVacuity.link5_right2solve_day1_witness' does not depend on any axioms
+'Right2SolveChain.AdversarialTests.adv_link1_degenerate_infty_has_no_double_root' depends on axioms: [propext,
+ Quot.sound]
+'Right2SolveChain.AdversarialTests.adv_link1_degenerate_zero_has_no_double_root' depends on axioms: [propext,
+ Quot.sound]
+'Right2SolveChain.AdversarialTests.adv_link2_q0_and_q1_vanish_exactly' depends on axioms: [propext]
+'Right2SolveChain.AdversarialTests.adv_link2_rank1_negative_q_sharp' depends on axioms: [propext]
+'Right2SolveChain.AdversarialTests.adv_link3_p3_strict_u3_exists' depends on axioms: [propext]
+'Right2SolveChain.AdversarialTests.adv_link5_day59_vs_day60_cliff' does not depend on any axioms
+'Solution.link1_syzygy_and_codim2' depends on axioms: [propext, Quot.sound]
+'Solution.link2_qbw_complete_dichotomy' depends on axioms: [propext, Quot.sound]
+'Solution.link3_u3_rigidity_and_s4_ceiling' depends on axioms: [propext]
+'Solution.link4_minor_poset_and_quantum_bridge' depends on axioms: [propext, Quot.sound]
+'Solution.link5_governance_soundness' depends on axioms: [propext, Quot.sound]
+'Palomar.main_link1_murakami_yano_duality_and_degeneracy' depends on axioms: [propext, Quot.sound]
+'Palomar.main_link2_qbw_continuum_and_sharp_bounds' depends on axioms: [propext, Quot.sound]
+'Palomar.main_link3_u3_monomial_rigidity_and_d4_transition' depends on axioms: [propext]
+'Palomar.main_link4_minor_poset_and_stabilizer_geometry' depends on axioms: [propext, Quot.sound]
+'Palomar.main_link5_proposal_vote_soundness' depends on axioms: [propext, Quot.sound]

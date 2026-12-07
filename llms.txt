@@ -1,0 +1,16 @@
+# right2solve-adversarial-chain
+> Author: Alexander Stephen Donahue (ORCID: 0009-0006-8168-9648, Independent Researcher, Spokane, WA, USA, 0_0@0thernes.art)
+> License: Apache-2.0 (code) / CC-BY-4.0 (monograph, docs, datasets)
+
+Zero-overlap, five-link formal mathematics and forensic errata suite targeting lefttosolve.com, wiki.lefttosolve.com, and github.com/lefttosolve2/open-math-agents (snapshot 2026-12-07).
+
+## Key Files
+- [AGENTS.md](AGENTS.md): Canonical build rules (R1-R8) and verification invariants
+- [CLAIMS.md](CLAIMS.md): Claim-to-evidence ledger with falsification criteria
+- [LIMITATIONS.md](LIMITATIONS.md): Explicit non-claims and trust-base boundaries
+- [REPLICATION.md](REPLICATION.md): Step-by-step clean-room reproduction protocol
+- [docs/RIGHT2SOLVE_LTS_ONBOARDING_AND_SPOILER_PLAYBOOK.md](docs/RIGHT2SOLVE_LTS_ONBOARDING_AND_SPOILER_PLAYBOOK.md): Account setup & LTS governance mechanics
+- [docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md](docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md): Hash-verified standards audit & 11-thread non-overlap matrix
+- [docs/MASTER_ARCHITECTURAL_PROMPT_V3.md](docs/MASTER_ARCHITECTURAL_PROMPT_V3.md): Master Architectural Prompt v3.0 & 11-thread retrofit prompt
+- [paper/main.tex](paper/main.tex): Publication-grade AMS-LaTeX monograph
+- [CITATION.cff](CITATION.cff): Machine-readable citation metadata

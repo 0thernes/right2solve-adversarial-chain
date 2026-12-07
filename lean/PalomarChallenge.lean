@@ -1,0 +1,69 @@
+/-
+SPDX-License-Identifier: Apache-2.0
+Copyright (c) 2026 Alexander Stephen Donahue
+
+Palomar Challenge interface (intentional `sorry` targets ONLY; excluded from `defaultTargets`).
+-/
+import Right2SolveChain
+
+namespace Palomar
+
+open Right2SolveChain.Core
+open Right2SolveChain.Link1
+open Right2SolveChain.Link2
+open Right2SolveChain.Link3
+open Right2SolveChain.Link4
+open Right2SolveChain.Link5
+
+theorem main_link1_murakami_yano_duality_and_degeneracy :
+    (∀ a b c d e f : Int, myDisc a b c d e f = gramDetCleared a b c d e f) ∧
+    (∀ c3 c2 c1 : Int, HasNonzeroDoubleRootQ c3 c2 c1 ↔
+      c2 * c2 - 4 * c3 * c1 = 0 ∧ ((c3 ≠ 0 ∧ c1 ≠ 0) ∨ (c3 = 0 ∧ c2 = 0 ∧ c1 = 0))) := by
+  sorry
+
+theorem main_link2_qbw_continuum_and_sharp_bounds :
+    (∀ p r : Int, r ≠ 0 → p ≠ 0 → p ≠ r →
+      mat3Tr (matAContinuum p r) = 0 ∧
+      (r * r + p * p) * mat3FrobSq (matAContinuum p r) * mat3FrobSq (matBContinuum p r) <
+        mat3FrobSq (mat3QComm p r (matAContinuum p r) (matBContinuum p r))) ∧
+    (∀ A : Mat3, ∀ u : Fin 3 → Int, ∀ p r : Int, 0 ≤ p * r →
+      mat3FrobSq (mat3QComm p r A (rank1Mat3 u u)) ≤
+        (r * r + p * p) * mat3FrobSq A * mat3FrobSq (rank1Mat3 u u)) ∧
+    (∀ A : Mat3, ∀ p r : Int,
+      let E01 : Mat3 := fun i j => if i.val = 0 ∧ j.val = 1 then 1 else 0
+      mat3FrobSq (mat3QComm p r A E01) ≤ (r * r + p * p) * mat3FrobSq A * mat3FrobSq E01) := by
+  sorry
+
+theorem main_link3_u3_monomial_rigidity_and_d4_transition :
+    (∀ {α : Type} (D : StarDomain α) (U : Fin 3 → Fin 3 → α),
+      isUnitary3 D U → ZeroDiag3 D U → IsPos3Cycle D U ∨ IsNeg3Cycle D U) ∧
+    (¬ ∃ f : Fin 4 → Fin 3,
+      ∀ i j : Fin 4, (i.val + 1 = j.val ∨ j.val + 1 = i.val) ↔ f i ≠ f j) ∧
+    isStrictPathS4 p8WitnessS4 = true ∧
+    countPathsBitmask 7 7 (16777215 - s4DerMask 0) = 0 ∧
+    countPathsBitmask 7 9 (16777215 - s4DerMask 0) = 0 := by
+  sorry
+
+theorem main_link4_minor_poset_and_stabilizer_geometry :
+    (∀ u1 u2 y1 y2 : Fin 5,
+      (u1.val ≠ 0 ∨ u2.val ≠ 0) → (y1.val ≠ 0 ∨ y2.val ≠ 0) →
+      ∃ x1 x2 : Fin 5, bilinearDiffAlltop u1 u2 x1 x2 y1 y2 ≠ 0) ∧
+    stabCount 3 = 1080 ∧
+    (625 + 600) * 625 = 25 * 625 * 49 := by
+  sorry
+
+theorem main_link5_proposal_vote_soundness :
+    (∀ days : Nat, days < MIN_ACCOUNT_DAYS →
+      let v : VoterProfile :=
+        { isUser := true, isTrusted := false, accountDays := days,
+          isMaintainer := false, hasMerged := true, mergedDays := 1, firstMergeDays := 0 }
+      qualifiesBuggy v false = false ∧ qualifiesSpec v false = true) ∧
+    (∀ days : Nat, days < MIN_ACCOUNT_DAYS → ∀ strict : Bool,
+      let v : VoterProfile :=
+        { isUser := true, isTrusted := false, accountDays := days,
+          isMaintainer := true, hasMerged := false, mergedDays := 0, firstMergeDays := 0 }
+      qualifiesBuggy v strict = false ∧ qualifiesSpec v strict = true) ∧
+    (∀ v : VoterProfile, ∀ strict : Bool, qualifiesFixed v strict = qualifiesSpec v strict) := by
+  sorry
+
+end Palomar

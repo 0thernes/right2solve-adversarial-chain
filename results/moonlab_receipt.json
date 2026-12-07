@@ -1,0 +1,47 @@
+{
+  "engine": "Tsotchke Moonlab WASM (MIT, pinned SHA-256)",
+  "epistemic_label": "numerical_approximation",
+  "pinned_sha256": {
+    "moonlab.js": "40d9ba95c0de395c43dbeaf4ee88e44f48abd4020d0cbe0bbd42aff9074e528a",
+    "moonlab.wasm": "96eadbd927e77dbb6d2d6155c43f6440a8030a226b91c5b17d90ff890cfd0950"
+  },
+  "link3_strict_u4_p4_replay": {
+    "observed_adjacency_matrix": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "max_edge_diag_overlap_error": 0,
+    "exact_p4_match": true
+  },
+  "link4_three_qubit_stabilizer_replay": {
+    "ghz3_purity": 1,
+    "ghz3_hs_dist_sq_from_I8_over_8": 0.875,
+    "cluster3_hs_dist_sq_from_I8_over_8": 0.875,
+    "depolarized_critical_visibility_sqrt_1_over_105": 0.097590007294853,
+    "purity_at_critical_visibility": 0.133333333333333,
+    "target_threshold_2_over_15": 0.133333333333333
+  },
+  "status": "PASS"
+}

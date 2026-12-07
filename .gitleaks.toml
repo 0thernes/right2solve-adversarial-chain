@@ -1,0 +1,14 @@
+title = "right2solve-adversarial-chain gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowlist verified SHA-256 checksum manifests and pinned commit hashes"
+paths = [
+  '''CHECKSUMS\.sha256''',
+  '''MANIFEST\.sha256''',
+  '''data/MANIFEST\.sha256''',
+  '''results/.*\.json''',
+  '''data/.*\.json''',
+]

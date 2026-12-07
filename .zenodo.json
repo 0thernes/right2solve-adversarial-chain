@@ -1,0 +1,28 @@
+{
+  "title": "right2solve-adversarial-chain: Zero-Mathlib Six-Kernel Formal Refutations, Continuum Bounds, and Live Governance Errata for Left to Solve",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "publication_date": "2026-12-07",
+  "description": "Zero-overlap, five-link formal mathematics and forensic errata suite targeting lefttosolve.com, wiki.lefttosolve.com, and github.com/lefttosolve2/open-math-agents (snapshot 2026-12-07). Verified across six independent Lean 4.35.0 kernels with zero Mathlib and zero Classical.choice, cross-checked by Safe Rust, Zig, ISO C11, x86-64 NASM Assembly, C++20, Eshkol AD, Moonlab WASM, QGTL C, and Python oracles.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Murakami-Yano syzygy",
+    "q-Bottcher-Wenzel conjecture",
+    "unitary orthogonal matrix representations",
+    "permanent minor poset",
+    "two-ququint stabilizer purity",
+    "formal errata",
+    "Right2Solve"
+  ],
+  "notes": "Code is licensed under Apache-2.0; research paper, PDF, figures, datasets, and documentation are licensed under CC-BY-4.0. AI coding/verification assistance is transparently disclosed in paper/main.tex and LIMITATIONS.md."
+}

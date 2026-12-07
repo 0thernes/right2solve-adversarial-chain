@@ -1,0 +1,24 @@
+{
+  "engine": "Tsotchke QGTL (differential_geometry.c, MIT)",
+  "epistemic_label": "numerical_approximation",
+  "link3_u4_columns_cp3": {
+    "pairs_verified": 6,
+    "exact_geodesic_rad": 1.570796326794897,
+    "max_abs_error": 0.0
+  },
+  "link4_3qubit_stabilizer_cp7": {
+    "d_000_ghz_rad": 0.785398163397448,
+    "err_000_ghz": 0.0,
+    "d_000_ppp_rad": 1.209429202888189,
+    "err_000_ppp": 0.0,
+    "d_ghz_ppp_rad": 1.047197551196598,
+    "err_ghz_ppp": 2.22e-16
+  },
+  "cp7_geodesic_metric": {
+    "points_sampled": 21,
+    "g_tt_mean": 0.249999997896,
+    "g_tt_exact": 0.25,
+    "max_abs_error": 6.862e-09
+  },
+  "status": "PASS"
+}

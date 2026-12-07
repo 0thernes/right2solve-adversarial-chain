@@ -1,0 +1,127 @@
+{
+  "bib_file": "paper/references.bib",
+  "total_entries": 10,
+  "verified_dois": 9,
+  "failed_dois": 0,
+  "entries": [
+    {
+      "key": "MurakamiYano2005",
+      "doi": "10.4310/CAG.2005.v13.n2.a5",
+      "http_status": 200,
+      "crossref_title": "On the Volume of a Hyberbolic and Spherical Tertrahedron",
+      "crossref_authors_head": [
+        "Murakami",
+        "Yano"
+      ],
+      "crossref_year": 2005,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "BottcherWenzel2008",
+      "doi": "10.1016/j.laa.2008.05.020",
+      "http_status": 200,
+      "crossref_title": "The Frobenius norm and the commutator",
+      "crossref_authors_head": [
+        "Böttcher",
+        "Wenzel"
+      ],
+      "crossref_year": 2008,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Chruscinski2022",
+      "doi": "10.1016/j.laa.2022.03.021",
+      "http_status": 200,
+      "crossref_title": "Bounding the Frobenius norm of a q-deformed commutator",
+      "crossref_authors_head": [
+        "Chruściński",
+        "Kimura",
+        "Ohno",
+        "Singal"
+      ],
+      "crossref_year": 2022,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Cameron2007",
+      "doi": "10.37236/999",
+      "http_status": 200,
+      "crossref_title": "On the Quantum Chromatic Number of a Graph",
+      "crossref_authors_head": [
+        "Cameron",
+        "Montanaro",
+        "Newman",
+        "Severini"
+      ],
+      "crossref_year": 2007,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Hough2015",
+      "doi": "10.4007/annals.2015.181.1.6",
+      "http_status": 200,
+      "crossref_title": "Solution of the minimum modulus problem for covering systems",
+      "crossref_authors_head": [
+        "Hough"
+      ],
+      "crossref_year": 2015,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Balister2022",
+      "doi": "10.1007/s00222-021-01087-5",
+      "http_status": 200,
+      "crossref_title": "On the Erdős covering problem: the density of the uncovered set",
+      "crossref_authors_head": [
+        "Balister",
+        "Bollobás",
+        "Morris",
+        "Sahasrabudhe"
+      ],
+      "crossref_year": 2022,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Leone2022",
+      "doi": "10.1103/PhysRevLett.128.050402",
+      "http_status": 200,
+      "crossref_title": "Stabilizer Rényi Entropy",
+      "crossref_authors_head": [
+        "Leone",
+        "Oliviero",
+        "Hamma"
+      ],
+      "crossref_year": 2022,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Gross2006",
+      "doi": "10.1063/1.2393152",
+      "http_status": 200,
+      "crossref_title": "Hudson’s theorem for finite-dimensional quantum systems",
+      "crossref_authors_head": [
+        "Gross"
+      ],
+      "crossref_year": 2006,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "deMouraUllrich2021",
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "http_status": 200,
+      "crossref_title": "The Lean 4 Theorem Prover and Programming Language",
+      "crossref_authors_head": [
+        "Moura",
+        "Ullrich"
+      ],
+      "crossref_year": 2021,
+      "status": "VERIFIED"
+    },
+    {
+      "key": "Liu2025MagicPurity",
+      "doi": null,
+      "status": "NO_DOI_ARXIV_OR_PREPRINT"
+    }
+  ],
+  "status": "PASS"
+}

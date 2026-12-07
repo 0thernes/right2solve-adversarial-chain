@@ -1,0 +1,7 @@
+---
+description: Build Standard v1.2.0 and formal-verification invariants for right2solve-adversarial-chain
+globs: "**/*"
+alwaysApply: true
+---
+
+Follow `AGENTS.md` as the canonical instruction source. Enforce Rules R1-R8 (zero commit/push friction, strictly informational CI, no fabricated outputs, 10-class Rule R7 audit taxonomy) and zero-Mathlib / zero-Classical.choice / 6-kernel Lean 4.35.0 verification.

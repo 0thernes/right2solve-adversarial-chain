@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "right2solve_adversarial_chain",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

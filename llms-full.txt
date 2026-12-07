@@ -1,0 +1,26 @@
+# right2solve-adversarial-chain (Full LLM Context)
+
+- **Title:** Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds, Unitary Rigidity Transitions, and Live Governance Errata for Left to Solve
+- **Author:** Alexander Stephen Donahue (`Independent Researcher, Spokane, WA, USA`, ORCID `https://orcid.org/0009-0006-8168-9648`, `0_0@0thernes.art`)
+- **Version:** `1.0.0` (2026-12-07)
+- **Dual License:** `Apache-2.0` (source code, Lean proofs, oracles, scripts, patches) and `CC-BY-4.0` (paper, figures, datasets, outreach, docs).
+- **Non-Overlap Guarantee:** Zero overlap with all 11 prior workspace builds (`mo-107437`, `mo-298064`, `mo-217457`, `mo-331165`, `opg-order-invariant-queries`, `wpc-hilbert-twelfth-problem`, `wpc-final-state-conjecture`, `wp-manin-conjecture`, `wp-bost-conjecture`, `wp-holyhedron`, `mo-172723`, `mo-237999`, `mo-474314`, `Erdos142`, `AgohGiuga`, `Skewes`, `AllenSwenberg`).
+
+## Five Linked Results
+1. **Link 1 (`mo-326021`, PR #58547, OR:confirmed):** Exposes the `c <-> f` vertex-star vs face-consistent Gram matrix swap vs Murakami-Yano (`arXiv:math/0402087`), proves the universal cleared syzygy `c2^2 - 4*c3*c1 = 16*(abcdef)^2 * det(G_MY)`, classifies all `24 / 720` valid `S_6` edge-labelings, and proves codimension-2 degeneracy refutations even after repairing `c <-> f` (`(-1,-1,1,2,2,5/4)` escapes to infinity; `(-1,-1,1,1/2,1/2,4/5)` collapses to 0), plus repaired exact equivalence.
+2. **Link 2 (`arxiv-2202.11520`, PR #35899, OR:confirmed):** Upgrades LTS's single-point `q = 2` refutation of Chruscinski-Kimura-Ohno-Singal (LAA 646, 2022) to a complete continuum refutation for ALL real `q != 0, 1` via exact polynomial excess `4*s*q*(1-q) - s^2*(q^2+2)*(5*q^2+2*q+5)`, attains `4*q^2*(1-q)^2 / ((q^2+2)*(5*q^2+2*q+5)) > 0`, proves universal validity for rank-1 `B` and `n = 2` trace-orthogonality, and supplies an ~80%-shorter `[shorten]` proof.
+3. **Link 3 (`mo-45330`, PR #74814, OR:confirmed):** Proves universal `U(3)` zero-diagonal monomial 3-cycle derangement rigidity over any star integral domain, completely classifies all strict `U(3)`-representable finite graphs (complete `k`-partite components, `k <= 3`), and proves the sharp `d = 3 -> d = 4` phase transition (`168` strict `S_4` representations of `P_4`, exact `S_4` path ceiling `P_8` realizable and `P_9` impossible).
+4. **Link 4 (`mo-288872`, PR #42467 + LTS `/api/physics`):** Proves permanent-vs-determinantal minor poset separation across `F_3` (`[1,12,12,3]` vs `[1,12,6,0]`, 13-element antichain) and `Q` (`[1,12,18,4]` vs `[1,12,11,2]`), plus exact two-ququint cubic-norm Alltop stabilizer purity `49/625` via mod-5 Hessian non-degeneracy `det(H_u) = 2(u1^2 - 2*u2^2) != 0` and 3-qubit stabilizer cardinality `1080` & purity-inradius equivalence `2/15 <-> 1/120`.
+5. **Link 5 (`proposal_vote.py:159` + 2026-12-07 Governance Audit):** Proves both ordering defects in `tools/proposal_vote.py:159` (60-day gate blocks maintainers and `/object` voters), supplies an upstream patch, and documents 8 unreviewed `PENDING` solves citing published literature in their own proof headers.
+
+## Preferred BibTeX
+```bibtex
+@misc{Donahue2026Right2SolveChain,
+  author       = {Donahue, Alexander Stephen},
+  title        = {Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds, Unitary Rigidity Transitions, and Live Governance Errata for Left to Solve},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Independent Research Monograph and Verified Formal Artifact, v1.0.0},
+  note         = {ORCID: 0009-0006-8168-9648; Code: Apache-2.0; Monograph: CC-BY-4.0}
+}
+```

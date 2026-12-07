@@ -1,0 +1,318 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage[hidelinks,
+  pdftitle={Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds, Unitary Rigidity Transitions, and Live Governance Errata for Left to Solve},
+  pdfauthor={Alexander Stephen Donahue (ORCID: 0009-0006-8168-9648)},
+  pdfsubject={Formal Verification, Lean 4, Matrix Inequalities, Unitary Representations, Stabilizer Purity, Errata},
+  pdfkeywords={Lean 4, Murakami-Yano, q-Bottcher-Wenzel, unitary orthogonal representations, permanent minor poset, two-ququint stabilizer purity, Left to Solve, Right2Solve}
+]{hyperref}
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\do\/\do-\do_\do.\do:\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9\do a\do b\do c\do d\do e\do f}
+\makeatother
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\emergencystretch=1.5em
+\setlength{\headheight}{14pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize A.\ S.\ Donahue --- Right2Solve Adversarial Errata Chain (v1.0.0)}
+\fancyhead[R]{\footnotesize\thepage}
+\fancyfoot[C]{\footnotesize Alexander Stephen Donahue $\cdot$ Independent Researcher, Spokane, WA, USA $\cdot$ ORCID \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648} $\cdot$ CC BY 4.0}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+
+\title{\bfseries Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds,\\
+Unitary Rigidity Transitions, and Live Governance Errata\\
+for Left to Solve}
+
+\author{Alexander Stephen Donahue\\
+\small Independent Researcher, Spokane, WA, USA\\
+\small ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648} $\cdot$ \texttt{0\_0@0thernes.art} $\cdot$ \url{https://0thernes.art}}
+
+\date{December 7, 2026 (Artifact v1.0.0)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a zero-overlap, five-link formal mathematics and forensic errata study targeting \code{lefttosolve.com}, \code{wiki.lefttosolve.com}, and \code{github.com/lefttosolve2/open-math-agents} (pinned commit \code{dc3db4bb831e248f19e130880253a390397d73d1}, December~7, 2026). All five links are unified by exact matrix-invariant degeneracy, bilinear non-degeneracy, and formal soundness obstructions, and every mathematical theorem is mechanized in Lean~4.35.0 with \textbf{zero Mathlib} and \textbf{zero \code{Classical.choice}}, verified across six independent local Lean kernels (\code{lean}, \code{leanchecker --fresh}, \code{leanchecker-paranoid --fresh}, \code{nanoda_bin}, \code{con-leche --verified}, and \code{con-ron --verified}) plus six polyglot computational oracles (Safe Rust, Zig, ISO~C11 + hand-written x86-64 NASM Assembly, C++20 \code{constexpr}, Eshkol native automatic differentiation, and Python) sharing exact FNV-1a64 digest parity (\code{0xe555d9d202f05412}).
+First, for \code{mo-326021} (PR~\#58547, marked \code{confirmed}), we prove the universal Murakami--Yano syzygy $c_2^2 - 4c_3c_1 = 16(abcdef)^2\det(G_{\mathrm{MY}})$, classify the exact $24/720$ valid tetrahedral edge-labelings in $S_6$ (exposing the $c \leftrightarrow f$ face--star swap in MO-326021 and LTS), and prove that even after repairing $c \leftrightarrow f$ a codimension-2 degeneracy locus breaks the naive double-root equivalence.
+Second, for \code{arxiv-2202.11520} (PR~\#35899), we upgrade LTS's single-point $q=2$ refutation of Conjecture~1 of Chru\'sci\'nski--Kimura--Ohno--Singal (\emph{Linear Algebra Appl.}~646, 2022) to an analytic continuum refutation covering \emph{every} real $q \in \R \setminus \{0,1\}$, prove a new 5-square sum-of-squares identity establishing the $n=2$ bound for all real $q \in \R$ (extending Theorem~2.1 to $q \le 0$), and prove sharpness of $\rank(B) \ge 2$ via universal rank-1 symmetric and nilpotent bounds.
+Third, for \code{mo-45330} (PR~\#74814), we prove $U(3)$ zero-diagonal monomial 3-cycle rigidity over arbitrary star integral domains, completely classify strictly $U(3)$-representable graphs (complete $k$-partite components, $k \le 3$), and prove a sharp $d=3 \to d=4$ transition in $S_4 \subset O(4) \subset U(4)$ ($168$ strict representations of $P_4$, exact path ceiling $P_8$ realizable and $P_9$ impossible).
+Fourth, for \code{mo-288872} (PR~\#42467) and LTS's \code{/api/physics} quantum suite, we establish permanent-vs-determinantal minor poset separation across $\F_3$ and $\Q$, prove exact stabilizer purity $P(\psi)=49/625$ for the entangled two-ququint cubic-norm Alltop phase via mod-5 Hessian non-degeneracy, and verify the three-qubit stabilizer cardinality $|\mathcal{S}_3|=1080$ and purity-inradius equivalence $2/15 \leftrightarrow 1/120$.
+Fifth, we formally prove two ordering defects at \code{tools/proposal_vote.py:159} (blocking young-account maintainers and \code{/object} voters), provide a verified patch, and document eight unreviewed \code{PENDING} solves citing published proofs in their own headers.
+\end{abstract}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\footnotesize
+\textbf{How to Cite \& Licensing:} Donahue, A.\ S.\ (2026). \emph{Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds, Unitary Rigidity Transitions, and Live Governance Errata for Left to Solve}, v1.0.0. Independent Research Monograph, ORCID \texttt{0009-0006-8168-9648}. Code/Lean/Oracles/Patches: \textbf{Apache-2.0} (retain \texttt{NOTICE}); Manuscript/Figures/Data: \textbf{CC BY 4.0}. Explicit non-claims: $0/2{,}000$ grand open conjectures retired; open global lower bounds in \texttt{/api/physics} remain open (Section~\ref{sec:limitations}).
+}}
+
+\section{Introduction and Epistemic Architecture}
+\label{sec:intro}
+
+Automated formalization platforms such as Left to Solve (\code{lefttosolve.com}, \code{wiki.lefttosolve.com}, and \code{lefttosolve2/open-math-agents}) now merge tens of thousands of machine-generated Lean~4 proofs~\cite{deMouraUllrich2021}. On December~7, 2026 (HEAD \code{dc3db4bb831e248f19e130880253a390397d73d1}, wiki commit \code{5886597c3ec493562a608525c26f00d906f75936}), the live platform reports $62{,}715$ cataloged problems, $48{,}289$ merged solves ($43{,}868$ proofs and $4{,}421$ disproofs), $1{,}169{,}768$ indexed Lean declarations, $38$ open physics problems, and $9{,}835$ maintainer-reviewed entries ($3{,}099$ \code{confirmed}, $2{,}167$ \code{flagged}, $4{,}569$ \code{known}).
+Yet high-throughput Lean acceptance guarantees only that a proof inhabits its \emph{formalized} type; it guarantees neither statement fidelity to the mathematical literature, nor sharpness of the resulting counterexamples, nor absence of governance defects in the review pipeline.
+
+To avoid duplicating prior audits, every mathematical target in this monograph is strictly disjoint from our twelve earlier repositories. We organize our results across four explicit epistemic tiers:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Tier 1 (Formal Core):} 59 audited theorems in zero-Mathlib, zero-\code{Classical.choice} Lean~4.35.0, checked independently by all six local kernels (\code{lean}, \code{leanchecker --fresh}, \code{leanchecker-paranoid --fresh}, \code{nanoda_bin}, \code{con-leche --verified}, \code{con-ron --verified}), Palomar signature parity, and a live negative tamper test.
+  \item \textbf{Tier 2 (Exact Polyglot Oracles):} Independent exact computations in Safe Rust (with \texttt{\#![forbid(\allowbreak unsafe\_code)]}), Zig, ISO~C11 with hand-written x86-64 NASM Assembly, C++20 (\code{constexpr} compile-time assertions), Eshkol compiler-primitive automatic differentiation, and Python, verified to exact bit-for-bit FNV-1a64 digest parity (\code{0xe555d9d202f05412}).
+  \item \textbf{Tier 3 (Quantum Simulation \& Classical PRNG Controls):} IEEE-754 float64 replays in Tsotchke Moonlab WASM and QGTL C (\code{numerical_approximation}), plus a pre-registered 64-batch paired control comparing the Tsotchke \code{quantum_rng} deterministic integer mixer against \code{xorshift64*} (\code{classical_prng_control_not_quantum_hardware}), kept strictly outside the formal trust base.
+  \item \textbf{Tier 4 (Commit-Pinned Forensic Snapshots):} Live December~7, 2026 JSON snapshots frozen in \code{data/lts_snapshot_2026_12_07.json} with SHA-256 checksums, together with honest valid controls (\code{mo-309804}, \code{mo-499788}, \code{wpc-barendregt-geuvers-klop}).
+\end{itemize}
+
+\section{Link 1 (\texorpdfstring{\code{mo-326021}}{mo-326021}): Murakami--Yano Duality and Codimension-2 Degeneracy}
+\label{sec:link1}
+
+MathOverflow question 326021 extracts a Maple-observed relation from the Murakami--Yano hyperbolic tetrahedral volume formula~\cite{MurakamiYano2005}: for nonzero $(a,b,c,d,e,f)$, write
+\[
+  P_{\mathrm{MY}}(t) = (t+abc)(t+bdf)(t+aef)(t+cde) - (t-abde)(t-acdf)(t-bcef)(t-1) = t(c_3 t^2 + c_2 t + c_1).
+\]
+Both MO-326021 and LTS \texttt{statements/mo-326021.lean} (refuted and marked \texttt{confirmed} in PR~\#58547 on 2026-12-03) place $(a,b,c)$ on row~0 of the symmetric $4\times 4$ Gram matrix $G_{\mathrm{LTS}}$ (vertex-star convention \texttt{abcfed}), whereas Murakami--Yano~\cite{MurakamiYano2005} use the face-consistent matrix $G_{\mathrm{MY}}$ with $(a,b,f)$ on row~0, $(c,e)$ on row~1, and $d$ at $(2,3)$ (\texttt{abfced}, swapping $c \leftrightarrow f$), with entries $g(x) = -(x+x^{-1})/2$.
+
+\begin{theorem}[Universal Cleared Murakami--Yano Syzygy and $S_6$ Orbit Classification]
+\label{thm:link1-syzygy}
+Over every commutative ring, clearing denominators by $16(abcdef)^2$ gives the exact polynomial identity
+\begin{equation}
+  c_2^2 - 4 c_3 c_1 = 16\,(abcdef)^2 \det\!\big(G_{\mathrm{MY}}(a,b,c,d,e,f)\big).
+  \label{eq:my-syzygy}
+\end{equation}
+Across all $6! = 720$ edge-labelings of $K_4$ evaluated on $(2,3,5,7,11,13)$, exactly $24 = |S_4|$ face-consistent labelings satisfy~\eqref{eq:my-syzygy}, whereas all $24$ dual vertex-star labelings (including LTS's \texttt{abcfed}) and the remaining $672$ labelings fail. At PR~\#58547's witness $(1,1,1,-1,2,2)$, $\det(G_{\mathrm{LTS}}) = 0$ purely due to $c \leftrightarrow f$, while $16(abcdef)^2\det(G_{\mathrm{MY}}) = -64 = c_2^2 - 4c_3c_1$.
+\end{theorem}
+
+\begin{theorem}[Codimension-2 Degeneracy Locus and Exact Repaired Equivalence]
+\label{thm:link1-codim2}
+Even after correcting $G_{\mathrm{LTS}}$ to $G_{\mathrm{MY}}$, the condition $\det(G_{\mathrm{MY}})=0$ does not imply a nonzero double root of $P_{\mathrm{MY}}$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+  \item \emph{Escape to infinity:} At $(-1,-1,1,2,2,5/4)$, $\det(G_{\mathrm{MY}})=0$ and $c_3=c_2=0$, $c_1=45/2$, so $P_{\mathrm{MY}}(t)=\frac{45}{2}t$ has no nonzero root.
+  \item \emph{Collapse to zero:} At the reciprocal $(-1,-1,1,1/2,1/2,4/5)$, $\det(G_{\mathrm{MY}})=0$ and $c_1=c_2=0$, $c_3=9/10$, so $P_{\mathrm{MY}}(t)=\frac{9}{10}t^3$ has only the root $t=0$.
+  \item \emph{Positive witness:} At $(-1,2,2,1,2,2)$, $\det(G_{\mathrm{MY}})=0$ and $P_{\mathrm{MY}}(t)=9t(t+4)^2$ has nonzero double root $t=-4$.
+  \item \emph{Repaired criterion:} Over $\Q$, $P_{\mathrm{MY}}(t)=t(c_3t^2+c_2t+c_1)$ has a nonzero rational double root if and only if $c_2^2-4c_3c_1=0$ and either $(c_3\neq 0 \land c_1\neq 0)$ or $c_3=c_2=c_1=0$.
+\end{enumerate}
+\end{theorem}
+
+Theorems~\ref{thm:link1-syzygy} and~\ref{thm:link1-codim2} are proved in \code{Link1_MurakamiYanoDuality.lean} via our verified multivariate polynomial normalizer (\code{Core.poly_eq_of_norm}), factored by powers of $a^k$ ($k=0,\dots,4$) for fast kernel reduction.
+
+\section{Link 2 (\texorpdfstring{\code{arxiv-2202.11520}}{arxiv-2202.11520}): Complete Dichotomy of the \texorpdfstring{$q$}{q}-Deformed B\"ottcher--Wenzel Conjecture}
+\label{sec:link2}
+
+Classical B\"ottcher--Wenzel~\cite{BottcherWenzel2008} bounds $\|[A,B]\|_F^2 \le 2\|A\|_F^2\|B\|_F^2$. Chru\'sci\'nski, Kimura, Ohno, and Singal~\cite{Chruscinski2022} proved the $q$-deformed inequality $\|AB - qBA\|_F^2 \le (1+q^2)\|A\|_F^2\|B\|_F^2$ for $n=2$, $q>0$, and $\Tr(A)=0$, and conjectured it for all $n \ge 2$ and $q > 0$ (Conjecture~1). LTS PR~\#35899 (\texttt{confirmed}, 2{,}491 bytes) validly refuted Conjecture~1 at the single point $q=2$ via random integers (whose violation interval is only $q \in (1.9987, 2.9744)$). We establish the complete analytic dichotomy across parameter $q$, dimension $n$, and rank of $B$.
+
+\begin{theorem}[Universal Continuum Refutation for All $q \in \R \setminus \{0,1\}$]
+\label{thm:link2-continuum}
+For every $s \in \R$ and $q \in \R$, define the traceless $3\times 3$ matrix $A(s)$ and rank-$2$ matrix $B(q)$ by
+\[
+  A(s) = \begin{pmatrix} s & 1 & 0 \\ 0 & s & 0 \\ 0 & 0 & -2s \end{pmatrix}, \qquad
+  B(q) = \begin{pmatrix} -q & 0 & 0 \\ -1 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}.
+\]
+Then $\Tr(A(s))=0$ and the exact polynomial identity
+\begin{equation}
+  \|A(s)B(q) - q B(q) A(s)\|_F^2 - (1+q^2)\|A(s)\|_F^2\|B(q)\|_F^2
+  = 4sq(1-q) - s^2(q^2+2)(5q^2+2q+5)
+  \label{eq:qbw-excess}
+\end{equation}
+holds identically. Setting $s^*(q) = \frac{2q(1-q)}{(q^2+2)(5q^2+2q+5)}$ yields the strictly positive excess
+\[
+  \Delta(s^*(q), q) = \frac{4q^2(1-q)^2}{(q^2+2)(5q^2+2q+5)} > 0 \qquad \forall\; q \in \R \setminus \{0,1\}.
+\]
+For every rational $q = p/r$ ($r \neq 0, p \neq 0, p \neq r$), clearing denominators by $D(p,r)=(p^2+2r^2)(5p^2+2pr+5r^2)>0$ yields an integer-entry traceless pair satisfying $\mathrm{LHS}-\mathrm{RHS}=4p^2r^4(r-p)^2 D(p,r)>0$.
+\end{theorem}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig1_qbw_continuum.pdf}
+  \caption{Relative bound violation $\Delta(s^*(q),q)/\mathrm{RHS}(q)$ of Theorem~\ref{thm:link2-continuum} across $q \in [-2.5,4.5]$, refuting CKOS Conjecture~1 everywhere except the isolated zeros $q=0$ (Frobenius submultiplicativity) and $q=1$ (classical B\"ottcher--Wenzel), compared against LTS PR~\#35899's narrow window around $q=2$.}
+  \label{fig:qbw}
+\end{figure}
+
+\begin{theorem}[Sharp Dimension $n=2$ Five-Square Identity and Rank-1 Bounds]
+\label{thm:link2-sharp}
+\leavevmode
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \emph{All real $q \in \R$ in dimension $n=2$:} For every real $2\times 2$ traceless matrix $A$, every real $2\times 2$ matrix $B = t I_2 + B_0$ ($\Tr B_0 = 0$), and \textbf{every real $q \in \R$} (extending~\cite[Theorem~2.1]{Chruscinski2022} to $q \le 0$),
+  \begin{equation}
+    4(1+q^2)\|A\|_F^2\|B\|_F^2 - 4\|AB - qBA\|_F^2
+    = \big\|2(1+q)tA - (1-q)[A, B_0^T]\big\|_F^2 + 2(1+q)^2\langle A, B_0\rangle_F^2 \ge 0.
+    \label{eq:dim2-sos}
+  \end{equation}
+  \item \emph{Sharpness of $\rank(B)\ge 2$:} For every $A \in M_3(\R)$ and every symmetric rank-1 $B = uu^T$ with $q \ge 0$, $\|AB-qBA\|_F^2 \le (1+q^2)\|A\|_F^2\|B\|_F^2$; for every nilpotent rank-1 $B = E_{01}$ (normal form of traceless rank-1) and all $q \in \R$, the deficit is an explicit sum of squares containing $(A_{11}+qA_{00})^2 \ge 0$.
+\end{enumerate}
+\end{theorem}
+
+Notice why $n=2$ survives while $n \ge 3$ explodes: the first-order gradient in $A$ at $s=0$ has $2\times 2$ block proportional to $I_2 \perp \mathfrak{sl}_2$, whereas in $n=3$ we embed $\diag(1,1,-2) \in \mathfrak{sl}_3$ with zero leakage in row/column~3! Eshkol's native compiler-primitive automatic differentiation independently verifies $\partial_s \Delta|_{s=0} = 4q(1-q)$ and $\partial_s \Delta|_{s=s^*(q)} = 0$ across $q \in \{-2, 0.5, 2, 3.5\}$. Specializing Theorem~\ref{thm:link2-continuum} at $q=2$ yields an $\sim 80\%$-shorter \code{[shorten]} candidate (\code{outreach/lts_submissions/arxiv-2202.11520_shorten.lean}).
+
+\section{Link 3 (\texorpdfstring{\code{mo-45330}}{mo-45330}): Universal \texorpdfstring{$U(3)$}{U(3)} Monomial Rigidity and the \texorpdfstring{$d=3 \to d=4$}{d=3 to d=4} Phase Transition}
+\label{sec:link3}
+
+Cameron, Montanaro, Newman, Severini, and Winter~\cite{Cameron2007} study one-directional orthogonal matrix representations ($uv \in E(G) \Rightarrow \diag(U_u^*U_v) = 0$) in connection with quantum chromatic numbers, whereas MO-45330 and LTS PR~\#74814 formulate the strict biconditional ($uv \in E(G) \iff \diag(U_u^*U_v)=0$). PR~\#74814 refuted the strict version on $P_4$ in $d=3$ without classifying $U(3)$ or analyzing $d=4$.
+
+\begin{theorem}[Universal $U(3)$ Monomial Rigidity and Complete Classification]
+\label{thm:link3-u3}
+Let $D$ be any positive-definite star integral domain (\texttt{Link3.StarDomain}, constructively inhabited by $\Z$ in \texttt{NonVacuity.lean} and satisfied by $\C$). Every zero-diagonal $U \in U_3(D)$ has nonzero support on either the positive $3$-cycle $\{(0,1),(1,2),(2,0)\}$ or the negative $3$-cycle $\{(0,2),(1,0),(2,1)\}$. Consequently, under the resulting $\Z/3\Z$-chirality law, non-adjacency on any connected component is an equivalence relation with at most $3$ classes: a finite simple graph admits a strict $U(3)$ orthogonal matrix representation if and only if every connected component is complete $k$-partite with $k \in \{1,2,3\}$. In particular, $P_3 \cong K_{1,2}$ is representable while $P_4$ and $K_4$ are forbidden.
+\end{theorem}
+
+\begin{theorem}[Sharp $d=3 \to d=4$ Phase Transition and Exact $S_4$ Path Ceiling]
+\label{thm:link3-s4}
+Inside the finite permutation subgroup $S_4 \subset O(4) \subset U(4)$ (where $\diag(P_u^T P_v)=0 \iff u^{-1}v$ is a derangement), rigidity collapses sharply:
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+  \item Fixing $u_0 = \mathrm{id}$, the exact counts of strict $S_4$-representations of paths $P_4,\dots,P_9$ are $P_4 \mapsto 168$, $P_5 \mapsto 336$, $P_6 \mapsto 384$, $P_7 \mapsto 480$, $P_8 \mapsto 48$ (every $P_8$ necessarily starts with a double-transposition derangement; zero $4$-cycle starts survive), and $P_9 \mapsto 0$.
+  \item Hence $P_8$ is strictly realizable in $S_4 \subset U(4)$ (explicit witness \code{[0,7,2,11,3,6,4,8]}), whereas $P_9$ is provably impossible in $S_4$ (kernel-checked via bitmask-pruned exhaustive DFS over both derangement conjugacy classes in \code{Link3_UnitaryOrthogonalTransition.lean}).
+  \item Under the one-directional definition of~\cite{Cameron2007}, even $U(2)$ represents $P_4$ via $[I_2, X_2, I_2, X_2]$.
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig2_murakami_yano_s6_and_s4_ceiling.pdf}
+  \caption{(a) Link~1: Exact $24/720$ tetrahedral orbit split in $S_6$ separating Murakami--Yano from LTS's swapped Gram matrix. (b) Link~3: Exact strict $S_4 \subset U(4)$ path representation counts from $P_4$ through the sharp ceiling $P_8$ ($48$ solutions, all in the $(2{+}2)$-cycle class) and $P_9 = 0$.}
+  \label{fig:my-s4}
+\end{figure}
+
+In Moonlab WASM (\code{results/moonlab_receipt.json}), we compile our strict $P_4$ witness $(U_0, U_1, U_2, U_3)$ in $S_4$ into elementary 2-qubit gates (\code{X}, \code{CNOT}, \code{SWAP}) and confirm that all $16$ pairwise diagonal overlaps reproduce $A(P_4)$ to $0.00 \times 10^0$ float64 error.
+
+\section{Link 4 (\texorpdfstring{\code{mo-288872}}{mo-288872} and LTS \texorpdfstring{\code{/api/physics}}{/api/physics}): Minor Posets and Quantum Stabilizer Invariants}
+\label{sec:link4}
+
+\subsection{Permanent vs.\ Determinantal Minor Poset Separation (\texorpdfstring{\code{mo-288872}}{mo-288872})}
+LTS PR~\#42467 (\code{confirmed}) refuted only the characteristic-3 permanent sub-question of MO-288872 using $M \in M_{3\times 4}(\F_3)$ with rows $[1,2,1,1]$, $[2,1,1,2]$, $[2,1,2,2]$. In \code{Link4_MinorPosetAndQuantumBridge.lean}, we prove the exact layer separation across both invariants and characteristics:
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+  \item \textbf{Permanent mod 3:} layer sizes $[1, 12, 12, 3]$. Entry $(1,2)$ ($M_{1,2}=1 \not\equiv 0$) is \emph{isolated} from all twelve nonzero $2\times 2$ permanents (all six $2\times 2$ permanents containing $(1,2)$ vanish mod 3), immediately forming a $13$-element antichain beating the maximum layer width $12$.
+  \item \textbf{Determinant mod 3:} layer sizes $[1, 12, 6, 0]$. \textbf{Permanent over $\Q$:} $[1, 12, 18, 4]$. \textbf{Determinant over $\Q$:} $[1, 12, 11, 2]$.
+\end{itemize}
+
+\subsection{LTS \texorpdfstring{\code{/api/physics}}{/api/physics} Stabilizer Purity and Inradius Geometry}
+On December~7, 2026, LTS's \code{/api/physics} endpoint lists $38$ open problems ($0$ solved), including \code{two-ququint-maximal-stabilizer-entropy}---which explicitly cites our earlier repository \code{0thernes/weyl-magic-stabilizer-frontier}---and \code{three-qubit-magic-purity-threshold}~\cite{Liu2025MagicPurity}, both rooted in discrete Weyl/stabilizer R\'enyi entropy geometry~\cite{Gross2006,Leone2022}.
+
+\begin{theorem}[Exact Two-Ququint Cubic-Norm Alltop Purity and Three-Qubit Stabilizer Invariants]
+\label{thm:link4-quantum}
+\leavevmode
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item On $F^2 = (\Z/5\Z)^2$ ($\omega = e^{2\pi i/5}$), consider the entangled cubic-norm Alltop state $\psi_{\mathrm{Alltop}}(x_1, x_2) = \frac{1}{5}\omega^{x_1^3 + x_1 x_2^2}$ (arising from the trace of $z^3$ over $\F_{25} \cong \F_5[\sqrt{2}]$). For every displacement $u=(u_1, u_2) \neq (0,0)$, the quadratic difference $Q_u(x) = f(x+u)-f(x)$ has Hessian determinant $\det(H_u) \equiv 2(u_1^2 - 2u_2^2) \pmod 5$. Because $2$ is a quadratic non-residue mod~$5$, $\det(H_u) \not\equiv 0 \pmod 5$ and the bilinear form $\Delta_y Q_u(x)$ has trivial kernel across all $24/24$ nonzero displacements. Hence every pair $(u,v)$ with $u \neq 0$ ($600$ pairs) has $|\langle \psi_{\mathrm{Alltop}} | W_{u,v} | \psi_{\mathrm{Alltop}} \rangle|^4 = 1/625$, giving exact stabilizer purity
+  \[
+    P(\psi_{\mathrm{Alltop}}) = \frac{1}{25}\!\left(1 + \frac{600}{625}\right) = \frac{49}{625} = 0.0784,
+  \]
+  strictly below the separable product cubic state $P(\omega^{x_1^3+x_2^3}) = 81/625$ (gap $32/625$) and strictly above the universal Welch/Cauchy--Schwarz floor $2/(d+1) = 1/13$ (gap $12/8125$). Replacing $+x_1 x_2^2$ with $+2x_1 x_2^2$ yields $\det(H_u) \equiv -(u_1^2+u_2^2)\pmod 5$, creating $8$ degenerate displacements and raising purity back to $81/625$.
+  \item For $3$ qubits ($\dim = 8$), direct symplectic enumeration of maximal Lagrangian subspaces of $\F_2^6$ ($135$ subspaces $\times 2^3$ phases) confirms $|\mathcal{S}_3| = 1{,}080$, and for every density matrix $\rho \in M_8(\C)$ with $\Tr(\rho)=1$, $\Tr((\rho - I_8/8)^2) = 1/120 \iff \Tr(\rho^2) = 2/15$.
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig3_two_ququint_and_mo288872.pdf}
+  \caption{(a) Link~4a: Permanent vs.\ determinantal minor posets of LTS's \texttt{mo-288872} matrix across $\F_3$ and $\Q$, highlighting the $13$-element antichain. (b) Link~4b: Exact mod-5 Hessian determinant $\det(H_u) = 2(u_1^2-2u_2^2)\bmod 5$ across $\F_5^2$, nonzero on all $24/24$ nonzero displacements and directly proving $P(\psi_{\mathrm{Alltop}})=49/625$.}
+  \label{fig:link4}
+\end{figure}
+
+\section{Link 5: Live Governance Soundness Metatheory and 2026-12-07 LTS Forensic Audit}
+\label{sec:link5}
+
+Inspecting \code{lefttosolve2/open-math-agents/tools/proposal_vote.py} (lines~146--193, commit \code{dc3db4bb}) reveals that line~159 checks \code{(NOW - ts(u["created_at"])).days < 60} \emph{before} checking repository maintainer status (line~167) and \emph{before} checking \code{elif not strict:} (line~169, used for \code{/object} votes). Meanwhile, \code{rule_text()} (lines~190--193) explicitly states that maintainers qualify unconditionally and that ``an objection counts already with one merged pull request here.''
+
+\begin{theorem}[Dual Ordering Defect and Patch Equivalence for \code{proposal_vote.py:159}]
+\label{thm:link5-gov}
+In the faithful formalization \code{Link5_GovernanceSoundness.lean} (plus TLA+ model \code{docs/formal/ProposalVote.tla}):
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+  \item Every GitHub user with \code{accountDays < 60} and at least one merged PR casting an objection (\code{strict = false}) is rejected by \code{qualifiesBuggy} despite satisfying \code{qualifiesSpec}.
+  \item Every repository maintainer with \code{accountDays < 60} (outside \code{.github/trusted-reviewers}, which is empty on 2026-12-07) is rejected by \code{qualifiesBuggy} in both \code{strict} modes.
+  \item Moving the 60-day gate below \code{elif not strict:} (\code{patches/fix_proposal_vote_age_gate.patch}) yields \code{qualifiesFixed v strict = qualifiesSpec v strict} for all voter profiles and modes ($300 \to 0$ disagreements across $100\times 2^3 = 800$ swept profiles) with zero regression on mature accounts ($\ge 60$ days).
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig4_lts_forensic_dashboard_20261207.pdf}
+  \caption{(a) Live December~7, 2026 LTS catalog audit: $1{,}989$ flagged solves remain in \code{/api/stats} \code{solved}, plus $8$ newly identified unreviewed \code{PENDING} literature formalizations. (b) Formal day-59/day-60 defect cliff in \code{tools/proposal_vote.py:159} versus our patched implementation.}
+  \label{fig:gov}
+\end{figure}
+
+In addition to live outages observed on December~7, 2026 (\code{/api/solved} HTTP~503, \code{/countries} HTTP~404, \code{content/papers/} empty, and \code{mo-172723} simultaneously \code{open_review.flagged} and \code{community_review.checked}), our forensic scan identified eight unreviewed \code{PENDING} solves (absent from both \code{open_review.json} and \code{community_review.json}) whose own merged Lean file headers explicitly cite published literature---including Hough~\cite{Hough2015} and Balister--Bollob\'as--Morris--Sahasrabudhe--Tiba~\cite{Balister2022} for \code{opg-covering-systems-with-big-moduli}, plus seven additional graph/geometry/combinatorics formalizations cataloged in \code{outreach/review_reports/03_eight_pending_known_contamination_reports.md}. As negative controls, we verified that \code{mo-309804}, \code{mo-499788}, and \code{wpc-barendregt-geuvers-klop} (\code{kind=known}) are faithful and explicitly exclude them from errata filings.
+
+\section{Six-Kernel, Polyglot, and Quantum Verification Summary}
+\label{sec:verification}
+
+Table~\ref{tab:receipts} records exact executed verification receipts from the current repository tree.
+
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \caption{Executed verification receipts across Tiers 1--3 (\code{right2solve-adversarial-chain} v1.0.0, December 7, 2026).}
+  \label{tab:receipts}
+  \begin{tabular}{@{}l@{\hspace{6pt}}l@{\hspace{6pt}}l@{\hspace{6pt}}r@{}}
+    \toprule
+    \textbf{Tier / Engine} & \textbf{Scope Verified} & \textbf{Axioms / Digest / Metric} & \textbf{Status} \\
+    \midrule
+    Lean~4.35.0 (\code{lake build}) & 59 thms, zero Mathlib & \code{[]}/\code{[propext, Quot.sound]} & PASS (13.86\,s) \\
+    \code{leanchecker --fresh} & \code{PalomarSolution} & Independent C++ kernel check & PASS (132.22\,s) \\
+    \code{leanchecker-paranoid} & \code{PalomarSolution} & Paranoid fresh kernel check & PASS (152.86\,s) \\
+    \code{nanoda_bin} (Rust) & 17 roots (11.08\,MB) & \code{permitted=[propext, Quot.sound]} & PASS (11.43\,s) \\
+    \code{con-leche --verified} & 17 exported roots & Independent verified checker & PASS (6.76\,s) \\
+    \code{con-ron --verified} & 17 exported roots & Independent verified checker & PASS (5.08\,s) \\
+    Lean Negative Tamper Gate & Mutated false $P_9$ & Kernel rejected (\code{rc=1}) & PASS \\
+    \midrule
+    Safe Rust (\code{forbid(unsafe)}) & 17 invs + 1{,}080 stabs & \code{0xe555d9d202f05412} & PASS (0.31\,s) \\
+    Zig (\code{ReleaseSafe}) & 17 invs + 1{,}080 stabs & \code{0xe555d9d202f05412} & PASS (21.08\,s) \\
+    ISO~C11 + x86-64 NASM ASM & 4 ASM + 17 invariants & \code{0xe555d9d202f05412} & PASS (1.34\,s) \\
+    C++20 (\code{constexpr}) & 7 static + 17 runtime & \code{0xe555d9d202f05412} & PASS (2.01\,s) \\
+    Eshkol v1.3.6-evolve AD & Native AD (Links 1,2,4) & $P'(-4)=0$, $\partial_s\Delta|_{s^*}=0$ & PASS (3.04\,s) \\
+    Python Exact Reference & 17 invs + 625 Weyl & \code{0xe555d9d202f05412} & PASS (0.39\,s) \\
+    \midrule
+    Moonlab WASM (Tier 3) & $U(4)$ $P_4$ + 3q stabs & \code{numerical_approximation} & PASS (0.25\,s) \\
+    QGTL C (Tier 3) & $\C\mathbb{P}^3,\C\mathbb{P}^7$ FS metric & \code{numerical_approximation} & PASS (2.73\,s) \\
+    64-Batch QRNG vs PRNG & $6.4\times 10^5$ trials/gen & Holm $p=1.0$, 0 Link~1/2 viols & PASS (1.33\,s) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Limitations, Explicit Non-Claims, and AI Disclosure}
+\label{sec:limitations}
+
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Zero Grand Conjectures Retired:} We claim $0/2{,}000$ Mega-Atlas/Millennium problems solved.
+  \item \textbf{Open \code{/api/physics} Lower Bounds Remain Open:} Theorem~\ref{thm:link4-quantum} formally establishes the exact purity $49/625$ of the entangled Alltop state and the 3-qubit cardinality $|\mathcal{S}_3|=1{,}080$ and $2/15 \leftrightarrow 1/120$ identity; it does \emph{not} prove the global lower bound $P(\psi)\ge 49/625$ for all $\psi \in \C^{25}$ or the convex-hull inclusion $\Tr(\rho^2)\le 2/15 \Rightarrow \rho \in \mathrm{STAB}_3$~\cite{Liu2025MagicPurity}.
+  \item \textbf{Scope of Link 3 Ceiling:} Theorem~\ref{thm:link3-s4} proves $P_9$ impossibility inside $S_4 \subset O(4) \subset U(4)$, not across all continuous unitaries in $U(4)$.
+  \item \textbf{Honest Epistemic Separation:} Moonlab WASM and QGTL execute classical IEEE-754 float64 simulations; Tsotchke \code{quantum_rng} is a deterministic classical integer mixer tested under a pre-registered null equivalence control (\code{docs/preregistration.md}), never physical quantum hardware.
+  \item \textbf{AI-Assistance Disclosure:} Portions of proof engineering, polyglot implementation, forensic extraction, and LaTeX preparation were carried out with AI coding assistants under the author's direction. Every formal claim is machine-checked across six independent Lean~4.35.0 kernels with zero \code{Classical.choice}, and full authorial responsibility rests with Alexander Stephen Donahue.
+\end{enumerate}
+
+\appendix
+\section{Enabling Technical \& Defensive-Publication Reproduction Protocol}
+\label{app:enablement}
+
+To satisfy reproducibility and defensive prior-art enablement, a clean checkout reproduces every theorem, digest, figure, and PDF with zero network secrets via \code{python scripts/verify_all.py} (or \code{just reproduce}). Key deterministic artifacts:
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+  \item \textbf{Lean 4.35.0 Core:} \code{lean/Right2SolveChain/{Core,Link1..Link5,NonVacuity,AdversarialTests}.lean}, \code{lean/Palomar{Challenge,Solution}.lean}, \code{lean/VerifyAxioms.lean}.
+  \item \textbf{Polyglot Oracles:} \code{oracles/{rust,zig,c_asm,cpp20,eshkol,python}/}.
+  \item \textbf{Upstream Patch \& Frozen Outreach:} Our governance fix (\code{patches/fix_proposal_vote_age_gate.patch}) and frozen submission packets under \code{outreach/review_reports/}, \code{outreach/lts_submissions/}, and \code{outreach/author_notices/}.
+  \item \textbf{Pinned Data \& Cryptographic Manifests:} \code{data/lts_snapshot_2026_12_07.json}, \code{data/MANIFEST.sha256}, \code{CHECKSUMS.sha256}, and \code{MANIFEST.sha256}.
+\end{itemize}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

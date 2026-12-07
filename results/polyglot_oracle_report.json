@@ -1,0 +1,171 @@
+{
+  "oracles": {
+    "rust": {
+      "build_s": 0.15,
+      "run_s": 0.083,
+      "output": {
+        "oracle": "safe_rust_forbid_unsafe",
+        "link1_s6_valid": 24,
+        "link1_lts_det": 0,
+        "link1_my_det": -64,
+        "link2_continuum_checked": 1000,
+        "link2_q2_excess": 2784,
+        "link3_s4_p4": 168,
+        "link3_s4_p8": 48,
+        "link3_s4_p9": 0,
+        "link4_mo288872_layers": [
+          12,
+          3,
+          6,
+          0,
+          18,
+          11
+        ],
+        "link4_alltop_nondeg": 24,
+        "link4_3qubit_stabilizers": 1080,
+        "link5_buggy_disagreements": 300,
+        "link5_fixed_disagreements": 0,
+        "canonical_fnv1a64": "0xe555d9d202f05412",
+        "status": "PASS"
+      }
+    },
+    "zig": {
+      "build_s": 16.31,
+      "run_s": 0.04,
+      "output": {
+        "oracle": "zig_release_safe",
+        "link1_s6_valid": 24,
+        "link1_lts_det": 0,
+        "link1_my_det": -64,
+        "link2_continuum_checked": 1000,
+        "link2_q2_excess": 2784,
+        "link3_s4_p4": 168,
+        "link3_s4_p8": 48,
+        "link3_s4_p9": 0,
+        "link4_mo288872_layers": [
+          12,
+          3,
+          6,
+          0,
+          18,
+          11
+        ],
+        "link4_alltop_nondeg": 24,
+        "link4_3qubit_stabilizers": 1080,
+        "link5_buggy_disagreements": 300,
+        "link5_fixed_disagreements": 0,
+        "canonical_fnv1a64": "0xe555d9d202f05412",
+        "status": "PASS"
+      }
+    },
+    "c11_x86_64_asm": {
+      "build_s": 0.64,
+      "run_s": 0.061,
+      "output": {
+        "oracle": "iso_c11_plus_x86_64_nasm_asm",
+        "link1_s6_valid": 24,
+        "link1_lts_det": 0,
+        "link1_my_det": -64,
+        "link2_continuum_checked": 1000,
+        "link2_q2_excess": 2784,
+        "link3_s4_p4": 168,
+        "link3_s4_p8": 48,
+        "link3_s4_p9": 0,
+        "link4_mo288872_layers": [
+          12,
+          3,
+          6,
+          0,
+          18,
+          11
+        ],
+        "link4_alltop_nondeg": 24,
+        "link4_3qubit_stabilizers": 1080,
+        "link5_buggy_disagreements": 300,
+        "link5_fixed_disagreements": 0,
+        "canonical_fnv1a64": "0xe555d9d202f05412",
+        "status": "PASS"
+      }
+    },
+    "cpp20": {
+      "build_s": 1.09,
+      "run_s": 0.187,
+      "output": {
+        "oracle": "cpp20_constexpr_plus_runtime",
+        "compile_time_static_asserts": 7,
+        "link1_s6_valid": 24,
+        "link1_lts_det": 0,
+        "link1_my_det": -64,
+        "link2_continuum_checked": 1000,
+        "link2_q2_excess": 2784,
+        "link3_s4_p4": 168,
+        "link3_s4_p8": 48,
+        "link3_s4_p9": 0,
+        "link4_mo288872_layers": [
+          12,
+          3,
+          6,
+          0,
+          18,
+          11
+        ],
+        "link4_alltop_nondeg": 24,
+        "link4_3qubit_stabilizers": 1080,
+        "link5_buggy_disagreements": 300,
+        "link5_fixed_disagreements": 0,
+        "canonical_fnv1a64": "0xe555d9d202f05412",
+        "status": "PASS"
+      }
+    },
+    "eshkol_ad": {
+      "build_s": 2.34,
+      "run_s": 0.243,
+      "output": {
+        "oracle": "eshkol_native_ad",
+        "link1_double_root_ok": true,
+        "link2_ad_optimum_4q_ok": true,
+        "link4_purity_hierarchy_ok": true,
+        "status": "PASS"
+      }
+    },
+    "python_reference": {
+      "run_s": 0.261,
+      "output": {
+        "oracle": "python_exact_reference",
+        "link1_s6_valid": 24,
+        "link1_lts_det": 0,
+        "link1_my_det": -64,
+        "link2_continuum_checked": 1000,
+        "link2_q2_excess": 2784,
+        "link3_s4_p4": 168,
+        "link3_s4_p8": 48,
+        "link3_s4_p9": 0,
+        "link4_mo288872_layers": [
+          12,
+          3,
+          6,
+          0,
+          18,
+          11
+        ],
+        "link4_alltop_nondeg": 24,
+        "link4_alltop_purity_float64_err": 1.18e-15,
+        "link4_3qubit_stabilizers": 1080,
+        "link5_buggy_disagreements": 300,
+        "link5_fixed_disagreements": 0,
+        "canonical_fnv1a64": "0xe555d9d202f05412",
+        "status": "PASS"
+      }
+    }
+  },
+  "canonical_fnv1a64": "0xe555d9d202f05412",
+  "differential_parity": "PASS",
+  "digests_by_language": {
+    "rust": "0xe555d9d202f05412",
+    "zig": "0xe555d9d202f05412",
+    "c11_asm": "0xe555d9d202f05412",
+    "cpp20": "0xe555d9d202f05412",
+    "python": "0xe555d9d202f05412"
+  },
+  "status": "PASS"
+}

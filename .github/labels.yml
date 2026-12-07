@@ -1,0 +1,31 @@
+# Build Standard v1.2.0 Rule R7 Finding-Class Labels
+- name: bug
+  color: "d73a4a"
+  description: "Rule R7: Verified defect in code, formal statement, or script logic"
+- name: error
+  color: "b60205"
+  description: "Rule R7: Runtime, compilation, mathematical, or verification failure"
+- name: issue
+  color: "fbca04"
+  description: "Rule R7: Operational, packaging, or cross-platform snag"
+- name: problem
+  color: "e99695"
+  description: "Rule R7: Structural or architectural deficiency requiring redesign"
+- name: concern
+  color: "f9d0c4"
+  description: "Rule R7: Risk, fragility, or boundary condition worth monitoring"
+- name: dilemma
+  color: "c5def5"
+  description: "Rule R7: Tradeoff with competing valid engineering or governance goals"
+- name: conflict
+  color: "d93f0b"
+  description: "Rule R7: Contradiction between docs, code, claims, or policies"
+- name: gap
+  color: "0075ca"
+  description: "Rule R7: Missing coverage, missing proof case, or undocumented requirement"
+- name: hole
+  color: "5319e7"
+  description: "Rule R7: Exploitable bypass, vacuity, or soundness loophole"
+- name: blindspot
+  color: "1d76db"
+  description: "Rule R7: Unexamined assumption, unmonitored surface, or false-positive risk"

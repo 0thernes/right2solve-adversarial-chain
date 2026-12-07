@@ -1,0 +1,28 @@
+name: Erratum or Verification Defect Report
+description: Report a mathematical, Lean 4, polyglot oracle, or governance finding (classified under Build Standard Rule R7)
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: r7_class
+    attributes:
+      label: Rule R7 Finding Class
+      options:
+        - bug
+        - error
+        - issue
+        - problem
+        - concern
+        - dilemma
+        - conflict
+        - gap
+        - hole
+        - blindspot
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Reproducible Finding & Command
+      description: Provide exact commit hash, command executed, and observed vs expected result.
+    validations:
+      required: true

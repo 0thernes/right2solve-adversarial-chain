@@ -1,0 +1,121 @@
+standard: "1.2.0"
+name: "right2solve-adversarial-chain"
+description: "Zero-Mathlib six-kernel Lean 4.35.0 refutations, continuum matrix bounds, unitary rigidity transitions, quantum stabilizer invariants, and live 2026-12-07 governance errata for Left to Solve."
+owner: "Alexander Stephen Donahue"
+year: 2026
+project_type: "research"
+stack:
+  - "python"
+  - "rust"
+  - "zig"
+  - "c-cpp"
+  - "node"
+  - "other"
+flags:
+  public: true
+  package: true
+  visual: true
+  ui: false
+  native: true
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: false
+  perf: false
+  concurrent: false
+  numeric: true
+  experimental: true
+  ml: false
+  formal: true
+items:
+  A01: { status: done, evidence: "README.md opening purpose sentence" }
+  A02: { status: done, evidence: "README.md shields.io and repostatus badge ribbon" }
+  A03: { status: done, evidence: "README.md Quickstart section" }
+  A04: { status: done, evidence: "README.md Usage section and examples/verify_quick.py" }
+  A05: { status: done, evidence: "README.md embeds docs/media/social-preview.png and paper/figures/fig1_qbw_continuum.png" }
+  A06: { status: done, evidence: "LICENSE (Apache-2.0) and LICENSE-DOCS (CC-BY-4.0)" }
+  A07: { status: done, evidence: "CHANGELOG.md (Keep a Changelog v1.0.0)" }
+  A08: { status: done, evidence: "VERSION=1.0.0 synced across pyproject.toml, Cargo.toml, CITATION.cff, codemeta.json, .zenodo.json, CHANGELOG.md" }
+  A09: { status: done, evidence: "tests/ pytest suite (14 passed)" }
+  A10: { status: done, evidence: ".github/workflows/ci.yml strictly informational (continue-on-error: true)" }
+  A11: { status: done, evidence: ".github/workflows/ci.yml tags: ['v*'] release provenance job" }
+  A12: { status: done, evidence: ".gitignore excludes build artifacts, caches, secrets, temp dirs" }
+  A13: { status: done, evidence: ".gitattributes and .editorconfig" }
+  A14: { status: done, evidence: "CONTRIBUTING.md" }
+  A15: { status: done, evidence: "CODE_OF_CONDUCT.md" }
+  A16: { status: done, evidence: "SECURITY.md" }
+  A17: { status: done, evidence: "SUPPORT.md" }
+  A18: { status: done, evidence: ".github/ISSUE_TEMPLATE/erratum_report.yml and config.yml" }
+  A19: { status: done, evidence: "GitHub About description & topics documented in README.md and .zenodo.json" }
+  A20: { status: done, evidence: "docs/architecture.md and full docs/ hierarchy" }
+  A21: { status: done, evidence: "docs/adr/0001-*.md and docs/adr/0002-*.md" }
+  A22: { status: done, evidence: "CITATION.cff, codemeta.json, .zenodo.json" }
+  A23: { status: done, evidence: "Clean local git history on main with Alexander Stephen Donahue <0_0@0thernes.art>" }
+  A24: { status: done, evidence: "Zero secrets, zero committed build artifacts, zero huge binaries (.gitleaks.toml verified)" }
+  A25: { status: done, evidence: ".github/workflows/ci.yml ubuntu-latest + windows-latest matrix" }
+  A26: { status: done, evidence: "docs/media/social-preview.png (1280x640)" }
+  A27: { status: done, evidence: ".github/workflows/ci.yml deploy-pages job for docs/" }
+  A28: { status: done, evidence: "pyproject.toml and oracles/rust/Cargo.toml" }
+  A29: { status: done, evidence: "ROADMAP.md" }
+  A30: { status: done, evidence: ".github/labels.yml defines all 10 Rule R7 finding classes" }
+  A31: { status: done, evidence: "justfile one-word commands" }
+  A32: { status: done, evidence: "AGENTS.md, CLAUDE.md, GEMINI.md, .cursor/rules/build-standard.mdc, llms.txt, llms-full.txt" }
+  A33: { status: done, evidence: ".env.example and docs/configuration.md" }
+  A34: { status: n/a, note: "Not a long-running service (service=false)" }
+  A35: { status: done, evidence: "docs/operations.md mirror/bundle backup procedure" }
+  A36: { status: n/a, note: "Not a deployed service (deployed=false)" }
+  A37: { status: n/a, note: "No performance/speed claims (perf=false)" }
+  A38: { status: n/a, note: "No interactive UI (ui=false)" }
+  A39: { status: done, evidence: "NOTICE and THIRD_PARTY_NOTICES.md" }
+  A40: { status: n/a, note: "Repository does not ship or invoke an AI model at runtime (ai=false)" }
+  A41: { status: done, evidence: "UPGRADING.md" }
+  A42: { status: done, evidence: "README.md status: active and repostatus badge" }
+  A43: { status: done, evidence: "examples/verify_quick.py" }
+  A44: { status: done, evidence: "docs/faq.md and docs/glossary.md" }
+  A45: { status: n/a, note: "Processes zero personal data (personal_data=false)" }
+  B01: { status: done, evidence: "justfile reproduce target -> scripts/verify_all.py" }
+  B02: { status: done, evidence: "lean/lean-toolchain (v4.35.0) and oracles/rust/Cargo.lock" }
+  B03: { status: done, evidence: "Bit-for-bit canonical FNV-1a64 digest 0xe555d9d202f05412 across 5 exact oracles" }
+  B04: { status: done, evidence: "CLAIMS.md ledger with Tiers 1-4 and falsification criteria" }
+  B05: { status: done, evidence: "tests/test_claims_falsifiable.py" }
+  B06: { status: done, evidence: "Lean negative tamper test (verify_lean_six_kernels.py) + pytest negative tests" }
+  B07: { status: done, evidence: "tests/test_governance_patch.py + regression checks for Cycle 1 bugs" }
+  B08: { status: done, evidence: "data/lts_snapshot_2026_12_07.json + results/*.json golden parity" }
+  B09: { status: n/a, note: "No network API exposed (api=false)" }
+  B10: { status: done, evidence: "tests/test_properties_and_metamorphic.py (Hypothesis property tests)" }
+  B11: { status: done, evidence: "scripts/run_polyglot_oracles.py differential cross-check across 6 languages" }
+  B12: { status: done, evidence: "oracles/python/verify_chain.py exact reference oracle" }
+  B13: { status: done, evidence: "tests/test_mutation_and_integrity.py mutant-kill verification" }
+  B14: { status: done, evidence: "tests/test_properties_and_metamorphic.py scaling/duality metamorphic tests" }
+  B15: { status: done, evidence: "oracles/c_asm/fuzz_chain.c libFuzzer harness + standalone smoke test" }
+  B16: { status: done, evidence: "justfile sanitize target (-fsanitize=address,undefined) + Zig ReleaseSafe" }
+  B17: { status: done, evidence: "justfile lint target (ruff + cargo clippy, report-only)" }
+  B18: { status: done, evidence: "GCC -Wall -Wextra, Rust strict lints, Lean autoImplicit=false" }
+  B19: { status: n/a, note: "Single-threaded deterministic verification (concurrent=false)" }
+  B20: { status: done, evidence: "Moonlab/QGTL IEEE-754 float64 residual tolerances documented in results/*.json" }
+  B21: { status: n/a, note: "Not a service (service=false)" }
+  B22: { status: done, evidence: "lean/ zero-Mathlib, zero-Classical.choice 6-kernel formal suite" }
+  B23: { status: done, evidence: "docs/formal/ProposalVote.tla TLA+ governance model" }
+  B24: { status: done, evidence: "Safe Rust (#![forbid(unsafe_code)]) + Lean 4.35.0 formal core" }
+  B25: { status: done, evidence: "oracles/rust/src/main.rs #[cfg(kani)] bounded model check proof harness" }
+  B26: { status: n/a, note: "No performance claims (perf=false)" }
+  B27: { status: n/a, note: "No performance claims (perf=false)" }
+  B28: { status: done, evidence: "stack/chain_qrng.c 64 paired seeds x 10,000 trials/generator" }
+  B29: { status: done, evidence: "results/qrng_statistical_report.json paired t-test & sign test" }
+  B30: { status: done, evidence: "results/qrng_statistical_report.json Cohen's d & 95% CI" }
+  B31: { status: done, evidence: "results/qrng_statistical_report.json Holm-Bonferroni correction" }
+  B32: { status: done, evidence: "docs/preregistration.md pre-registered hypotheses & stopping rules" }
+  B33: { status: n/a, note: "No ML model training (ml=false)" }
+  B34: { status: n/a, note: "No runtime AI model calls (ai=false)" }
+  B35: { status: done, evidence: ".github/workflows/ci.yml report-only gitleaks scan + .gitleaks.toml" }
+  B36: { status: done, evidence: "docs/threat-model.md" }
+  B37: { status: done, evidence: "CHECKSUMS.sha256, MANIFEST.sha256, .github/workflows/ci.yml SHA256SUMS" }
+  B38: { status: done, evidence: ".github/workflows/ci.yml actions/attest-build-provenance@v2" }
+  B39: { status: done, evidence: "data/MANIFEST.sha256 verified against data/lts_snapshot_2026_12_07.json" }
+  B40: { status: done, evidence: "docs/run-log.md and docs/HARDENING_LOG.md" }
+  B41: { status: done, evidence: "LIMITATIONS.md explicit non-claims & real-vs-metaphor separation" }
+  B42: { status: done, evidence: "CLAIMS.md explicit falsification criteria per claim" }
+  B43: { status: done, evidence: "REPLICATION.md clean-room replication protocol" }
+  B44: { status: done, evidence: "REPLICATION.md dated execution row" }
+  B45: { status: done, evidence: "docs/reviews/red-team-review-v1.md adversarial self-audit" }

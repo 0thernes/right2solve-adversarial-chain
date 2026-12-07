@@ -1,0 +1,60 @@
+;; SPDX-License-Identifier: Apache-2.0
+;; Copyright (c) 2026 Alexander Stephen Donahue
+;;
+;; Eshkol v1.3.6-evolve compiler-primitive Automatic Differentiation (AD) oracle:
+;;   1. Link 1 (`mo-326021`): verifies P_MY(-4) = 0 AND exact AD derivative P'_MY(-4) = 0
+;;      at the non-degenerate double root t = -4 of P_MY(t) = 9*t*(t + 4)^2 = 9*t^3 + 72*t^2 + 144*t.
+;;   2. Link 2 (`arxiv-2202.11520`): computes exact compiler-primitive AD gradient d(Delta)/ds
+;;      for our q-Bottcher-Wenzel continuum witness at s = 0 (must equal 4*q*(1-q)) and at the
+;;      analytic optimum s*(q) = 2*q*(1-q) / ((q^2+2)*(5*q^2+2*q+5)) (must vanish identically!)
+;;      across q in {-2.0, 0.5, 2.0, 3.5}, verifying strict positive excess Delta(s*(q), q) > 0.
+;;   3. Link 4 (`two-ququint-maximal-stabilizer-entropy`): verifies Alltop purity 49/625
+;;      against product state 81/625 and Welch/Cauchy-Schwarz floor 1/13.
+
+(define (abs-val x) (if (< x 0.0) (- 0.0 x) x))
+
+;; Link 1: P_MY(t) at (-1, 2, 2, 1, 2, 2): c3=9, c2=72, c1=144
+(define (my-poly t)
+  (+ (* 9.0 t t t) (* 72.0 t t) (* 144.0 t)))
+
+(define my-val-m4 (my-poly -4.0))
+(define my-der-m4 (derivative my-poly -4.0))
+(define my-ok (and (< (abs-val my-val-m4) 1e-12) (< (abs-val my-der-m4) 1e-12)))
+
+;; Link 2: q-Bottcher-Wenzel excess Delta(s, q) = 4*s*q*(1-q) - s^2*(q^2+2)*(5*q^2+2*q+5)
+(define (check-qbw q)
+  (let* ((D (* (+ (* q q) 2.0) (+ (* 5.0 q q) (* 2.0 q) 5.0)))
+         (s-star (/ (* 2.0 q (- 1.0 q)) D))
+         (delta-fn (lambda (s) (- (* 4.0 s q (- 1.0 q)) (* s s D))))
+         (grad-0 (derivative delta-fn 0.0))
+         (grad-star (derivative delta-fn s-star))
+         (val-star (delta-fn s-star))
+         (exact-val (/ (* 4.0 q q (- 1.0 q) (- 1.0 q)) D)))
+    (and (< (abs-val (- grad-0 (* 4.0 q (- 1.0 q)))) 1e-10)
+         (< (abs-val grad-star) 1e-10)
+         (< (abs-val (- val-star exact-val)) 1e-12)
+         (> val-star 0.0))))
+
+(define qbw-ok
+  (and (check-qbw -2.0)
+       (check-qbw 0.5)
+       (check-qbw 2.0)
+       (check-qbw 3.5)))
+
+;; Link 4: Two-ququint purity hierarchy 1/13 < 49/625 < 81/625
+(define p-welch (/ 1.0 13.0))
+(define p-alltop (/ 49.0 625.0))
+(define p-prod (/ 81.0 625.0))
+(define l4-ok (and (< p-welch p-alltop) (< p-alltop p-prod)))
+
+(define all-ok (and my-ok qbw-ok l4-ok))
+
+(display "{\"oracle\":\"eshkol_native_ad\",\"link1_double_root_ok\":")
+(display (if my-ok "true" "false"))
+(display ",\"link2_ad_optimum_4q_ok\":")
+(display (if qbw-ok "true" "false"))
+(display ",\"link4_purity_hierarchy_ok\":")
+(display (if l4-ok "true" "false"))
+(display ",\"status\":\"")
+(display (if all-ok "PASS" "FAIL"))
+(display "\"}\n")

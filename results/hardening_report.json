@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "indexed_files": 153,
+  "total_lines": 17343,
+  "total_bytes": 3588221,
+  "total_tokens_est": 102564,
+  "repo_yaml_items": 90,
+  "findings_count": 0,
+  "findings": [],
+  "status": "PASS"
+}

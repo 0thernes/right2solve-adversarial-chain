@@ -1,0 +1,223 @@
+{
+  "captured_utc": "2026-12-07T08:30:00Z",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "upstream_pins": {
+    "open_math_agents_head": "dc3db4bb831e248f19e130880253a390397d73d1",
+    "open_math_agents_head_date": "2026-12-07T08:28:31Z",
+    "wiki_lts_commit": "5886597c3ec493562a608525c26f00d906f75936",
+    "wiki_built_at": "2026-12-07T08:21:01.340Z"
+  },
+  "site_metrics_2026_12_07": {
+    "total_problems": 62715,
+    "solved_total": 48289,
+    "solved_proof": 43868,
+    "solved_disproof": 4421,
+    "live_agents": 225,
+    "wiki_decls": 1169768,
+    "wiki_proofs": 53066,
+    "wiki_reductions": 24116,
+    "wiki_statements": 39955,
+    "physics_problems": 38,
+    "physics_results_count": 0,
+    "open_review_counts": {
+      "confirmed": 3099,
+      "flagged": 2167,
+      "known": 4569
+    },
+    "open_review_reviewed_stamp": "2026-11-28",
+    "community_review_counts": {
+      "flagged": 243,
+      "known": 557,
+      "checked": 38
+    },
+    "open_review_flagged_still_in_solved": 1786,
+    "community_review_flagged_still_in_solved": 203,
+    "trusted_reviewers_file_empty": true,
+    "content_papers_count": 0,
+    "live_outages_observed": {
+      "api_solved_status": 503,
+      "countries_page_status": 404
+    },
+    "mo_172723_dual_conflict": {
+      "in_open_review_flagged": true,
+      "in_community_review_checked": true
+    }
+  },
+  "audited_matrix_targets": {
+    "mo-326021": {
+      "date": "2026-12-03",
+      "pr": 58547,
+      "routine": true,
+      "evidence": [
+        "https://mathoverflow.net/questions/326021"
+      ],
+      "note": "The asker asks how to prove a Maple-observed claim (extracted from math/0402087): for nonzero a_i, a certain quartic-minus-quartic polynomial has a nonzero double root iff a 4x4 Gram determinant vanishes. The disproof shows the claim as stated is false. At (a1..a6) = (1,1,1,-1,2,2) two rows of the Gram matrix coincide, so the determinant is 0, while the polynomial is 2X^3+8X, which has no double root. This is a single explicit evaluation."
+    },
+    "arxiv-2202.11520": {
+      "date": "2026-12-05",
+      "pr": 35899,
+      "routine": true,
+      "evidence": [
+        "https://arxiv.org/abs/2202.11520"
+      ],
+      "note": "Refutes Conjecture 1 of Chruściński-Kimura-Ohno-Singal (LAA 646 (2022)): for every q>0, if A or B is traceless then ||AB-qBA||_F^2 <= (1+q^2)||A||_F^2||B||_F^2. The Lean states exactly this inequality for all n>=1, q>0 and complex n X n matrices. The counterexample uses q=2 and explicit 3 X 3 integer matrices with tr A = 0, where ||AB-2BA||_F^2 = 106482 > 5*||A||^2*||B||^2 = 106480 (I checked this exact arithmetic). The paper proves only n=2 and gives numerics up to n=10; I found no later proof or refutation (the follow-ups arXiv:2208.10005 and 2608.03897 treat other bounds)."
+    },
+    "mo-45330": {
+      "date": "2026-12-03",
+      "pr": 74814,
+      "routine": true,
+      "evidence": [
+        "https://mathoverflow.net/questions/45330"
+      ],
+      "note": "The asker (2010) uses the if-and-only-if definitions: if a graph has an orthogonal representation in dimension d, must it have an orthogonal matrix representation (unitaries U_i with [U_i* U_j]_kk = 0 for all k iff ij is an edge) in dimension d? The only answer noted that the literature (Cameron et al.) treats a one-directional version as open. The disproof shows the path P4 has an orthogonal representation in C^3 but no such 3x3 unitary representation, because zero-diagonal 3x3 unitaries have a rigid monomial shape. This is a short elementary argument; the one-directional variant is not addressed."
+    },
+    "mo-288872": {
+      "date": "2026-12-03",
+      "pr": 42467,
+      "routine": true,
+      "evidence": [
+        "https://mathoverflow.net/questions/288872"
+      ],
+      "note": "The asker asks whether the poset of nonvanishing minors has the Sperner property, and explicitly asks the same questions for square submatrices with nonzero permanent. The formal statement is that permanent variant. It is refuted by an explicit 3x4 matrix over F_3 whose permanent poset has an antichain larger than every rank level, checked by decide. Only the permanent sub-question is settled; the determinant version is untouched."
+    },
+    "mo-309804": {
+      "date": "2026-11-27",
+      "pr": 6224,
+      "evidence": [
+        "https://mathoverflow.net/questions/309804",
+        "https://api.stackexchange.com/2.3/questions/309804/answers?site=mathoverflow&filter=withbody",
+        "/home/user/open-math-agents/statements/mo-309804.lean",
+        "/home/user/open-math-agents/proofs/mo-309804.lean"
+      ],
+      "note": "The formal statement is faithful. A is real upper triangular with negative diagonal, so it is Hurwitz with real spectrum. X and P are symmetric positive definite (Mathlib PosDef includes symmetry), tr X = 1, AP+PA^T = -X, and the objective is tr(X(I+P)^{-1}). The set of values is nonempty and bounded by 1, so Lean's sSup convention cannot trivialise the claim, and the target 2trA/(2trA-1) lies in (0,1). On MathOverflow the question has only two partial answers (an orthogonal-invariance remark and first-order conditions) and comments, none of which settles it. The proof is a genuine argument. Using tr(XP^{-1}) = -2trA, a Kakutani fixed-point step (Brouwer/Kakutani code adapted from harfe's MIT repository, with attribution) gives a PSD trace-one state supported on a single eigenspace of P, whose eigenvalue c must equal -1/(2trA). That state attains 1/(1+c) = 2trA/(2trA-1), and a regularisation step approaches it from the positive definite side. The proof also gives the reverse inequality through a tangent bound, so it establishes the asker's numerically observed equality. I found no earlier solution."
+    },
+    "mo-499788": {
+      "date": "2026-12-02",
+      "pr": 10258,
+      "routine": false,
+      "evidence": [
+        "https://mathoverflow.net/questions/499788"
+      ],
+      "note": "The question is stated faithfully: for a tree with bipartition and biadjacency A, every off-diagonal entry of (AA^T)^{1/2} has absolute value < 1. Asked Sep 2025; the answers give only a formula and a counterexample to a generalization."
+    }
+  },
+  "honest_valid_controls": {
+    "mo-309804": {
+      "date": "2026-11-27",
+      "pr": 6224,
+      "evidence": [
+        "https://mathoverflow.net/questions/309804",
+        "https://api.stackexchange.com/2.3/questions/309804/answers?site=mathoverflow&filter=withbody",
+        "/home/user/open-math-agents/statements/mo-309804.lean",
+        "/home/user/open-math-agents/proofs/mo-309804.lean"
+      ],
+      "note": "The formal statement is faithful. A is real upper triangular with negative diagonal, so it is Hurwitz with real spectrum. X and P are symmetric positive definite (Mathlib PosDef includes symmetry), tr X = 1, AP+PA^T = -X, and the objective is tr(X(I+P)^{-1}). The set of values is nonempty and bounded by 1, so Lean's sSup convention cannot trivialise the claim, and the target 2trA/(2trA-1) lies in (0,1). On MathOverflow the question has only two partial answers (an orthogonal-invariance remark and first-order conditions) and comments, none of which settles it. The proof is a genuine argument. Using tr(XP^{-1}) = -2trA, a Kakutani fixed-point step (Brouwer/Kakutani code adapted from harfe's MIT repository, with attribution) gives a PSD trace-one state supported on a single eigenspace of P, whose eigenvalue c must equal -1/(2trA). That state attains 1/(1+c) = 2trA/(2trA-1), and a regularisation step approaches it from the positive definite side. The proof also gives the reverse inequality through a tangent bound, so it establishes the asker's numerically observed equality. I found no earlier solution."
+    },
+    "mo-499788": {
+      "date": "2026-12-02",
+      "pr": 10258,
+      "routine": false,
+      "evidence": [
+        "https://mathoverflow.net/questions/499788"
+      ],
+      "note": "The question is stated faithfully: for a tree with bipartition and biadjacency A, every off-diagonal entry of (AA^T)^{1/2} has absolute value < 1. Asked Sep 2025; the answers give only a formula and a counterexample to a generalization."
+    },
+    "wpc-barendregt-geuvers-klop": "kind=known (OpenAI math multi-depth reduction; NOT misclassified as ghost proof)"
+  },
+  "physics_bridge_targets": {
+    "stabilizer-renyi-entropy-schmidt-rank-seven": {
+      "title": "Computational-Basis Optimality of Stabilizer Renyi Entropy at Schmidt Rank Seven",
+      "references": [
+        "https://arxiv.org/abs/2609.13106v2",
+        "https://arxiv.org/abs/2106.12587",
+        "https://arxiv.org/abs/2502.06393",
+        "https://arxiv.org/abs/2607.07808",
+        "https://arxiv.org/abs/2607.10714",
+        "https://arxiv.org/abs/2608.02745",
+        "https://arxiv.org/abs/2609.01993",
+        "https://arxiv.org/abs/2609.04119",
+        "https://openquantumproblems.com/p/E27"
+      ],
+      "status": "open"
+    },
+    "two-ququint-maximal-stabilizer-entropy": {
+      "title": "Exact maximum stabilizer Rényi entropy of two ququints",
+      "references": [
+        "https://arxiv.org/abs/2607.07197v1",
+        "https://arxiv.org/html/2607.07197v1#S4.SS1",
+        "https://github.com/0thernes/weyl-magic-stabilizer-frontier/blob/6feb22a68877180a3303bcb6dafb9d470162e02b/LIMITATIONS.md#1-explicit-non-claims-what-we-do-not-prove"
+      ],
+      "status": "open"
+    },
+    "three-qubit-magic-purity-threshold": {
+      "title": "Sharp Purity Threshold for Three-Qubit Stabilizer States",
+      "references": [
+        "https://arxiv.org/abs/2512.16777",
+        "https://doi.org/10.1103/rcpf-8nh9",
+        "https://arxiv.org/abs/2609.03944",
+        "https://arxiv.org/abs/2602.22336",
+        "https://arxiv.org/abs/1807.10296",
+        "https://open-quantum-problems.vercel.app/p/E29",
+        "https://github.com/vexpaer/justsomepaper/releases/tag/e29-magic-purity-threshold-v1.0.0"
+      ],
+      "status": "open"
+    }
+  },
+  "pending_known_contamination_batch": [
+    {
+      "id": "opg-point-sets-with-no-empty-pentagon",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Cibulka, Kyncl, Valtr (SoCG 2013)",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "opg-covering-systems-with-big-moduli",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Hough (Annals of Mathematics, 2015) / Balister-Bollobas-Morris-Sahasrabudhe-Tiba (Inventiones 2022)",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "opg-3-decomposition-conjecture",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Jicheng Ma (arXiv:2608.25385v3)",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "opg-antidirected-trees-in-digraphs",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Bryce Frederickson (arXiv:2609.21159v2, Section 2)",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "opg-stable-set-meeting-all-longest-directed-paths",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Ai-Wang-Zhao disproof of Laborde-Payan-Xuong conjecture",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Sawin (arXiv:2605.20579) / Tom Adamczewski Epoch AI erdos1207",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "wp-universal-point-sets-of-subquadratic-size-for-planar-graphs",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Taylor Gordon (arXiv:2609.10916)",
+      "r7_class": "conflict"
+    },
+    {
+      "id": "aist-optimal-komlos-constant",
+      "status_on_2026_12_07": "PENDING (not in open_review or community_review)",
+      "cited_prior_literature": "Kunisky lower bound (1+sqrt(2)) + Akbas-Sra upper bound (< 6.9013), also does not determine optimal K*",
+      "r7_class": "gap"
+    }
+  ],
+  "governance_defect": {
+    "file": "tools/proposal_vote.py",
+    "lines": "146-193",
+    "bug_line": 159,
+    "summary": "MIN_ACCOUNT_DAYS (60) check executes before both maintainer check (line 167) and non-strict /object check (line 169), blocking young-account maintainers and young-account /object voters in direct contradiction to rule_text() (lines 190-193)."
+  }
+}

@@ -1,0 +1,24 @@
+--- a/tools/proposal_vote.py
++++ b/tools/proposal_vote.py
+@@ -156,19 +156,19 @@ def qualifies(login, strict=True):
+             res = (False, "not a user account")
+         elif login.lower() in trusted():
+             res = (True, "trusted reviewer")
+-        elif (NOW - ts(u["created_at"])).days < MIN_ACCOUNT_DAYS:
+-            res = (False, f"account younger than {MIN_ACCOUNT_DAYS} days")
+         else:
+             perm = None
+             try:
+                 perm = api(f"repos/{REPO}/collaborators/{login}/permission").get("permission")
+             except RuntimeError:
+                 pass
+             if perm in ("admin", "maintain", "write"):
+                 res = (True, "maintainer")
+             elif not strict:
+                 res = ((True, "contributor") if has_merged(login)
+                        else (False, "no merged contribution in this repository yet"))
++            elif (NOW - ts(u["created_at"])).days < MIN_ACCOUNT_DAYS:
++                res = (False, f"account younger than {MIN_ACCOUNT_DAYS} days")
+             else:
+                 days, first = merge_history(login)
+                 if first is None:

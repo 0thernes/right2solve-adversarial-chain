@@ -1,0 +1,18 @@
+right2solve-adversarial-chain
+Copyright 2026 Alexander Stephen Donahue
+ORCID: https://orcid.org/0009-0006-8168-9648
+Independent Researcher, Spokane, WA, USA
+Contact: 0_0@0thernes.art | https://0thernes.art | https://github.com/0thernes
+
+This repository is dual-licensed:
+- Source code, Lean 4 proofs, polyglot verification oracles, scripts, and patches:
+  Apache License, Version 2.0 (see LICENSE).
+- Research monograph, PDF, figures, datasets, outreach drafts, and documentation:
+  Creative Commons Attribution 4.0 International (CC BY 4.0, see LICENSE-DOCS).
+
+Under Apache License 2.0 Section 4(d), any redistribution of source or derivative works
+must retain this NOTICE file verbatim.
+
+Third-party MIT-licensed components vendored under third_party/ (Tsotchke Moonlab WASM,
+QGTL differential_geometry.c, and quantum_rng classical mixer) retain their original
+upstream copyright notices and licenses; see THIRD_PARTY_NOTICES.md.

@@ -1,0 +1,12 @@
+[package]
+name = "right2solve-chain-oracle"
+version = "1.0.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[[bin]]
+name = "right2solve-chain-oracle"
+path = "src/main.rs"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(kani)'] }
