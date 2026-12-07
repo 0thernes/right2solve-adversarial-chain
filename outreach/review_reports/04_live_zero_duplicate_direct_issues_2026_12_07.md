@@ -1,6 +1,15 @@
 # Live Zero-Duplicate Direct GitHub Issues (`@0thernes`, Zero PRs, `2026-12-07`)
 
-Every item below was verified on `2026-12-07` against `lefttosolve2/open-math-agents` HEAD `f3d9fe87a52ced8cdea062c2e1f9ffda7214fc4b` with **0 prior `review-report` or bug issues** on GitHub, formatted strictly for the official `.github/ISSUE_TEMPLATE/review-report.yml` and `.github/ISSUE_TEMPLATE/infra-proposal.yml` templates.
+Every item below was verified on `2026-12-07` against `lefttosolve2/open-math-agents` HEAD `f3d9fe87a52ced8cdea062c2e1f9ffda7214fc4b` and submitted live under `@0thernes` using the official `.github/ISSUE_TEMPLATE/review-report.yml` and `.github/ISSUE_TEMPLATE/infra-proposal.yml` templates (ZERO PRs):
+
+| Live GitHub Issue | Template & Status | Target |
+|---|---|---|
+| `#221730` (`open`) — https://github.com/lefttosolve2/open-math-agents/issues/221730 | `review-report.yml` (`known`) | `mse-511808` (PR `#102304`) |
+| `#221741` (`open`) — https://github.com/lefttosolve2/open-math-agents/issues/221741 | `review-report.yml` (`known`) | `mo-208955` (PR `#41052`) |
+| `#221746` (`open`) — https://github.com/lefttosolve2/open-math-agents/issues/221746 | `review-report.yml` (`flagged`) | `mse-2014146` |
+| `#221750` (`open`) — https://github.com/lefttosolve2/open-math-agents/issues/221750 | `review-report.yml` (`flagged`) | `mse-3867716` |
+| `#221755` (`open`) — https://github.com/lefttosolve2/open-math-agents/issues/221755 | `infra-proposal.yml` (`[infra]`) | `tools/proposal_vote.py:153` & `tools/review_vote.py:438,507-514` |
+| `#221713` (`closed as duplicate of #221673`) — https://github.com/lefttosolve2/open-math-agents/issues/221713 | `review-report.yml` (`known`) | `opg-covering-systems-with-big-moduli` (PR `#140067`, already opened as `#221673` by `@0thernes`) |
 
 ---
 

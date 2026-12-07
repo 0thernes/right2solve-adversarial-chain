@@ -1,9 +1,9 @@
 {
   "version": "1.1.0",
   "indexed_files": 159,
-  "total_lines": 18018,
-  "total_bytes": 3661731,
-  "total_tokens_est": 107135,
+  "total_lines": 18032,
+  "total_bytes": 3663712,
+  "total_tokens_est": 107275,
   "repo_yaml_items": 90,
   "findings_count": 0,
   "findings": [],

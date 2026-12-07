@@ -3,9 +3,9 @@
 Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERSION=1.1.0`).
 
 - **Total Indexed Files:** `159`
-- **Total Text Lines:** `18,018`
-- **Total Indexed Bytes:** `3,661,731`
-- **Total Estimated Tokens (whitespace-delimited):** `107,135`
+- **Total Text Lines:** `18,032`
+- **Total Indexed Bytes:** `3,663,712`
+- **Total Estimated Tokens (whitespace-delimited):** `107,275`
 - **Automated Findings Detected:** `0`
 
 ## Complete File-by-File Index
@@ -20,7 +20,7 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `.zenodo.json` | 28 | 1,417 | 145 | `ok` |
 | `AGENTS.md` | 29 | 3,718 | 423 | `ok` |
 | `CHANGELOG.md` | 30 | 3,692 | 387 | `ok` |
-| `CHECKSUMS.sha256` | 150 | 14,441 | 300 | `ok` |
+| `CHECKSUMS.sha256` | 152 | 14,713 | 304 | `ok` |
 | `CITATION.cff` | 27 | 897 | 87 | `ok` |
 | `CLAIMS.md` | 21 | 8,787 | 1,229 | `ok` |
 | `CLAUDE.md` | 1 | 11 | 1 | `ok` |
@@ -30,7 +30,7 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `LICENSE` | 201 | 11,355 | 1,580 | `ok` |
 | `LICENSE-DOCS` | 17 | 751 | 103 | `ok` |
 | `LIMITATIONS.md` | 23 | 4,735 | 599 | `ok` |
-| `MANIFEST.sha256` | 150 | 14,441 | 300 | `ok` |
+| `MANIFEST.sha256` | 152 | 14,713 | 304 | `ok` |
 | `MANIFEST.sha256.tsq` | 0 | 59 | 0 | `binary` |
 | `MANIFEST.sha256.tsr` | 0 | 5,995 | 0 | `binary` |
 | `NOTICE` | 18 | 932 | 105 | `ok` |
@@ -71,7 +71,7 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `docs/glossary.md` | 12 | 2,270 | 291 | `ok` |
 | `docs/operations.md` | 13 | 1,266 | 136 | `ok` |
 | `docs/preregistration.md` | 25 | 2,837 | 334 | `ok` |
-| `docs/run-log.md` | 14 | 1,947 | 219 | `ok` |
+| `docs/run-log.md` | 15 | 2,322 | 259 | `ok` |
 | `docs/threat-model.md` | 14 | 2,445 | 307 | `ok` |
 | `docs/adr/0001-zero-mathlib-six-kernel-architecture.md` | 6 | 1,086 | 128 | `ok` |
 | `docs/adr/0002-polyglot-differential-and-quantum-separation.md` | 8 | 1,036 | 119 | `ok` |
@@ -114,7 +114,7 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `outreach/review_reports/01_mo-326021_duality_and_codim2_erratum.md` | 24 | 2,732 | 360 | `ok` |
 | `outreach/review_reports/02_mo-45330_strict_iff_vs_oneway_note.md` | 14 | 2,072 | 255 | `ok` |
 | `outreach/review_reports/03_eight_pending_known_contamination_reports.md` | 44 | 4,268 | 455 | `ok` |
-| `outreach/review_reports/04_live_zero_duplicate_direct_issues_2026_12_07.md` | 92 | 10,936 | 1,381 | `ok` |
+| `outreach/review_reports/04_live_zero_duplicate_direct_issues_2026_12_07.md` | 101 | 11,998 | 1,473 | `ok` |
 | `paper/main.tex` | 337 | 35,390 | 3,678 | `ok` |
 | `paper/references.bib` | 104 | 3,228 | 412 | `ok` |
 | `paper/figures/fig1_qbw_continuum.pdf` | 0 | 35,359 | 0 | `binary` |
