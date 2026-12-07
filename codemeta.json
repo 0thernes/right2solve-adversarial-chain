@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "right2solve-adversarial-chain",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-Mathlib six-kernel Lean 4.35.0 formal refutations, continuum matrix inequalities, unitary rigidity classifications, quantum stabilizer invariants, and live 2026-12-07 Left to Solve governance errata.",
   "dateCreated": "2026-12-07",
   "dateModified": "2026-12-07",

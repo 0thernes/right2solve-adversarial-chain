@@ -1,6 +1,6 @@
 {
   "title": "right2solve-adversarial-chain: Zero-Mathlib Six-Kernel Formal Refutations, Continuum Bounds, and Live Governance Errata for Left to Solve",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "upload_type": "software",
   "publication_date": "2026-12-07",
   "description": "Zero-overlap, five-link formal mathematics and forensic errata suite targeting lefttosolve.com, wiki.lefttosolve.com, and github.com/lefttosolve2/open-math-agents (snapshot 2026-12-07). Verified across six independent Lean 4.35.0 kernels with zero Mathlib and zero Classical.choice, cross-checked by Safe Rust, Zig, ISO C11, x86-64 NASM Assembly, C++20, Eshkol AD, Moonlab WASM, QGTL C, and Python oracles.",

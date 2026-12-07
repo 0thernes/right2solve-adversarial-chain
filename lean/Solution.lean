@@ -14,6 +14,7 @@ open Right2SolveChain.Link2
 open Right2SolveChain.Link3
 open Right2SolveChain.Link4
 open Right2SolveChain.Link5
+open Right2SolveChain.Link6
 open Right2SolveChain.AdversarialTests
 
 theorem link1_syzygy_and_codim2 :
@@ -63,5 +64,10 @@ theorem link5_governance_soundness :
       qualifiesBuggy v false = false ∧ qualifiesSpec v false = true) ∧
     (∀ v : VoterProfile, ∀ strict : Bool, qualifiesFixed v strict = qualifiesSpec v strict) :=
   ⟨buggy_blocks_young_objection, fixed_matches_spec⟩
+
+theorem link6_formalization_collapse_metatheory :
+    (∀ n : Nat, 3 ≤ n → ((n - 1) + 1 % n ≠ 0) ∧ (((n - 1) + 1) % n = 0)) ∧
+    (∀ s : CommReviewState, reviewDisjoint s → reviewDisjoint (recordFlagFixed s)) :=
+  ⟨holyhedron_precedence_bug_all_n, review_vote_fixed_preserves_disjointness⟩
 
 end Solution

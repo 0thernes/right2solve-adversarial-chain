@@ -1,7 +1,7 @@
 # AGENTS.md — Canonical Agent Instructions (`right2solve-adversarial-chain`)
 
 ## Purpose
-`right2solve-adversarial-chain` (v1.0.0) is a zero-overlap, five-link adversarial formal-errata, disproof, continuum-refutation, and strategic-governance verification repository targeting `lefttosolve.com`, `wiki.lefttosolve.com`, and `github.com/lefttosolve2/open-math-agents` (live snapshot pinned `2026-12-07`, HEAD `dc3db4bb831e248f19e130880253a390397d73d1`, wiki commit `5886597c3ec493562a608525c26f00d906f75936`).
+`right2solve-adversarial-chain` (`v1.1.0`, `https://github.com/0thernes/right2solve-adversarial-chain`) is a zero-overlap, six-link adversarial formal-errata, disproof, continuum-refutation, and live-catalog soundness verification repository targeting `lefttosolve.com`, `wiki.lefttosolve.com`, and `github.com/lefttosolve2/open-math-agents` (live snapshots pinned `2026-12-07`, HEAD `dc3db4bb` & `f3d9fe87`, wiki commit `5886597c`).
 
 ## Build Standard v1.2.0 Hard Rules (`R1`–`R8`)
 - **R1–R3:** Zero commit/push friction. Commit straight to `main`. No branch protection, no commit/tag GPG signing requirement, no git hooks, no blocking CI gates; CI is strictly informational.
@@ -12,7 +12,7 @@
 
 ## Author & Legal Hygiene
 - **Author / Copyright Holder:** `Alexander Stephen Donahue` (`Independent Researcher, Spokane, WA, USA`, ORCID `0009-0006-8168-9648`, `0_0@0thernes.art`).
-- Never assert `"0thernes LLC"` as a legal affiliation or copyright holder; use `0thernes` strictly as the research lab / GitHub handle and `Right2Solve` as the dedicated LTS errata account handle.
+- Never assert `"0thernes LLC"` as a legal affiliation or copyright holder; use `0thernes` as the sole GitHub account and Left to Solve contributor handle (`https://lefttosolve.com/a/0thernes`), with `https://github.com/0thernes/right2solve` hosting the companion `Right2Solve.com` platform and `https://github.com/0thernes/right2solve-adversarial-chain` hosting this formal errata suite.
 - Dual-licensed: code under `Apache-2.0` (`LICENSE`), papers/docs/data under `CC-BY-4.0` (`LICENSE-DOCS`).
 
 ## One-Word Commands (`justfile`)

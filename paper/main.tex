@@ -33,7 +33,7 @@
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\footnotesize A.\ S.\ Donahue --- Right2Solve Adversarial Errata Chain (v1.0.0)}
+\fancyhead[L]{\footnotesize A.\ S.\ Donahue --- Right2Solve Adversarial Errata Chain (v1.1.0)}
 \fancyhead[R]{\footnotesize\thepage}
 \fancyfoot[C]{\footnotesize Alexander Stephen Donahue $\cdot$ Independent Researcher, Spokane, WA, USA $\cdot$ ORCID \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648} $\cdot$ CC BY 4.0}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -56,22 +56,23 @@ for Left to Solve}
 \small Independent Researcher, Spokane, WA, USA\\
 \small ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648} $\cdot$ \texttt{0\_0@0thernes.art} $\cdot$ \url{https://0thernes.art}}
 
-\date{December 7, 2026 (Artifact v1.0.0)}
+\date{December 7, 2026 (Artifact v1.1.0)}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We present a zero-overlap, five-link formal mathematics and forensic errata study targeting \code{lefttosolve.com}, \code{wiki.lefttosolve.com}, and \code{github.com/lefttosolve2/open-math-agents} (pinned commit \code{dc3db4bb831e248f19e130880253a390397d73d1}, December~7, 2026). All five links are unified by exact matrix-invariant degeneracy, bilinear non-degeneracy, and formal soundness obstructions, and every mathematical theorem is mechanized in Lean~4.35.0 with \textbf{zero Mathlib} and \textbf{zero \code{Classical.choice}}, verified across six independent local Lean kernels (\code{lean}, \code{leanchecker --fresh}, \code{leanchecker-paranoid --fresh}, \code{nanoda_bin}, \code{con-leche --verified}, and \code{con-ron --verified}) plus six polyglot computational oracles (Safe Rust, Zig, ISO~C11 + hand-written x86-64 NASM Assembly, C++20 \code{constexpr}, Eshkol native automatic differentiation, and Python) sharing exact FNV-1a64 digest parity (\code{0xe555d9d202f05412}).
+We present a zero-overlap, six-link formal mathematics and forensic errata study targeting \code{lefttosolve.com}, \code{wiki.lefttosolve.com}, and \code{github.com/lefttosolve2/open-math-agents} (pinned live snapshots \code{dc3db4bb} and \code{f3d9fe87}, December~7, 2026; $53{,}820$ merged proofs, $40{,}092$ statements, $24{,}392$ reductions, and $16{,}315$ unreviewed queue items). All six links are unified by exact matrix-invariant degeneracy, bilinear non-degeneracy, and formal soundness obstructions, and every mathematical theorem is mechanized in Lean~4.35.0 with \textbf{zero Mathlib} and \textbf{zero \code{Classical.choice}} ($70$ audited theorems, $13$ strictly axiom-free), verified across six independent local Lean kernels (\code{lean}, \code{leanchecker --fresh}, \code{leanchecker-paranoid --fresh}, \code{nanoda_bin}, \code{con-leche --verified}, and \code{con-ron --verified}) plus six polyglot computational oracles (Safe Rust, Zig, ISO~C11 + hand-written x86-64 NASM Assembly, C++20 \code{constexpr}, Eshkol native automatic differentiation, and Python) sharing exact FNV-1a64 digest parity (\code{0xe555d9d202f05412}).
 First, for \code{mo-326021} (PR~\#58547, marked \code{confirmed}), we prove the universal Murakami--Yano syzygy $c_2^2 - 4c_3c_1 = 16(abcdef)^2\det(G_{\mathrm{MY}})$, classify the exact $24/720$ valid tetrahedral edge-labelings in $S_6$ (exposing the $c \leftrightarrow f$ face--star swap in MO-326021 and LTS), and prove that even after repairing $c \leftrightarrow f$ a codimension-2 degeneracy locus breaks the naive double-root equivalence.
 Second, for \code{arxiv-2202.11520} (PR~\#35899), we upgrade LTS's single-point $q=2$ refutation of Conjecture~1 of Chru\'sci\'nski--Kimura--Ohno--Singal (\emph{Linear Algebra Appl.}~646, 2022) to an analytic continuum refutation covering \emph{every} real $q \in \R \setminus \{0,1\}$, prove a new 5-square sum-of-squares identity establishing the $n=2$ bound for all real $q \in \R$ (extending Theorem~2.1 to $q \le 0$), and prove sharpness of $\rank(B) \ge 2$ via universal rank-1 symmetric and nilpotent bounds.
 Third, for \code{mo-45330} (PR~\#74814), we prove $U(3)$ zero-diagonal monomial 3-cycle rigidity over arbitrary star integral domains, completely classify strictly $U(3)$-representable graphs (complete $k$-partite components, $k \le 3$), and prove a sharp $d=3 \to d=4$ transition in $S_4 \subset O(4) \subset U(4)$ ($168$ strict representations of $P_4$, exact path ceiling $P_8$ realizable and $P_9$ impossible).
 Fourth, for \code{mo-288872} (PR~\#42467) and LTS's \code{/api/physics} quantum suite, we establish permanent-vs-determinantal minor poset separation across $\F_3$ and $\Q$, prove exact stabilizer purity $P(\psi)=49/625$ for the entangled two-ququint cubic-norm Alltop phase via mod-5 Hessian non-degeneracy, and verify the three-qubit stabilizer cardinality $|\mathcal{S}_3|=1080$ and purity-inradius equivalence $2/15 \leftrightarrow 1/120$.
-Fifth, we formally prove two ordering defects at \code{tools/proposal_vote.py:159} (blocking young-account maintainers and \code{/object} voters), provide a verified patch, and document eight unreviewed \code{PENDING} solves citing published proofs in their own headers.
+Fifth, we formally prove two ordering defects at \code{tools/proposal_vote.py:153} (also imported at \code{tools/review_vote.py:438}, blocking young-account maintainers and \code{/object} voters) and a split-brain state-machine bug at \code{tools/review_vote.py:507--514}.
+Sixth, we audit all $53{,}820$ merged proofs and the top review queue at HEAD \code{f3d9fe87}, mechanizing a zero-axiom formalization-collapse metatheory covering free-\code{Prop} record vacuums (\code{wpc-hilbert-twelfth-problem}), unconstrained predicate-model refutations (\code{wpc-final-state-conjecture}, \code{wp-bost-conjecture}), operator-precedence bugs (\code{holyhedron}), non-enforced choice hypotheses (\code{mse-2014146}), and elementary circulant row/column-sum invariance (\code{mo-208955}).
 \end{abstract}
 
 \noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\footnotesize
-\textbf{How to Cite \& Licensing:} Donahue, A.\ S.\ (2026). \emph{Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds, Unitary Rigidity Transitions, and Live Governance Errata for Left to Solve}, v1.0.0. Independent Research Monograph, ORCID \texttt{0009-0006-8168-9648}. Code/Lean/Oracles/Patches: \textbf{Apache-2.0} (retain \texttt{NOTICE}); Manuscript/Figures/Data: \textbf{CC BY 4.0}. Explicit non-claims: $0/2{,}000$ grand open conjectures retired; open global lower bounds in \texttt{/api/physics} remain open (Section~\ref{sec:limitations}).
+\textbf{How to Cite \& Licensing:} Donahue, A.\ S.\ (2026). \emph{Zero-Mathlib Six-Kernel Formal Refutations, Continuum Matrix Bounds, Unitary Rigidity Transitions, and Live Governance Errata for Left to Solve}, v1.1.0. Independent Research Monograph, ORCID \texttt{0009-0006-8168-9648}, GitHub \code{0thernes/right2solve-adversarial-chain}. Code/Lean/Oracles/Patches: \textbf{Apache-2.0} (retain \texttt{NOTICE}); Manuscript/Figures/Data: \textbf{CC BY 4.0}. Explicit non-claims: $0/2{,}000$ grand open conjectures retired; open global lower bounds in \texttt{/api/physics} remain open (Section~\ref{sec:limitations}).
 }}
 
 \section{Introduction and Epistemic Architecture}
@@ -82,7 +83,7 @@ Yet high-throughput Lean acceptance guarantees only that a proof inhabits its \e
 
 To avoid duplicating prior audits, every mathematical target in this monograph is strictly disjoint from our twelve earlier repositories. We organize our results across four explicit epistemic tiers:
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
-  \item \textbf{Tier 1 (Formal Core):} 59 audited theorems in zero-Mathlib, zero-\code{Classical.choice} Lean~4.35.0, checked independently by all six local kernels (\code{lean}, \code{leanchecker --fresh}, \code{leanchecker-paranoid --fresh}, \code{nanoda_bin}, \code{con-leche --verified}, \code{con-ron --verified}), Palomar signature parity, and a live negative tamper test.
+  \item \textbf{Tier 1 (Formal Core):} 70 audited theorems (13 strictly axiom-free) in zero-Mathlib, zero-\code{Classical.choice} Lean~4.35.0, checked independently by all six local kernels (\code{lean}, \code{leanchecker --fresh}, \code{leanchecker-paranoid --fresh}, \code{nanoda_bin}, \code{con-leche --verified}, \code{con-ron --verified}), Palomar signature parity (6 theorems), and a live negative tamper test.
   \item \textbf{Tier 2 (Exact Polyglot Oracles):} Independent exact computations in Safe Rust (with \texttt{\#![forbid(\allowbreak unsafe\_code)]}), Zig, ISO~C11 with hand-written x86-64 NASM Assembly, C++20 (\code{constexpr} compile-time assertions), Eshkol compiler-primitive automatic differentiation, and Python, verified to exact bit-for-bit FNV-1a64 digest parity (\code{0xe555d9d202f05412}).
   \item \textbf{Tier 3 (Quantum Simulation \& Classical PRNG Controls):} IEEE-754 float64 replays in Tsotchke Moonlab WASM and QGTL C (\code{numerical_approximation}), plus a pre-registered 64-batch paired control comparing the Tsotchke \code{quantum_rng} deterministic integer mixer against \code{xorshift64*} (\code{classical_prng_control_not_quantum_hardware}), kept strictly outside the formal trust base.
   \item \textbf{Tier 4 (Commit-Pinned Forensic Snapshots):} Live December~7, 2026 JSON snapshots frozen in \code{data/lts_snapshot_2026_12_07.json} with SHA-256 checksums, together with honest valid controls (\code{mo-309804}, \code{mo-499788}, \code{wpc-barendregt-geuvers-klop}).
@@ -254,6 +255,24 @@ In the faithful formalization \code{Link5_GovernanceSoundness.lean} (plus TLA+ m
 
 In addition to live outages observed on December~7, 2026 (\code{/api/solved} HTTP~503, \code{/countries} HTTP~404, \code{content/papers/} empty, and \code{mo-172723} simultaneously \code{open_review.flagged} and \code{community_review.checked}), our forensic scan identified eight unreviewed \code{PENDING} solves (absent from both \code{open_review.json} and \code{community_review.json}) whose own merged Lean file headers explicitly cite published literature---including Hough~\cite{Hough2015} and Balister--Bollob\'as--Morris--Sahasrabudhe--Tiba~\cite{Balister2022} for \code{opg-covering-systems-with-big-moduli}, plus seven additional graph/geometry/combinatorics formalizations cataloged in \code{outreach/review_reports/03_eight_pending_known_contamination_reports.md}. As negative controls, we verified that \code{mo-309804}, \code{mo-499788}, and \code{wpc-barendregt-geuvers-klop} (\code{kind=known}) are faithful and explicitly exclude them from errata filings.
 
+\section{Link 6: Full-Catalog Formalization-Collapse Metatheory and \texorpdfstring{\code{review_vote.py}}{review\_vote.py} Split-Brain}
+\label{sec:link6}
+
+Auditing live \code{lefttosolve2/open-math-agents} HEAD \code{f3d9fe87} ($53{,}820$ merged proofs, $40{,}092$ statements, $24{,}392$ reductions, $16{,}315$ unreviewed queue items) reveals a recurring taxonomy of formalization collapse right at the top of \code{lefttosolve.com/review} alongside unflagged textbook/published solves. In \code{Link6_FormalizationCollapseMetatheory.lean}, we prove the underlying obstructions constructively with zero Mathlib and zero \code{Classical.choice}:
+
+\begin{theorem}[Formalization-Collapse Metatheory and \code{review_vote.py:507--514} Split-Brain]
+\label{thm:link6-collapse}
+\leavevmode
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+  \item \emph{Free-\code{Prop} record vacuum (\code{wpc-hilbert-twelfth-problem}, PR~\#171287):} Any existential theorem over a record carrying unconstrained \code{Prop} fields is universally inhabited by \code{True.intro} for every base type $K$.
+  \item \emph{Unconstrained predicate-model refutation (\code{wpc-final-state-conjecture}, PR~\#204181; \code{wp-bost-conjecture}, PR~\#203976):} Universal quantification over unconstrained predicate records is unconditionally refutable via \code{evolvesTo := False}, even though nontrivial valid models satisfying the claim exist.
+  \item \emph{Modulo operator-precedence collapse (\code{holyhedron}, PR~\#182329):} For every $n \ge 3$ and wrap-around pair $(i, j) = (0, n - 1)$, \texttt{j + 1 \% n != i} evaluates to $n \neq 0$ (true), whereas the intended cyclic guard \texttt{(j + 1) \% n != i} evaluates to $0 \neq 0$ (false).
+  \item \emph{Choice-hypothesis non-enforcement (\code{mse-2014146}):} For every proposition $Q$, $Q \to ((\forall P, P \lor \neg P) \to Q)$ holds unconditionally; passing excluded middle as an argument never forbids classical proofs of $Q$.
+  \item \emph{Arbitrary-dimension circulant row/column sums (\code{mo-208955}, PR~\#41052):} For every $n \ge 1$ and $a : \mathbb{N} \to \mathbb{N}$, every row sum and column sum of the row-circulant matrix $C(a)_{i,j} = a((j + n - i \bmod n)\bmod n)$ equals $\sum_{k=0}^{n-1} a(k)$, explaining why $\|C(a)\|_2 = \sum a_j$ is an elementary classical corollary of normal DFT diagonalization and Schur's test.
+  \item \emph{Review-bot split-brain (\code{tools/review_vote.py:507--514}):} Writing a \code{flagged} entry to \code{community_review.json} without clearing \code{checked} creates a split-brain state (\code{inChecked = true} and \code{inFlagged = true}), whereas clearing \code{checked} preserves disjointness across all $2^3 = 8$ states.
+\end{enumerate}
+\end{theorem}
+
 \section{Six-Kernel, Polyglot, and Quantum Verification Summary}
 \label{sec:verification}
 
@@ -262,18 +281,18 @@ Table~\ref{tab:receipts} records exact executed verification receipts from the c
 \begin{table}[t]
   \centering
   \footnotesize
-  \caption{Executed verification receipts across Tiers 1--3 (\code{right2solve-adversarial-chain} v1.0.0, December 7, 2026).}
+  \caption{Executed verification receipts across Tiers 1--3 (\code{right2solve-adversarial-chain} v1.1.0, December 7, 2026).}
   \label{tab:receipts}
   \begin{tabular}{@{}l@{\hspace{6pt}}l@{\hspace{6pt}}l@{\hspace{6pt}}r@{}}
     \toprule
     \textbf{Tier / Engine} & \textbf{Scope Verified} & \textbf{Axioms / Digest / Metric} & \textbf{Status} \\
     \midrule
-    Lean~4.35.0 (\code{lake build}) & 59 thms, zero Mathlib & \code{[]}/\code{[propext, Quot.sound]} & PASS (13.86\,s) \\
-    \code{leanchecker --fresh} & \code{PalomarSolution} & Independent C++ kernel check & PASS (132.22\,s) \\
-    \code{leanchecker-paranoid} & \code{PalomarSolution} & Paranoid fresh kernel check & PASS (152.86\,s) \\
-    \code{nanoda_bin} (Rust) & 17 roots (11.08\,MB) & \code{permitted=[propext, Quot.sound]} & PASS (11.43\,s) \\
-    \code{con-leche --verified} & 17 exported roots & Independent verified checker & PASS (6.76\,s) \\
-    \code{con-ron --verified} & 17 exported roots & Independent verified checker & PASS (5.08\,s) \\
+    Lean~4.35.0 (\code{lake build}) & 70 thms (13 \code{[]}), 0 Mathlib & \code{[]}/\code{[propext, Quot.sound]} & PASS \\
+    \code{leanchecker --fresh} & \code{PalomarSolution} (6 Links) & Independent C++ kernel check & PASS \\
+    \code{leanchecker-paranoid} & \code{PalomarSolution} (6 Links) & Paranoid fresh kernel check & PASS \\
+    \code{nanoda_bin} (Rust) & 20 exported roots & \code{permitted=[propext, Quot.sound]} & PASS \\
+    \code{con-leche --verified} & 20 exported roots & Independent verified checker & PASS \\
+    \code{con-ron --verified} & 20 exported roots & Independent verified checker & PASS \\
     Lean Negative Tamper Gate & Mutated false $P_9$ & Kernel rejected (\code{rc=1}) & PASS \\
     \midrule
     Safe Rust (\code{forbid(unsafe)}) & 17 invs + 1{,}080 stabs & \code{0xe555d9d202f05412} & PASS (0.31\,s) \\

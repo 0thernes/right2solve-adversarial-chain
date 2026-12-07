@@ -1,8 +1,8 @@
 {
   "oracles": {
     "rust": {
-      "build_s": 0.15,
-      "run_s": 0.083,
+      "build_s": 0.94,
+      "run_s": 0.086,
       "output": {
         "oracle": "safe_rust_forbid_unsafe",
         "link1_s6_valid": 24,
@@ -30,8 +30,8 @@
       }
     },
     "zig": {
-      "build_s": 16.31,
-      "run_s": 0.04,
+      "build_s": 9.06,
+      "run_s": 0.032,
       "output": {
         "oracle": "zig_release_safe",
         "link1_s6_valid": 24,
@@ -59,8 +59,8 @@
       }
     },
     "c11_x86_64_asm": {
-      "build_s": 0.64,
-      "run_s": 0.061,
+      "build_s": 0.59,
+      "run_s": 0.048,
       "output": {
         "oracle": "iso_c11_plus_x86_64_nasm_asm",
         "link1_s6_valid": 24,
@@ -88,8 +88,8 @@
       }
     },
     "cpp20": {
-      "build_s": 1.09,
-      "run_s": 0.187,
+      "build_s": 0.82,
+      "run_s": 0.057,
       "output": {
         "oracle": "cpp20_constexpr_plus_runtime",
         "compile_time_static_asserts": 7,
@@ -118,8 +118,8 @@
       }
     },
     "eshkol_ad": {
-      "build_s": 2.34,
-      "run_s": 0.243,
+      "build_s": 1.19,
+      "run_s": 0.069,
       "output": {
         "oracle": "eshkol_native_ad",
         "link1_double_root_ok": true,
@@ -129,7 +129,7 @@
       }
     },
     "python_reference": {
-      "run_s": 0.261,
+      "run_s": 0.122,
       "output": {
         "oracle": "python_exact_reference",
         "link1_s6_valid": 24,

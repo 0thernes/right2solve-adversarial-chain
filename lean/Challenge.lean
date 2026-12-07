@@ -15,6 +15,7 @@ open Right2SolveChain.Link2
 open Right2SolveChain.Link3
 open Right2SolveChain.Link4
 open Right2SolveChain.Link5
+open Right2SolveChain.Link6
 
 theorem link1_syzygy_and_codim2 :
     (∀ a b c d e f : Int, myDisc a b c d e f = gramDetCleared a b c d e f) ∧
@@ -54,6 +55,11 @@ theorem link5_governance_soundness :
           isMaintainer := false, hasMerged := true, mergedDays := 1, firstMergeDays := 0 }
       qualifiesBuggy v false = false ∧ qualifiesSpec v false = true) ∧
     (∀ v : VoterProfile, ∀ strict : Bool, qualifiesFixed v strict = qualifiesSpec v strict) := by
+  sorry
+
+theorem link6_formalization_collapse_metatheory :
+    (∀ n : Nat, 3 ≤ n → ((n - 1) + 1 % n ≠ 0) ∧ (((n - 1) + 1) % n = 0)) ∧
+    (∀ s : CommReviewState, reviewDisjoint s → reviewDisjoint (recordFlagFixed s)) := by
   sorry
 
 end Challenge

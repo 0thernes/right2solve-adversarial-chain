@@ -31,4 +31,4 @@ just reproduce
 
 | Date (UTC) | Verifier | OS / Arch | Lean 6-Kernel | Polyglot Digest Parity | Quantum / PRNG | Pytest | Tectonic PDF | Notes |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | Alexander Stephen Donahue | Windows 11 x86_64 | PASS (59 thms, 0 `Classical.choice`, 6/6 kernels + tamper gate) | PASS (`0xe555d9d202f05412` across Rust/Zig/C+ASM/C++20/Python + Eshkol AD) | PASS (Moonlab WASM + QGTL C + 64-batch Holm `p=1.0`) | PASS (`14 passed`) | PASS (`287,184 B`, `0.00 pt` hboxes, `9/9` Crossref DOIs) | Clean-room `Audit-Repo.ps1` 77/77 (100.0%), 3 hardening cycles logged |
+| 2026-12-07 | Alexander Stephen Donahue | Windows 11 x86_64 | PASS (70 thms, 13 `[]`, 0 `Classical.choice`, 6/6 kernels + tamper gate) | PASS (`0xe555d9d202f05412` across Rust/Zig/C+ASM/C++20/Python + Eshkol AD) | PASS (Moonlab WASM + QGTL C + 64-batch Holm `p=1.0`) | PASS (`14 passed`) | PASS (`295,092 B`, `0.00 pt` hboxes, `9/9` Crossref DOIs) | Clean-room `Audit-Repo.ps1` 77/77 (100.0%), v1.1.0 6-Link freeze |

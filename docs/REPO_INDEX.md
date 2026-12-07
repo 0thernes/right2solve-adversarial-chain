@@ -1,11 +1,11 @@
 # Repository Master Index & Table of Contents (`docs/REPO_INDEX.md`)
 
-Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERSION=1.0.0`).
+Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERSION=1.1.0`).
 
-- **Total Indexed Files:** `153`
-- **Total Text Lines:** `17,343`
-- **Total Indexed Bytes:** `3,588,221`
-- **Total Estimated Tokens (whitespace-delimited):** `102,564`
+- **Total Indexed Files:** `159`
+- **Total Text Lines:** `18,018`
+- **Total Indexed Bytes:** `3,661,731`
+- **Total Estimated Tokens (whitespace-delimited):** `107,135`
 - **Automated Findings Detected:** `0`
 
 ## Complete File-by-File Index
@@ -18,10 +18,11 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `.gitignore` | 31 | 336 | 37 | `ok` |
 | `.gitleaks.toml` | 14 | 336 | 30 | `ok` |
 | `.zenodo.json` | 28 | 1,417 | 145 | `ok` |
-| `AGENTS.md` | 29 | 3,513 | 410 | `ok` |
-| `CHANGELOG.md` | 15 | 1,951 | 205 | `ok` |
+| `AGENTS.md` | 29 | 3,718 | 423 | `ok` |
+| `CHANGELOG.md` | 30 | 3,692 | 387 | `ok` |
+| `CHECKSUMS.sha256` | 150 | 14,441 | 300 | `ok` |
 | `CITATION.cff` | 27 | 897 | 87 | `ok` |
-| `CLAIMS.md` | 20 | 7,475 | 1,038 | `ok` |
+| `CLAIMS.md` | 21 | 8,787 | 1,229 | `ok` |
 | `CLAUDE.md` | 1 | 11 | 1 | `ok` |
 | `CODE_OF_CONDUCT.md` | 7 | 430 | 52 | `ok` |
 | `CONTRIBUTING.md` | 9 | 898 | 107 | `ok` |
@@ -29,9 +30,12 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `LICENSE` | 201 | 11,355 | 1,580 | `ok` |
 | `LICENSE-DOCS` | 17 | 751 | 103 | `ok` |
 | `LIMITATIONS.md` | 23 | 4,735 | 599 | `ok` |
+| `MANIFEST.sha256` | 150 | 14,441 | 300 | `ok` |
+| `MANIFEST.sha256.tsq` | 0 | 59 | 0 | `binary` |
+| `MANIFEST.sha256.tsr` | 0 | 5,995 | 0 | `binary` |
 | `NOTICE` | 18 | 932 | 105 | `ok` |
-| `README.md` | 110 | 12,362 | 1,285 | `ok` |
-| `REPLICATION.md` | 34 | 2,435 | 312 | `ok` |
+| `README.md` | 111 | 13,141 | 1,342 | `ok` |
+| `REPLICATION.md` | 34 | 2,439 | 313 | `ok` |
 | `ROADMAP.md` | 5 | 850 | 103 | `ok` |
 | `SECURITY.md` | 7 | 697 | 89 | `ok` |
 | `SUPPORT.md` | 4 | 281 | 32 | `ok` |
@@ -54,13 +58,13 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `.hypothesis/constants/747a2e7cc651b89b` | 4 | 517 | 45 | `ok` |
 | `data/MANIFEST.sha256` | 1 | 96 | 2 | `ok` |
 | `data/lts_snapshot_2026_12_07.json` | 223 | 12,831 | 1,249 | `ok` |
-| `dist/Donahue_2026_right2solve_adversarial_chain.pdf` | 0 | 287,184 | 0 | `binary` |
-| `dist/arxiv_submission.tar.gz` | 0 | 106,987 | 0 | `binary` |
+| `dist/Donahue_2026_right2solve_adversarial_chain.pdf` | 0 | 295,092 | 0 | `binary` |
+| `dist/arxiv_submission.tar.gz` | 0 | 108,138 | 0 | `binary` |
 | `docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md` | 66 | 9,208 | 1,050 | `ok` |
 | `docs/HARDENING_LOG.md` | 43 | 10,475 | 1,318 | `ok` |
 | `docs/MASTER_ARCHITECTURAL_PROMPT_V3.md` | 91 | 13,704 | 1,555 | `ok` |
-| `docs/REPO_INDEX.md` | 166 | 10,129 | 1,732 | `ok` |
-| `docs/RIGHT2SOLVE_LTS_ONBOARDING_AND_SPOILER_PLAYBOOK.md` | 120 | 10,654 | 1,222 | `ok` |
+| `docs/REPO_INDEX.md` | 173 | 10,612 | 1,809 | `ok` |
+| `docs/RIGHT2SOLVE_LTS_ONBOARDING_AND_SPOILER_PLAYBOOK.md` | 56 | 6,568 | 760 | `ok` |
 | `docs/architecture.md` | 40 | 3,457 | 325 | `ok` |
 | `docs/configuration.md` | 16 | 1,270 | 144 | `ok` |
 | `docs/faq.md` | 16 | 1,870 | 231 | `ok` |
@@ -75,13 +79,13 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `docs/media/social-preview.png` | 0 | 97,952 | 0 | `binary` |
 | `docs/reviews/red-team-review-v1.md` | 15 | 2,213 | 272 | `ok` |
 | `examples/verify_quick.py` | 28 | 987 | 167 | `ok` |
-| `lean/Challenge.lean` | 59 | 2,415 | 430 | `ok` |
-| `lean/PalomarChallenge.lean` | 69 | 3,081 | 546 | `ok` |
-| `lean/PalomarSolution.lean` | 78 | 3,785 | 578 | `ok` |
-| `lean/Right2SolveChain.lean` | 14 | 507 | 31 | `ok` |
+| `lean/Challenge.lean` | 65 | 2,682 | 476 | `ok` |
+| `lean/PalomarChallenge.lean` | 83 | 3,928 | 707 | `ok` |
+| `lean/PalomarSolution.lean` | 97 | 4,921 | 758 | `ok` |
+| `lean/Right2SolveChain.lean` | 15 | 569 | 33 | `ok` |
 | `lean/STATEMENT_FIDELITY.md` | 11 | 2,951 | 360 | `ok` |
-| `lean/Solution.lean` | 67 | 3,060 | 442 | `ok` |
-| `lean/VerifyAxioms.lean` | 86 | 4,867 | 291 | `ok` |
+| `lean/Solution.lean` | 73 | 3,398 | 488 | `ok` |
+| `lean/VerifyAxioms.lean` | 99 | 5,716 | 332 | `ok` |
 | `lean/lake-manifest.json` | 6 | 161 | 12 | `ok` |
 | `lean/lakefile.toml` | 25 | 467 | 47 | `ok` |
 | `lean/lean-toolchain` | 1 | 25 | 1 | `ok` |
@@ -92,6 +96,7 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `lean/Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean` | 365 | 17,401 | 3,378 | `ok` |
 | `lean/Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean` | 155 | 8,383 | 1,629 | `ok` |
 | `lean/Right2SolveChain/Link5_GovernanceSoundness.lean` | 137 | 6,811 | 844 | `ok` |
+| `lean/Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean` | 230 | 9,876 | 1,616 | `ok` |
 | `lean/Right2SolveChain/NonVacuity.lean` | 81 | 3,142 | 404 | `ok` |
 | `oracles/c_asm/chain_kernels.asm` | 99 | 2,665 | 421 | `ok` |
 | `oracles/c_asm/fuzz_chain.c` | 76 | 2,778 | 387 | `ok` |
@@ -109,7 +114,8 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `outreach/review_reports/01_mo-326021_duality_and_codim2_erratum.md` | 24 | 2,732 | 360 | `ok` |
 | `outreach/review_reports/02_mo-45330_strict_iff_vs_oneway_note.md` | 14 | 2,072 | 255 | `ok` |
 | `outreach/review_reports/03_eight_pending_known_contamination_reports.md` | 44 | 4,268 | 455 | `ok` |
-| `paper/main.tex` | 318 | 31,936 | 3,313 | `ok` |
+| `outreach/review_reports/04_live_zero_duplicate_direct_issues_2026_12_07.md` | 92 | 10,936 | 1,381 | `ok` |
+| `paper/main.tex` | 337 | 35,390 | 3,678 | `ok` |
 | `paper/references.bib` | 104 | 3,228 | 412 | `ok` |
 | `paper/figures/fig1_qbw_continuum.pdf` | 0 | 35,359 | 0 | `binary` |
 | `paper/figures/fig1_qbw_continuum.png` | 0 | 109,823 | 0 | `binary` |
@@ -123,12 +129,12 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `results/audit_repo_final.json` | 831 | 21,340 | 1,923 | `ok` |
 | `results/citation_verification.json` | 127 | 3,379 | 258 | `ok` |
 | `results/hardening_report.json` | 11 | 226 | 20 | `ok` |
-| `results/lean_axioms_verbatim.txt` | 62 | 5,466 | 345 | `ok` |
+| `results/lean_axioms_verbatim.txt` | 73 | 6,503 | 415 | `ok` |
 | `results/moonlab_receipt.json` | 47 | 1,059 | 69 | `ok` |
 | `results/polyglot_oracle_report.json` | 171 | 4,574 | 291 | `ok` |
 | `results/qgtl_receipt.json` | 24 | 665 | 46 | `ok` |
 | `results/qrng_statistical_report.json` | 167 | 2,754 | 196 | `ok` |
-| `results/six_kernel_report.json` | 60 | 1,486 | 104 | `ok` |
+| `results/six_kernel_report.json` | 61 | 1,549 | 105 | `ok` |
 | `scripts/Audit-Repo.ps1` | 249 | 17,055 | 2,308 | `ok` |
 | `scripts/audit-checks.tsv` | 107 | 8,384 | 872 | `ok` |
 | `scripts/audit-repo.sh` | 204 | 14,011 | 1,830 | `ok` |
@@ -143,7 +149,7 @@ Auto-generated deterministic inventory of `right2solve-adversarial-chain` (`VERS
 | `scripts/run_quantum_stack.py` | 174 | 7,136 | 723 | `ok` |
 | `scripts/verify_all.py` | 49 | 2,234 | 213 | `ok` |
 | `scripts/verify_citations.py` | 115 | 4,309 | 399 | `ok` |
-| `scripts/verify_lean_six_kernels.py` | 255 | 11,165 | 922 | `ok` |
+| `scripts/verify_lean_six_kernels.py` | 258 | 11,377 | 925 | `ok` |
 | `stack/chain_qgtl.c` | 130 | 5,723 | 660 | `ok` |
 | `stack/chain_qrng.c` | 192 | 7,905 | 958 | `ok` |
 | `tests/test_claims_falsifiable.py` | 97 | 4,428 | 545 | `ok` |

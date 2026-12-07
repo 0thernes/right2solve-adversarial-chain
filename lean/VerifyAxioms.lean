@@ -73,14 +73,27 @@ import PalomarSolution
 #print axioms Right2SolveChain.AdversarialTests.adv_link3_p3_strict_u3_exists
 #print axioms Right2SolveChain.AdversarialTests.adv_link5_day59_vs_day60_cliff
 
+-- Link 6: Formalization-Collapse Metatheory & review_vote.py Split-Brain
+#print axioms Right2SolveChain.Link6.record_prop_vacuum_universal
+#print axioms Right2SolveChain.Link6.unconstrained_model_universal_refutation
+#print axioms Right2SolveChain.Link6.valid_physical_model_inhabited
+#print axioms Right2SolveChain.Link6.holyhedron_precedence_bug_all_n
+#print axioms Right2SolveChain.Link6.choice_hypothesis_non_enforcement
+#print axioms Right2SolveChain.Link6.circulant_every_row_sum_eq
+#print axioms Right2SolveChain.Link6.circulant_every_col_sum_eq
+#print axioms Right2SolveChain.Link6.review_vote_buggy_creates_split_brain
+#print axioms Right2SolveChain.Link6.review_vote_fixed_preserves_disjointness
+
 -- Solution & PalomarSolution Top-Level Exports
 #print axioms Solution.link1_syzygy_and_codim2
 #print axioms Solution.link2_qbw_complete_dichotomy
 #print axioms Solution.link3_u3_rigidity_and_s4_ceiling
 #print axioms Solution.link4_minor_poset_and_quantum_bridge
 #print axioms Solution.link5_governance_soundness
+#print axioms Solution.link6_formalization_collapse_metatheory
 #print axioms Palomar.main_link1_murakami_yano_duality_and_degeneracy
 #print axioms Palomar.main_link2_qbw_continuum_and_sharp_bounds
 #print axioms Palomar.main_link3_u3_monomial_rigidity_and_d4_transition
 #print axioms Palomar.main_link4_minor_poset_and_stabilizer_geometry
 #print axioms Palomar.main_link5_proposal_vote_soundness
+#print axioms Palomar.main_link6_formalization_collapse_and_review_metatheory

@@ -5,10 +5,10 @@
   "kernels": {
     "lean4_primary": {
       "status": "PASS",
-      "build_seconds": 13.86,
-      "axioms_seconds": 1.58,
-      "audited_theorems": 59,
-      "zero_axiom_theorems": 8,
+      "build_seconds": 2.07,
+      "axioms_seconds": 0.86,
+      "audited_theorems": 70,
+      "zero_axiom_theorems": 13,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -16,11 +16,11 @@
     },
     "leanchecker": {
       "status": "PASS",
-      "seconds": 132.22
+      "seconds": 51.05
     },
     "leanchecker_paranoid": {
       "status": "PASS",
-      "seconds": 152.86
+      "seconds": 63.36
     },
     "nanoda_bin": {
       "status": "PASS",
@@ -28,15 +28,15 @@
         "propext",
         "Quot.sound"
       ],
-      "seconds": 11.43
+      "seconds": 5.24
     },
     "con_leche": {
       "status": "PASS",
-      "seconds": 6.76
+      "seconds": 2.63
     },
     "con_ron": {
       "status": "PASS",
-      "seconds": 5.08
+      "seconds": 2.17
     }
   },
   "palomar_parity": {
@@ -46,12 +46,13 @@
       "main_link2_qbw_continuum_and_sharp_bounds",
       "main_link3_u3_monomial_rigidity_and_d4_transition",
       "main_link4_minor_poset_and_stabilizer_geometry",
-      "main_link5_proposal_vote_soundness"
+      "main_link5_proposal_vote_soundness",
+      "main_link6_formalization_collapse_and_review_metatheory"
     ]
   },
-  "export_bytes": 11084211,
-  "export_roots": 17,
-  "export_seconds": 3.42,
+  "export_bytes": 11643938,
+  "export_roots": 20,
+  "export_seconds": 1.67,
   "negative_tamper_test": {
     "status": "PASS",
     "rejected_rc": 1,

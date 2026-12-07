@@ -10,5 +10,6 @@ import Right2SolveChain.Link2_QDeformedBottcherWenzel
 import Right2SolveChain.Link3_UnitaryOrthogonalTransition
 import Right2SolveChain.Link4_MinorPosetAndQuantumBridge
 import Right2SolveChain.Link5_GovernanceSoundness
+import Right2SolveChain.Link6_FormalizationCollapseMetatheory
 import Right2SolveChain.NonVacuity
 import Right2SolveChain.AdversarialTests

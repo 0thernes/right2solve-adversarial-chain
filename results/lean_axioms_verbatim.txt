@@ -50,13 +50,24 @@
 'Right2SolveChain.AdversarialTests.adv_link2_rank1_negative_q_sharp' depends on axioms: [propext]
 'Right2SolveChain.AdversarialTests.adv_link3_p3_strict_u3_exists' depends on axioms: [propext]
 'Right2SolveChain.AdversarialTests.adv_link5_day59_vs_day60_cliff' does not depend on any axioms
+'Right2SolveChain.Link6.record_prop_vacuum_universal' does not depend on any axioms
+'Right2SolveChain.Link6.unconstrained_model_universal_refutation' does not depend on any axioms
+'Right2SolveChain.Link6.valid_physical_model_inhabited' does not depend on any axioms
+'Right2SolveChain.Link6.holyhedron_precedence_bug_all_n' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link6.choice_hypothesis_non_enforcement' does not depend on any axioms
+'Right2SolveChain.Link6.circulant_every_row_sum_eq' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link6.circulant_every_col_sum_eq' depends on axioms: [propext, Quot.sound]
+'Right2SolveChain.Link6.review_vote_buggy_creates_split_brain' does not depend on any axioms
+'Right2SolveChain.Link6.review_vote_fixed_preserves_disjointness' depends on axioms: [propext]
 'Solution.link1_syzygy_and_codim2' depends on axioms: [propext, Quot.sound]
 'Solution.link2_qbw_complete_dichotomy' depends on axioms: [propext, Quot.sound]
 'Solution.link3_u3_rigidity_and_s4_ceiling' depends on axioms: [propext]
 'Solution.link4_minor_poset_and_quantum_bridge' depends on axioms: [propext, Quot.sound]
 'Solution.link5_governance_soundness' depends on axioms: [propext, Quot.sound]
+'Solution.link6_formalization_collapse_metatheory' depends on axioms: [propext, Quot.sound]
 'Palomar.main_link1_murakami_yano_duality_and_degeneracy' depends on axioms: [propext, Quot.sound]
 'Palomar.main_link2_qbw_continuum_and_sharp_bounds' depends on axioms: [propext, Quot.sound]
 'Palomar.main_link3_u3_monomial_rigidity_and_d4_transition' depends on axioms: [propext]
 'Palomar.main_link4_minor_poset_and_stabilizer_geometry' depends on axioms: [propext, Quot.sound]
 'Palomar.main_link5_proposal_vote_soundness' depends on axioms: [propext, Quot.sound]
+'Palomar.main_link6_formalization_collapse_and_review_metatheory' depends on axioms: [propext, Quot.sound]

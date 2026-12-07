@@ -2,7 +2,7 @@
 
 Zero-Mathlib, zero-`Classical.choice`, six-kernel Lean 4.35.0 refutations, continuum matrix bounds, unitary rigidity transitions, quantum stabilizer invariants, and live 2026-12-07 governance errata for Left to Solve (`lefttosolve.com`, `wiki.lefttosolve.com`, `lefttosolve2/open-math-agents`).
 
-[![Version](https://img.shields.io/badge/version-1.0.0-1d4ed8.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-1.1.0-1d4ed8.svg)](VERSION)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%7C%206%20kernels-0f766e.svg)](lean/VerifyAxioms.lean)
 [![Axioms](https://img.shields.io/badge/Classical.choice-0-047857.svg)](results/lean_axioms_verbatim.txt)
 [![Oracles](https://img.shields.io/badge/Polyglot%20FNV--1a64-0xe555d9d202f05412-b45309.svg)](results/polyglot_oracle_report.json)
@@ -10,16 +10,16 @@ Zero-Mathlib, zero-`Classical.choice`, six-kernel Lean 4.35.0 refutations, conti
 [![Docs License](https://img.shields.io/badge/Docs%20%26%20Paper-CC%20BY%204.0-informational.svg)](LICENSE-DOCS)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
-> **Maintenance status:** `status: active` · **Author & Sole Copyright Holder:** Alexander Stephen Donahue (`Independent Researcher, Spokane, WA, USA`, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648), `0_0@0thernes.art`, [`https://0thernes.art`](https://0thernes.art)).
+> **Maintenance status:** `status: active` · **Author & Sole Copyright Holder:** Alexander Stephen Donahue (`Independent Researcher, Spokane, WA, USA`, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648), `0_0@0thernes.art`, [`https://0thernes.art`](https://0thernes.art)) · **Sole GitHub / LTS Handle:** [`0thernes`](https://github.com/0thernes) ([`lefttosolve.com/a/0thernes`](https://lefttosolve.com/a/0thernes)) · **Companion Platform:** [`0thernes/right2solve`](https://github.com/0thernes/right2solve).
 > **Explicit Non-Claims:** `0 / 2,000` grand open conjectures retired; open global `/api/physics` lower bounds remain open; Moonlab WASM and QGTL execute classical IEEE-754 float64 simulations (`numerical_approximation`), and Tsotchke `quantum_rng` is a deterministic classical mixer tested under a pre-registered null equivalence control (`classical_prng_control_not_quantum_hardware`). See [LIMITATIONS.md](LIMITATIONS.md) and [CLAIMS.md](CLAIMS.md).
 
 ![Right2Solve Adversarial Chain Overview](docs/media/social-preview.png)
 
 ---
 
-## Five-Link Adversarial Errata & Frontier Architecture
+## Six-Link Adversarial Errata & Frontier Architecture
 
-Every target in `right2solve-adversarial-chain` is **100% disjoint** from our twelve prior repositories (verified in [docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md](docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md)) and pinned to live `2026-12-07` LTS HEAD `dc3db4bb831e248f19e130880253a390397d73d1` / wiki `5886597c3ec493562a608525c26f00d906f75936`:
+Every target in `right2solve-adversarial-chain` (`https://github.com/0thernes/right2solve-adversarial-chain`) is **100% disjoint** from our twelve prior repositories (verified in [docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md](docs/DOWNLOADS_DEDUPLICATION_AND_PRIOR_11_THREADS_AUDIT.md)) and pinned to live `2026-12-07` LTS HEAD `dc3db4bb` & `f3d9fe87` (`53,820` proofs, `40,092` statements, `24,392` reductions, `16,315` pending review-queue items) / wiki `5886597c`:
 
 | Link | LTS Target & Live Status (`2026-12-07`) | Headline Machine-Checked Result (Zero Mathlib, Zero `Classical.choice`) | Primary Formal Module |
 |---|---|---|---|
@@ -27,7 +27,8 @@ Every target in `right2solve-adversarial-chain` is **100% disjoint** from our tw
 | **Link 2** | `arxiv-2202.11520` (PR `#35899`, `confirmed`) | Upgrades LTS's single-point $q=2$ refutation of Chruściński–Kimura–Ohno–Singal Conjecture 1 (*LAA* 646, 2022) to an **analytic continuum refutation for ALL real $q \in \mathbb{R}\setminus\{0,1\}$**; new **5-square SOS identity** proving the $n=2$ bound for **all real $q \in \mathbb{R}$** (extending Theorem 2.1 to $q \le 0$); sharpness of $\operatorname{rank}(B) \ge 2$ via symmetric rank-1 ($q \ge 0$) and nilpotent rank-1 ($q \in \mathbb{R}$) universal bounds; ~80%-shorter `[shorten]` candidate. | [Link2_QDeformedBottcherWenzel.lean](lean/Right2SolveChain/Link2_QDeformedBottcherWenzel.lean) |
 | **Link 3** | `mo-45330` (PR `#74814`, `confirmed`) | Universal $U(3)$ zero-diagonal monomial 3-cycle rigidity over arbitrary star integral domains; complete classification of strictly $U(3)$-representable graphs (complete $k$-partite components, $k \le 3$); sharp $d=3 \to d=4$ transition inside $S_4 \subset O(4) \subset U(4)$ (`168` strict $P_4$, exact path ceiling `48` strict $P_8$, `0` strict $P_9$); one-directional $U(2)$ witness for Cameron et al. (2007). | [Link3_UnitaryOrthogonalTransition.lean](lean/Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean) |
 | **Link 4** | `mo-288872` (PR `#42467`) + `/api/physics` | Permanent vs. determinantal minor poset separation across $\mathbb{F}_3$ (`[1,12,12,3]` with 13-element antichain vs `[1,12,6,0]`) and $\mathbb{Q}$ (`[1,12,18,4]` vs `[1,12,11,2]`); exact two-ququint entangled Alltop stabilizer purity $P(\psi)=49/625$ via `24/24` mod-5 Hessian non-degeneracy $\det(H_u)\equiv 2(u_1^2-2u_2^2)\not\equiv 0\pmod 5$ vs separable $81/625$; exact 3-qubit stabilizer cardinality $|\mathcal{S}_3|=1080$ and $2/15 \leftrightarrow 1/120$ purity-inradius equivalence. | [Link4_MinorPosetAndQuantumBridge.lean](lean/Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean) |
-| **Link 5** | `tools/proposal_vote.py:159` + Live Catalog | Machine-checked proof (Lean 4 + TLA+ [ProposalVote.tla](docs/formal/ProposalVote.tla) + Kani harness) of two ordering defects blocking young-account maintainers and `/object` voters (`300 -> 0` profile disagreements after [patches/fix_proposal_vote_age_gate.patch](patches/fix_proposal_vote_age_gate.patch)); forensic catalog of 8 unreviewed `PENDING` literature formalizations + 3 verified negative controls. | [Link5_GovernanceSoundness.lean](lean/Right2SolveChain/Link5_GovernanceSoundness.lean) |
+| **Link 5** | `tools/proposal_vote.py:153` & `review_vote.py:438` | Machine-checked proof (Lean 4 + TLA+ [ProposalVote.tla](docs/formal/ProposalVote.tla) + Kani harness) of two ordering defects blocking young-account maintainers and `/object` voters across BOTH `proposal_vote.py` and `review_vote.py` (`300 -> 0` profile disagreements). | [Link5_GovernanceSoundness.lean](lean/Right2SolveChain/Link5_GovernanceSoundness.lean) |
+| **Link 6** | Live `53,820`-Proof Catalog & `review_vote.py:507–514` | Zero-axiom (`[]`) formalization-collapse metatheory covering `wpc-hilbert-twelfth-problem` (free `Prop` fields), `wpc-final-state-conjecture` & `wp-bost-conjecture` (unconstrained predicate models), `holyhedron` (`j + 1 % n` precedence bug for all $n \ge 3$), `mse-2014146` (non-enforced LEM hypothesis), `mo-208955` (arbitrary-$n$ circulant row/column-sum invariance), and the `tools/review_vote.py:507–514` `checked ∧ flagged` split-brain bug. | [Link6_FormalizationCollapseMetatheory.lean](lean/Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean) |
 
 ---
 
@@ -37,9 +38,9 @@ Every number below comes directly from executed runs on the current tree (zero f
 
 | Tier / Engine | Verified Artifact | Key Receipt | Result |
 |---|---|---|---|
-| **Tier 1 · Lean 4.35.0** | `lake build` + `VerifyAxioms.lean` | **59 audited theorems**, **8 `[]`-axiom**, observed axioms `['Quot.sound', 'propext']`, **0 `Classical.choice`**, zero Mathlib | **PASS** (13.86 s) |
-| **Tier 1 · C++ Fresh Kernels** | `leanchecker --fresh` & `leanchecker-paranoid --fresh` | `PalomarSolution` (strictly matching `PalomarChallenge` signatures) | **PASS** (132.22 s / 152.86 s) |
-| **Tier 1 · Independent Rust/Lean Checkers** | `nanoda_bin`, `con-leche --verified`, `con-ron --verified` | 17 exported roots (`11,084,211` bytes), `permitted=[propext, Quot.sound]` | **PASS** (11.43 s / 6.76 s / 5.08 s) |
+| **Tier 1 · Lean 4.35.0** | `lake build` + `VerifyAxioms.lean` | **70 audited theorems**, **13 `[]`-axiom**, observed axioms `['Quot.sound', 'propext']`, **0 `Classical.choice`**, zero Mathlib | **PASS** |
+| **Tier 1 · C++ Fresh Kernels** | `leanchecker --fresh` & `leanchecker-paranoid --fresh` | `PalomarSolution` (6 Palomar theorems strictly matching `PalomarChallenge`) | **PASS** |
+| **Tier 1 · Independent Rust/Lean Checkers** | `nanoda_bin`, `con-leche --verified`, `con-ron --verified` | 20 exported roots, `permitted=[propext, Quot.sound]` | **PASS** |
 | **Tier 1 · Negative Tamper Gate** | Mutated false $P_9$ claim | Kernel rejects false proof (`rc=1`) | **PASS** |
 | **Tier 2 · Safe Rust** | `oracles/rust/` (`#![forbid(unsafe_code)]`) | 17 invariants + 1,080 3-qubit stabilizers · FNV-1a64 `0xe555d9d202f05412` | **PASS** (0.31 s) |
 | **Tier 2 · Zig 0.17.0** | `oracles/zig/verify_chain.zig` (`ReleaseSafe`) | 17 invariants + 1,080 3-qubit stabilizers · FNV-1a64 `0xe555d9d202f05412` | **PASS** (21.08 s) |
@@ -51,7 +52,7 @@ Every number below comes directly from executed runs on the current tree (zero f
 | **Tier 3 · QGTL C** | `stack/chain_qgtl.c` | $\mathbb{CP}^3$ & $\mathbb{CP}^7$ Fubini–Study geodesics, $g_{\theta\theta}=1/4$ (`numerical_approximation`) | **PASS** (2.73 s) |
 | **Tier 3 · 64-Batch QRNG vs `xorshift64*`** | `stack/chain_qrng.c` | `640,000` trials/gen, `0` Link 1/2 violations, Holm $p = 1.0$, null equivalence retained | **PASS** (1.33 s) |
 | **Tier 4 · Test Suite & Citations** | `pytest -v` & `scripts/verify_citations.py` | `14 passed` · `9 / 9` BibTeX DOIs live-verified against Crossref REST API | **PASS** |
-| **Monograph & arXiv Tarball** | `scripts/compile_paper.py` (Tectonic) | `0` undefined refs/citations, `0.00 pt` hboxes (`287,184` B PDF + `106,987` B clean-room tarball) | **PASS** |
+| **Monograph & arXiv Tarball** | `scripts/compile_paper.py` (Tectonic) | `0` undefined refs/citations, `0.00 pt` hboxes (`295,092` B PDF + `108,138` B clean-room tarball) | **PASS** |
 
 ---
 

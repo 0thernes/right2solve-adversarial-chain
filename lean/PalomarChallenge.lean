@@ -14,6 +14,7 @@ open Right2SolveChain.Link2
 open Right2SolveChain.Link3
 open Right2SolveChain.Link4
 open Right2SolveChain.Link5
+open Right2SolveChain.Link6
 
 theorem main_link1_murakami_yano_duality_and_degeneracy :
     (∀ a b c d e f : Int, myDisc a b c d e f = gramDetCleared a b c d e f) ∧
@@ -64,6 +65,19 @@ theorem main_link5_proposal_vote_soundness :
           isMaintainer := true, hasMerged := false, mergedDays := 0, firstMergeDays := 0 }
       qualifiesBuggy v strict = false ∧ qualifiesSpec v strict = true) ∧
     (∀ v : VoterProfile, ∀ strict : Bool, qualifiesFixed v strict = qualifiesSpec v strict) := by
+  sorry
+
+theorem main_link6_formalization_collapse_and_review_metatheory :
+    (∀ K : Type, ∃ r : FreePropRecord K, r.isAnalyticOnDomain ∧ r.generatesAllAbelian) ∧
+    (¬ ∀ (M : UnconstrainedModel) (d : M.Data),
+        M.isGeneric d ∧ M.isAsymptoticallyFlat d ∧ M.isVacuum d →
+          ∃ s : Nat, M.evolvesTo d s) ∧
+    (∀ n : Nat, 3 ≤ n → ((n - 1) + 1 % n ≠ 0) ∧ (((n - 1) + 1) % n = 0)) ∧
+    (∀ Q : Prop, Q → ((∀ P : Prop, P ∨ ¬ P) → Q)) ∧
+    (∀ n : Nat, 0 < n → ∀ a : Nat → Nat, ∀ i : Nat,
+        sumRange n (fun j => circEntry n a i j) = sumRange n (fun j => a (j % n)) ∧
+        sumRange n (fun j => circEntry n a j i) = sumRange n (fun j => a (j % n))) ∧
+    (∀ s : CommReviewState, reviewDisjoint s → reviewDisjoint (recordFlagFixed s)) := by
   sorry
 
 end Palomar
