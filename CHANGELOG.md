@@ -8,6 +8,8 @@ Format follows Keep a Changelog and Semantic Versioning (`VERSION`).
 - **CITATION.cff.** Added `alias: "0thernes"` to the author entry (Alexander Stephen Donahue, ORCID `0009-0006-8168-9648`), matching `0thernes/right2solve`.
   `CHECKSUMS.sha256` / `MANIFEST.sha256` were already stale before this change (27 entries mismatched, from the v1.2.0 edits). They were not regenerated, so the DigiCert RFC 3161 timestamp on `MANIFEST.sha256` stays valid for the v1.1.0 snapshot it sealed.
 
+- **LTS submission drafts labeled.** Added `outreach/lts_submissions/README.md`. It records that `arxiv-2202.11520_shorten.lean` (imports `OMAStatements`, Mathlib lane, Lean 4.33.1 pin in `lts4331/`) is not built by CI and has not been run through `tools/check.sh`. Its "Ready-to-submit" header should be read as "prepared". The Lean sources are unchanged.
+
 ## [1.2.0] - 2026-12-08
 
 ### Added
