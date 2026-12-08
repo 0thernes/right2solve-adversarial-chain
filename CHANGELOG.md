@@ -14,6 +14,9 @@ Format follows Keep a Changelog and Semantic Versioning (`VERSION`).
   Local run on `lean/` (Lean 4.35.0): **106 theorems** (10 private), **0 failing**, **0 scan hits**, allowlist `{propext, Quot.sound}`. Axiom split: `[propext, Quot.sound]` 63, `[propext]` 20, `[]` 23. Results are in `results/kernel_axiom_audit.{json,tsv}`.
   The `lean-axiom-gate` job now runs this audit after the existing gate and uploads its results. The existing gate and its 70-headline check are unchanged.
 
+- **CLAIMS.md kernel table.** Appended a "Kernel Axiom Audit (every declared theorem)" section to `CLAIMS.md`, below the existing claim table, which is unchanged. It maps C1–C7 to their `Solution`/`PalomarSolution` theorems and the axioms printed by the kernel audit, with a kernel-checked flag and scope notes. C6 (PRNG control) is marked not kernel-checked.
+  `CHECKSUMS.sha256` / `MANIFEST.sha256` list `CLAIMS.md` and were already stale (27 mismatches). They were left as they are so the DigiCert timestamp is not disturbed.
+
 ## [1.2.0] - 2026-12-08
 
 ### Added
