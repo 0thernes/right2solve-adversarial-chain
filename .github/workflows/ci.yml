@@ -31,6 +31,11 @@ jobs:
           axiom-audit-root: "Right2SolveChain"
       - name: Audit Solution and PalomarSolution, scan sources, print axioms
         run: bash scripts/ci_axiom_gate.sh
+      - name: Kernel axiom audit of every declared theorem (incl. private), allowlist propext,Quot.sound
+        run: |
+          export PATH="${HOME}/.elan/bin:${PATH}"
+          python3 scripts/kernel_audit.py --allow propext,Quot.sound --out results/kernel_axiom_audit
+
       - name: Upload axiom report
         if: always()
         uses: actions/upload-artifact@v4
@@ -40,6 +45,8 @@ jobs:
           path: |
             results/lean_axioms_verbatim.txt
             results/axiom_report.json
+            results/kernel_axiom_audit.json
+            results/kernel_axiom_audit.tsv
 
   verify-matrix:
     continue-on-error: true

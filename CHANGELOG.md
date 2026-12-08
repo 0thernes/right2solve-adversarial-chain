@@ -10,6 +10,10 @@ Format follows Keep a Changelog and Semantic Versioning (`VERSION`).
 
 - **LTS submission drafts labeled.** Added `outreach/lts_submissions/README.md`. It records that `arxiv-2202.11520_shorten.lean` (imports `OMAStatements`, Mathlib lane, Lean 4.33.1 pin in `lts4331/`) is not built by CI and has not been run through `tools/check.sh`. Its "Ready-to-submit" header should be read as "prepared". The Lean sources are unchanged.
 
+- **Kernel axiom audit of every declared theorem.** Added `scripts/kernel_audit.py` and `scripts/AxiomScan.lean` (design follows the HumanLean convention, `0thernes/HumanLean`, `VerifyAxioms.lean`). The scanner reads the elaborated environment with `Lean.collectAxioms`, so it covers `private` theorems, which `#print axioms` cannot name from outside their module. It also scans proof sources for `sorry`, `admit`, `native_decide`, `implemented_by`, `extern`, and custom `axiom` declarations. Challenge stubs are excluded.
+  Local run on `lean/` (Lean 4.35.0): **106 theorems** (10 private), **0 failing**, **0 scan hits**, allowlist `{propext, Quot.sound}`. Axiom split: `[propext, Quot.sound]` 63, `[propext]` 20, `[]` 23. Results are in `results/kernel_axiom_audit.{json,tsv}`.
+  The `lean-axiom-gate` job now runs this audit after the existing gate and uploads its results. The existing gate and its 70-headline check are unchanged.
+
 ## [1.2.0] - 2026-12-08
 
 ### Added

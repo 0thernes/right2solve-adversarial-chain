@@ -1,0 +1,1206 @@
+{
+ "allow": [
+  "Quot.sound",
+  "propext"
+ ],
+ "theorem_count": 106,
+ "failing": 0,
+ "scan_hits": 0,
+ "packages": [
+  {
+   "package": "lean",
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "proof_modules": 12,
+   "stub_modules": 2,
+   "unbuilt_modules": [],
+   "scan_hits": [],
+   "theorems": [
+    {
+     "name": "Palomar.main_link1_murakami_yano_duality_and_degeneracy",
+     "module": "PalomarSolution",
+     "file": "PalomarSolution.lean",
+     "line": 20,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Palomar.main_link2_qbw_continuum_and_sharp_bounds",
+     "module": "PalomarSolution",
+     "file": "PalomarSolution.lean",
+     "line": 26,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Palomar.main_link3_u3_monomial_rigidity_and_d4_transition",
+     "module": "PalomarSolution",
+     "file": "PalomarSolution.lean",
+     "line": 41,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Palomar.main_link4_minor_poset_and_stabilizer_geometry",
+     "module": "PalomarSolution",
+     "file": "PalomarSolution.lean",
+     "line": 55,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Palomar.main_link5_proposal_vote_soundness",
+     "module": "PalomarSolution",
+     "file": "PalomarSolution.lean",
+     "line": 65,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Palomar.main_link6_formalization_collapse_and_review_metatheory",
+     "module": "PalomarSolution",
+     "file": "PalomarSolution.lean",
+     "line": 79,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.AdversarialTests.adv_link1_degenerate_infty_has_no_double_root",
+     "module": "Right2SolveChain.AdversarialTests",
+     "file": "Right2SolveChain/AdversarialTests.lean",
+     "line": 25,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.AdversarialTests.adv_link1_degenerate_zero_has_no_double_root",
+     "module": "Right2SolveChain.AdversarialTests",
+     "file": "Right2SolveChain/AdversarialTests.lean",
+     "line": 31,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.AdversarialTests.adv_link2_q0_and_q1_vanish_exactly",
+     "module": "Right2SolveChain.AdversarialTests",
+     "file": "Right2SolveChain/AdversarialTests.lean",
+     "line": 39,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.AdversarialTests.adv_link2_rank1_negative_q_sharp",
+     "module": "Right2SolveChain.AdversarialTests",
+     "file": "Right2SolveChain/AdversarialTests.lean",
+     "line": 47,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.AdversarialTests.adv_link3_p3_strict_u3_exists",
+     "module": "Right2SolveChain.AdversarialTests",
+     "file": "Right2SolveChain/AdversarialTests.lean",
+     "line": 54,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.AdversarialTests.adv_link5_day59_vs_day60_cliff",
+     "module": "Right2SolveChain.AdversarialTests",
+     "file": "Right2SolveChain/AdversarialTests.lean",
+     "line": 60,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_add",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 41,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_sub",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 43,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_neg",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 45,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_mul",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 47,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_ofNat",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 49,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_const",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 51,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.PolyExpr.eval_var",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 53,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalMon_insertVar",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 67,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalMon_merge",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 81,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.cmpMon_eq",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 96,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalNorm_insertTerm",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 123,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalNorm_add",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 161,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalNorm_neg",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 171,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalNorm_mulTerm",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 185,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalNorm_mul",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 214,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.evalNorm_norm",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 228,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.poly_eq_of_norm",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 245,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.int_sq_nonneg",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 251,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.int_sq_pos_of_ne_zero",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 258,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.int_mul_pos_of_pos",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 265,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.RatQ.eqv_refl",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 299,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Core.RatQ.eqv_symm",
+     "module": "Right2SolveChain.Core",
+     "file": "Right2SolveChain/Core.lean",
+     "line": 301,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.myC3_expand",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 135,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.myC2_expand",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 145,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.myC1_expand",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 160,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.myDisc_poly_in_a",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 175,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.gramDet_poly_in_a",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 200,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.coeff_D4_eq_G4",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 334,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.coeff_D3_eq_G3",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 347,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.coeff_D1_eq_G3",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 363,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.coeff_D2_eq_G2",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 380,
+     "visibility": "private",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.murakami_yano_universal_syzygy",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 407,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.lts_duality_transposition_witness",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 416,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.s6_orbit_classification",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 471,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.codim2_infinity_collapse",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 525,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.codim2_zero_collapse",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 540,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.nondegenerate_double_root_witness",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 554,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link1.repaired_nonzero_double_root_iff",
+     "module": "Right2SolveChain.Link1_MurakamiYanoDuality",
+     "file": "Right2SolveChain/Link1_MurakamiYanoDuality.lean",
+     "line": 585,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.matAContinuum_traceless",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 60,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_parametric_excess_identity",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 65,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.denomQBW_pos",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 93,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_continuum_exact_excess",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 112,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_continuum_refutation_all_q",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 137,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_q2_concrete_witness",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 156,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_dim2_exact_sos_identity",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 174,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_dim2_universal_bound",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 224,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.lagrange_cs3",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 249,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.lagrange_cs3_le",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 267,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_rank1_symmetric_universal_bound",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 279,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link2.qbw_rank1_nilpotent_universal_bound",
+     "module": "Right2SolveChain.Link2_QDeformedBottcherWenzel",
+     "file": "Right2SolveChain/Link2_QDeformedBottcherWenzel.lean",
+     "line": 420,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.conj_eq_zero_iff",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 70,
+     "visibility": "private",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.u3_zero_diag_monomial_rigidity",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 82,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.u3_strict_rep_forbids_p4",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 205,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.u3_complete_kpartite_classification",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 230,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.s4_p4_and_p8_realizable",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 293,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.s4DerMask_sound",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 311,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.s4_derangement_classes",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 336,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.s4_exact_path_census_and_p9_impossibility",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 347,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link3.one_way_u2_p4_witness",
+     "module": "Right2SolveChain.Link3_UnitaryOrthogonalTransition",
+     "file": "Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean",
+     "line": 361,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link4.mo288872_minor_poset_separation",
+     "module": "Right2SolveChain.Link4_MinorPosetAndQuantumBridge",
+     "file": "Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean",
+     "line": 63,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link4.mo288872_isolated_entry_13_antichain",
+     "module": "Right2SolveChain.Link4_MinorPosetAndQuantumBridge",
+     "file": "Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean",
+     "line": 77,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link4.alltop_two_ququint_hessian_nondegenerate",
+     "module": "Right2SolveChain.Link4_MinorPosetAndQuantumBridge",
+     "file": "Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean",
+     "line": 105,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link4.degenerate_variant_has_8_null_displacements",
+     "module": "Right2SolveChain.Link4_MinorPosetAndQuantumBridge",
+     "file": "Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean",
+     "line": 116,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link4.two_ququint_purity_exact_arithmetic",
+     "module": "Right2SolveChain.Link4_MinorPosetAndQuantumBridge",
+     "file": "Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean",
+     "line": 128,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link4.three_qubit_stabilizer_invariants",
+     "module": "Right2SolveChain.Link4_MinorPosetAndQuantumBridge",
+     "file": "Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean",
+     "line": 145,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link5.buggy_blocks_young_objection",
+     "module": "Right2SolveChain.Link5_GovernanceSoundness",
+     "file": "Right2SolveChain/Link5_GovernanceSoundness.lean",
+     "line": 70,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link5.buggy_blocks_young_maintainer",
+     "module": "Right2SolveChain.Link5_GovernanceSoundness",
+     "file": "Right2SolveChain/Link5_GovernanceSoundness.lean",
+     "line": 82,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link5.fixed_matches_spec",
+     "module": "Right2SolveChain.Link5_GovernanceSoundness",
+     "file": "Right2SolveChain/Link5_GovernanceSoundness.lean",
+     "line": 94,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link5.fixed_agrees_on_mature_accounts",
+     "module": "Right2SolveChain.Link5_GovernanceSoundness",
+     "file": "Right2SolveChain/Link5_GovernanceSoundness.lean",
+     "line": 113,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link5.lts_snapshot_2026_12_07_conservation",
+     "module": "Right2SolveChain.Link5_GovernanceSoundness",
+     "file": "Right2SolveChain/Link5_GovernanceSoundness.lean",
+     "line": 124,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.record_prop_vacuum_universal",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 46,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.unconstrained_model_universal_refutation",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 61,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.valid_physical_model_inhabited",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 71,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.holyhedron_precedence_bug_all_n",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 84,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.choice_hypothesis_non_enforcement",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 99,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.sumRange_congr",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 111,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.sumRange_shift_aux",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 119,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.sumRange_periodic_shift_one",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 127,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.sumRange_periodic_shift",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 133,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.sumRange_reverse",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 151,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.circulant_every_row_sum_eq",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 179,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.circulant_every_col_sum_eq",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 185,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.review_vote_buggy_creates_split_brain",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 225,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.Link6.review_vote_fixed_preserves_disjointness",
+     "module": "Right2SolveChain.Link6_FormalizationCollapseMetatheory",
+     "file": "Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean",
+     "line": 230,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.NonVacuity.link3_star_domain_nonvacuous",
+     "module": "Right2SolveChain.NonVacuity",
+     "file": "Right2SolveChain/NonVacuity.lean",
+     "line": 56,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.NonVacuity.link1_repaired_double_root_inhabited",
+     "module": "Right2SolveChain.NonVacuity",
+     "file": "Right2SolveChain/NonVacuity.lean",
+     "line": 60,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.NonVacuity.link2_continuum_witness_inhabited_at_q_half_and_neg2",
+     "module": "Right2SolveChain.NonVacuity",
+     "file": "Right2SolveChain/NonVacuity.lean",
+     "line": 65,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Right2SolveChain.NonVacuity.link5_right2solve_day1_witness",
+     "module": "Right2SolveChain.NonVacuity",
+     "file": "Right2SolveChain/NonVacuity.lean",
+     "line": 75,
+     "visibility": "public",
+     "axioms": [],
+     "ok": true
+    },
+    {
+     "name": "Solution.link1_syzygy_and_codim2",
+     "module": "Solution",
+     "file": "Solution.lean",
+     "line": 20,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Solution.link2_qbw_complete_dichotomy",
+     "module": "Solution",
+     "file": "Solution.lean",
+     "line": 28,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Solution.link3_u3_rigidity_and_s4_ceiling",
+     "module": "Solution",
+     "file": "Solution.lean",
+     "line": 40,
+     "visibility": "public",
+     "axioms": [
+      "propext"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Solution.link4_minor_poset_and_quantum_bridge",
+     "module": "Solution",
+     "file": "Solution.lean",
+     "line": 51,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Solution.link5_governance_soundness",
+     "module": "Solution",
+     "file": "Solution.lean",
+     "line": 59,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    {
+     "name": "Solution.link6_formalization_collapse_metatheory",
+     "module": "Solution",
+     "file": "Solution.lean",
+     "line": 68,
+     "visibility": "public",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    }
+   ],
+   "errors": [],
+   "decls_in_unbuilt_modules": []
+  }
+ ]
+}
