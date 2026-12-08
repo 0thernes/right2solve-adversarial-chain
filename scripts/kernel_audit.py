@@ -33,6 +33,7 @@ DECL = re.compile(r'^\s*(?:@\[[^\]]*\]\s*)*(?:public\s+)?(private\s+)?(?:protect
 AXIOM = re.compile(r'^\s*(?:public\s+|private\s+)*axiom\s+')
 NS_OPEN = re.compile(r'^\s*namespace\s+(\S+)')
 SEC_OPEN = re.compile(r'^\s*(?:noncomputable\s+)?section\b')
+MUTUAL = re.compile(r'^\s*mutual\b')
 END = re.compile(r'^\s*end\b')
 BANNED = {k: re.compile(rf'\b{k}\b') for k in ("sorry", "admit", "native_decide", "implemented_by", "extern")}
 AX_LINE = re.compile(r"^'([^']+)' (?:depends on axioms: \[(.*)\]|does not depend on any axioms)$")
@@ -93,6 +94,8 @@ def audit_pkg(pkg: Path, allow: set[str], root: Path) -> dict:
                 stack.append(NS_OPEN.match(line).group(1)); continue
             if SEC_OPEN.match(line):
                 stack.append(None); continue
+            if MUTUAL.match(line):
+                stack.append(None); continue
             if END.match(line) and stack:
                 stack.pop(); continue
             for k, rx in BANNED.items():
@@ -124,8 +127,12 @@ def audit_pkg(pkg: Path, allow: set[str], root: Path) -> dict:
     # Resolve the module roots: root libraries listed in lakefile.toml, else the top-level module of each module.
     lake = (pkg / 'lakefile.toml').read_text(encoding='utf-8')
     roots = re.findall(r'\[\[(?:lean_lib)\]\][^\[]*?name\s*=\s*"([^"]+)"', lake, re.S)
-    roots = [r for r in roots if olean_exists(pkg, r) and r not in {"Challenge", "PalomarChallenge", "VerifyAxioms"}] \
-        or sorted({m.split('.')[0] for m in built})
+    skip_roots = {"Challenge", "PalomarChallenge", "VerifyAxioms"}
+    roots = {r for r in roots if olean_exists(pkg, r) and r not in skip_roots}
+    # Also import every built proof module directly, so modules that no root library imports
+    # (e.g. AdversarialTests.lean / NonVacuity.lean that are not lean_lib targets) are in the environment.
+    roots |= {m for m in built if m.split('.')[0] not in skip_roots and m not in skip_roots}
+    roots = sorted(roots)
     nfile.write_text('\n'.join(n for (_, n, _, _, _) in names) + '\n', encoding='utf-8')
     try:
         pr = subprocess.run(['lake', 'env', 'lean', '--run', audit.name, nfile.name] + roots, cwd=pkg,

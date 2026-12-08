@@ -17,6 +17,8 @@ Format follows Keep a Changelog and Semantic Versioning (`VERSION`).
 - **CLAIMS.md kernel table.** Appended a "Kernel Axiom Audit (every declared theorem)" section to `CLAIMS.md`, below the existing claim table, which is unchanged. It maps C1–C7 to their `Solution`/`PalomarSolution` theorems and the axioms printed by the kernel audit, with a kernel-checked flag and scope notes. C6 (PRNG control) is marked not kernel-checked.
   `CHECKSUMS.sha256` / `MANIFEST.sha256` list `CLAIMS.md` and were already stale (27 mismatches). They were left as they are so the DigiCert timestamp is not disturbed.
 
+- **Kernel audit fix.** `scripts/kernel_audit.py` now imports every built proof module directly, not only the `lean_lib` roots. Modules that no root library imports (for example `AdversarialTests.lean` or `NonVacuity.lean` that are not library targets) were previously reported as missing. It also tracks `mutual ... end` blocks, so theorems after a `mutual` block keep their namespace. Re-run on `lean/`: 106 theorems, 0 failing, 0 scan hits (unchanged).
+
 ## [1.2.0] - 2026-12-08
 
 ### Added
