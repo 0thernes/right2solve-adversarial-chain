@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,10 +50,25 @@ def main() -> None:
         assert "0thernes LLC" not in text, f"Forbidden legal string '0thernes LLC' found in {name}"
     assert "Alexander Stephen Donahue" in readme, "README missing author name"
 
+    headline = subprocess_headline()
     print(
         f"README/AXIOM/ORACLE SYNC PASS: {thm_count} theorems ({zero_ax_count} zero-axiom, 0 Classical.choice), "
-        f"6/6 Lean kernels PASS, polyglot digest {digest} parity verified."
+        f"6/6 stored Lean kernel receipt PASS, polyglot digest {digest} parity verified. {headline}"
     )
+
+
+def subprocess_headline() -> str:
+    import subprocess
+    proc = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "headline_numbers.py")],
+        cwd=str(ROOT),
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+    )
+    if proc.returncode != 0:
+        raise SystemExit(proc.stdout)
+    return proc.stdout.strip()
 
 
 if __name__ == "__main__":

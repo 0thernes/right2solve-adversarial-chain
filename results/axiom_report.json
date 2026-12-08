@@ -1,0 +1,460 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "zero_mathlib": true,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "classical_choice_count": 0,
+  "lake_build": {
+    "status": "PASS",
+    "seconds": 6.26
+  },
+  "audited_theorems": 70,
+  "zero_axiom_theorems": 13,
+  "observed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "theorems": [
+    {
+      "theorem": "Right2SolveChain.Core.poly_eq_of_norm",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Core.int_sq_nonneg",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Core.int_sq_pos_of_ne_zero",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.murakami_yano_universal_syzygy",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.lts_duality_transposition_witness",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.s6_orbit_classification",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.codim2_infinity_collapse",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.codim2_zero_collapse",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.nondegenerate_double_root_witness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link1.repaired_nonzero_double_root_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.matAContinuum_traceless",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_parametric_excess_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.denomQBW_pos",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_continuum_exact_excess",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_continuum_refutation_all_q",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_q2_concrete_witness",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_dim2_exact_sos_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_dim2_universal_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_rank1_symmetric_universal_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link2.qbw_rank1_nilpotent_universal_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.u3_zero_diag_monomial_rigidity",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.u3_strict_rep_forbids_p4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.u3_complete_kpartite_classification",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.s4_p4_and_p8_realizable",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.s4DerMask_sound",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.s4_derangement_classes",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.s4_exact_path_census_and_p9_impossibility",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link3.one_way_u2_p4_witness",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link4.mo288872_minor_poset_separation",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link4.mo288872_isolated_entry_13_antichain",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link4.alltop_two_ququint_hessian_nondegenerate",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link4.degenerate_variant_has_8_null_displacements",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link4.two_ququint_purity_exact_arithmetic",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link4.three_qubit_stabilizer_invariants",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link5.buggy_blocks_young_objection",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link5.buggy_blocks_young_maintainer",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link5.fixed_matches_spec",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link5.fixed_agrees_on_mature_accounts",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link5.lts_snapshot_2026_12_07_conservation",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.NonVacuity.link3_star_domain_nonvacuous",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.NonVacuity.link1_repaired_double_root_inhabited",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.NonVacuity.link2_continuum_witness_inhabited_at_q_half_and_neg2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.NonVacuity.link5_right2solve_day1_witness",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.AdversarialTests.adv_link1_degenerate_infty_has_no_double_root",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.AdversarialTests.adv_link1_degenerate_zero_has_no_double_root",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.AdversarialTests.adv_link2_q0_and_q1_vanish_exactly",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.AdversarialTests.adv_link2_rank1_negative_q_sharp",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.AdversarialTests.adv_link3_p3_strict_u3_exists",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.AdversarialTests.adv_link5_day59_vs_day60_cliff",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.record_prop_vacuum_universal",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.unconstrained_model_universal_refutation",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.valid_physical_model_inhabited",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.holyhedron_precedence_bug_all_n",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.choice_hypothesis_non_enforcement",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.circulant_every_row_sum_eq",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.circulant_every_col_sum_eq",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.review_vote_buggy_creates_split_brain",
+      "axioms": []
+    },
+    {
+      "theorem": "Right2SolveChain.Link6.review_vote_fixed_preserves_disjointness",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Solution.link1_syzygy_and_codim2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Solution.link2_qbw_complete_dichotomy",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Solution.link3_u3_rigidity_and_s4_ceiling",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Solution.link4_minor_poset_and_quantum_bridge",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Solution.link5_governance_soundness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Solution.link6_formalization_collapse_metatheory",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Palomar.main_link1_murakami_yano_duality_and_degeneracy",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Palomar.main_link2_qbw_continuum_and_sharp_bounds",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Palomar.main_link3_u3_monomial_rigidity_and_d4_transition",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "Palomar.main_link4_minor_poset_and_stabilizer_geometry",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Palomar.main_link5_proposal_vote_soundness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Palomar.main_link6_formalization_collapse_and_review_metatheory",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "verify_axioms_seconds": 0.24,
+  "leanchecker": {
+    "status": "PASS",
+    "seconds": 50.88
+  },
+  "status": "PASS"
+}

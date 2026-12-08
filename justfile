@@ -10,6 +10,13 @@ default:
 lean:
   python scripts/verify_lean_six_kernels.py
 
+axioms:
+  python scripts/audit_axioms.py
+
+refutations:
+  python scripts/build_refutation_catalog.py
+  python scripts/headline_numbers.py
+
 oracles:
   python scripts/run_polyglot_oracles.py
 

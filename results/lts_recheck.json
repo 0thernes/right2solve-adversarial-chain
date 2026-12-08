@@ -1,0 +1,23 @@
+{
+  "repo": "lefttosolve2/open-math-agents",
+  "commit": "a88cb2ed2c11a8486f985c6999cbbbd1bc364e9c",
+  "commit_date": "2026-12-08T00:22:53+00:00",
+  "formal_conjectures_commit_in_catalog_note": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_pin_cited_by_wpc_hilbert_statement": "leanprover/lean4:v4.33.1",
+  "status": "PASS",
+  "errors": [],
+  "markers": {
+    "mo-326021": "disproof_on_main",
+    "arxiv-2202.11520": "disproof_on_main",
+    "mo-45330": "disproof_on_main",
+    "mo-288872": "disproof_on_main",
+    "wpc-hilbert-twelfth-problem": "vacuous_solution_on_main",
+    "wpc-final-state-conjecture": "disproof_on_main",
+    "wp-bost-conjecture": "disproof_on_main",
+    "wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron": "disproof_on_main_statement_unfixed",
+    "mse-2014146": "solution_on_main",
+    "mo-208955": "solution_on_main",
+    "tools/proposal_vote.py": "unfixed_on_main",
+    "tools/review_vote.py": "unfixed_on_main"
+  }
+}

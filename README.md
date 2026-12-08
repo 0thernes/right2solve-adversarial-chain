@@ -2,7 +2,7 @@
 
 Zero-Mathlib, zero-`Classical.choice`, six-kernel Lean 4.35.0 refutations, continuum matrix bounds, unitary rigidity transitions, quantum stabilizer invariants, and live 2026-12-07 governance errata for Left to Solve (`lefttosolve.com`, `wiki.lefttosolve.com`, `lefttosolve2/open-math-agents`).
 
-[![Version](https://img.shields.io/badge/version-1.1.0-1d4ed8.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-1.2.0-1d4ed8.svg)](VERSION)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%7C%206%20kernels-0f766e.svg)](lean/VerifyAxioms.lean)
 [![Axioms](https://img.shields.io/badge/Classical.choice-0-047857.svg)](results/lean_axioms_verbatim.txt)
 [![Oracles](https://img.shields.io/badge/Polyglot%20FNV--1a64-0xe555d9d202f05412-b45309.svg)](results/polyglot_oracle_report.json)
@@ -28,13 +28,26 @@ Every target in `right2solve-adversarial-chain` (`https://github.com/0thernes/ri
 | **Link 3** | `mo-45330` (PR `#74814`, `confirmed`) | Universal $U(3)$ zero-diagonal monomial 3-cycle rigidity over arbitrary star integral domains; complete classification of strictly $U(3)$-representable graphs (complete $k$-partite components, $k \le 3$); sharp $d=3 \to d=4$ transition inside $S_4 \subset O(4) \subset U(4)$ (`168` strict $P_4$, exact path ceiling `48` strict $P_8$, `0` strict $P_9$); one-directional $U(2)$ witness for Cameron et al. (2007). | [Link3_UnitaryOrthogonalTransition.lean](lean/Right2SolveChain/Link3_UnitaryOrthogonalTransition.lean) |
 | **Link 4** | `mo-288872` (PR `#42467`) + `/api/physics` | Permanent vs. determinantal minor poset separation across $\mathbb{F}_3$ (`[1,12,12,3]` with 13-element antichain vs `[1,12,6,0]`) and $\mathbb{Q}$ (`[1,12,18,4]` vs `[1,12,11,2]`); exact two-ququint entangled Alltop stabilizer purity $P(\psi)=49/625$ via `24/24` mod-5 Hessian non-degeneracy $\det(H_u)\equiv 2(u_1^2-2u_2^2)\not\equiv 0\pmod 5$ vs separable $81/625$; exact 3-qubit stabilizer cardinality $|\mathcal{S}_3|=1080$ and $2/15 \leftrightarrow 1/120$ purity-inradius equivalence. | [Link4_MinorPosetAndQuantumBridge.lean](lean/Right2SolveChain/Link4_MinorPosetAndQuantumBridge.lean) |
 | **Link 5** | `tools/proposal_vote.py:153` & `review_vote.py:438` | Machine-checked proof (Lean 4 + TLA+ [ProposalVote.tla](docs/formal/ProposalVote.tla) + Kani harness) of two ordering defects blocking young-account maintainers and `/object` voters across BOTH `proposal_vote.py` and `review_vote.py` (`300 -> 0` profile disagreements). | [Link5_GovernanceSoundness.lean](lean/Right2SolveChain/Link5_GovernanceSoundness.lean) |
-| **Link 6** | Live `53,820`-Proof Catalog & `review_vote.py:507–514` | Zero-axiom (`[]`) formalization-collapse metatheory covering `wpc-hilbert-twelfth-problem` (free `Prop` fields), `wpc-final-state-conjecture` & `wp-bost-conjecture` (unconstrained predicate models), `holyhedron` (`j + 1 % n` precedence bug for all $n \ge 3$), `mse-2014146` (non-enforced LEM hypothesis), `mo-208955` (arbitrary-$n$ circulant row/column-sum invariance), and the `tools/review_vote.py:507–514` `checked ∧ flagged` split-brain bug. | [Link6_FormalizationCollapseMetatheory.lean](lean/Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean) |
+| **Link 6** | Statement encodings and `tools/review_vote.py` | Local metatheorems for a free-`Prop` record, a `Nat`-valued evolution copy, the parse of `j + 1 % n`, the trivial implication `Q → (LEM → Q)`, circulant row and column sums, and a checked-and-flagged state. Which of these negate the current LTS declaration is recorded in [REFUTATIONS.md](REFUTATIONS.md). | [Link6_FormalizationCollapseMetatheory.lean](lean/Right2SolveChain/Link6_FormalizationCollapseMetatheory.lean) |
 
 ---
 
-## Executed Verification Receipts (Current Tree)
+## Headline numbers
 
-Every number below comes directly from executed runs on the current tree (zero fabricated outputs, Rules R5–R6):
+<!-- HEADLINE:BEGIN -->
+
+These phrases are checked by `python scripts/headline_numbers.py` against `results/axiom_report.json` (from `python scripts/audit_axioms.py`) and `refutations.json` (from `python scripts/build_refutation_catalog.py`).
+
+- Lean 4.35.0: **70 audited theorems**, **13 with no axioms**, **13 `[]`-axiom**, observed axioms `Quot.sound, propext`, Classical.choice count 0.
+- **16 refutation rows**: counterexample 6, degenerate_witness 2, statement_drift 6, vacuous_hypothesis 2.
+- Upstream status at `a88cb2ed2c11a8486f985c6999cbbbd1bc364e9c`: disproof_on_main 10, solution_on_main 2, unfixed_on_main 3, vacuous_solution_on_main 1.
+- LTS-ready 0. exact upstream negations 0. The 4.33.1 lane is [lts4331/STATUS.md](lts4331/STATUS.md). No proof file there imports an LTS statement module.
+
+<!-- HEADLINE:END -->
+
+The table below is a stored receipt from the 2026-12-07 run. `scripts/headline_numbers.py` does not re-execute those oracles or the four external kernels. `results/six_kernel_report.json` is that receipt.
+
+## Executed Verification Receipts (Stored 2026-12-07 Run)
 
 | Tier / Engine | Verified Artifact | Key Receipt | Result |
 |---|---|---|---|
@@ -82,7 +95,8 @@ just reproduce
 
 Individual one-word commands are exposed via [justfile](justfile):
 
-- `just lean` — Build Lean 4.35.0 library (`lake build`), audit all 59 theorem axioms (`VerifyAxioms.lean`), run `leanchecker --fresh`, `leanchecker-paranoid --fresh`, `leanexport`, `nanoda_bin`, `con-leche --verified`, `con-ron --verified`, and execute the live negative tamper check.
+- `just axioms` — Build the Lean 4.35.0 library, print every headline theorem's axioms, and fail if any axiom lies outside `{propext, Quot.sound}`.
+- `just lean` — The stored six-kernel driver (`scripts/verify_lean_six_kernels.py`). It needs the external checkers named in that script. `scripts/audit_axioms.py` is the check that runs on a toolchain with `lake` and bundled `leanchecker`.
 - `just oracles` — Compile and run Safe Rust, Zig, ISO C11 + x86-64 NASM Assembly, C++20 `constexpr`, Eshkol native AD, and Python exact reference oracles and enforce bit-for-bit FNV-1a64 digest parity (`0xe555d9d202f05412`).
 - `just quantum` — Execute Tier 3 Moonlab WASM, QGTL C Fubini–Study geometry, and pre-registered 64-batch QRNG vs `xorshift64*` paired control.
 - `just test` — Run all falsifiable, negative, Hypothesis property, metamorphic, governance-patch, and mutation-kill tests (`tests/`).

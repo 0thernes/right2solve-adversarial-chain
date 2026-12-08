@@ -1,9 +1,9 @@
 {
   "title": "right2solve-adversarial-chain: Zero-Mathlib Six-Kernel Formal Refutations, Continuum Bounds, and Live Governance Errata for Left to Solve",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "upload_type": "software",
-  "publication_date": "2026-12-07",
-  "description": "Zero-overlap, five-link formal mathematics and forensic errata suite targeting lefttosolve.com, wiki.lefttosolve.com, and github.com/lefttosolve2/open-math-agents (snapshot 2026-12-07). Verified across six independent Lean 4.35.0 kernels with zero Mathlib and zero Classical.choice, cross-checked by Safe Rust, Zig, ISO C11, x86-64 NASM Assembly, C++20, Eshkol AD, Moonlab WASM, QGTL C, and Python oracles.",
+  "publication_date": "2026-12-08",
+  "description": "Six-link formal refutations and positive theorems for Left to Solve, in Lean 4.35.0 with zero Mathlib. Headline axioms are printed by scripts/audit_axioms.py. The refutation catalog (refutations.json) records kind, LTS id, commit, and file, and marks the Lean 4.33.1 check.sh lane. Rechecked against lefttosolve2/open-math-agents a88cb2ed on 2026-12-08.",
   "creators": [
     {
       "name": "Donahue, Alexander Stephen",

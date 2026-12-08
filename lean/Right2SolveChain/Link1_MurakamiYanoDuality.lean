@@ -79,8 +79,12 @@ def gramDetCleared (a b c d e f : Int) : Int :=
                  + sb * sc * se * sf * b * c * e * f * sq (a * d))
   tId + t2 + t22 + t3 + t4
 
-/-- Cleared integer determinant of the LTS/MO-326021 vertex-star matrix (`abcfed`),
-    obtained by transposing `c <-> f` in `gramDetCleared`. -/
+/-- Cleared integer determinant of the swapped labeling `abcfed`, obtained by
+    exchanging `c` with `f` in `gramDetCleared`.
+    This is not `OMA.S_mo_326021.gram`. The statement on main
+    (`statements/mo-326021.lean`, rechecked `a88cb2ed`) is a Mathlib matrix of
+    `gramEntry` values, and `proofs/mo-326021.lean` is already a disproof of that
+    `main` at `(1,1,1,-1,2,2)`. -/
 def gramDetClearedLTS (a b c d e f : Int) : Int :=
   gramDetCleared a b f d e c
 

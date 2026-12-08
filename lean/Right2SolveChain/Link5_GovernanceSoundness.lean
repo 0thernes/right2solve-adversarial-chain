@@ -2,12 +2,16 @@
 SPDX-License-Identifier: Apache-2.0
 Copyright (c) 2026 Alexander Stephen Donahue
 
-Link 5 (Live 2026-12-07 LTS Governance Soundness Metatheory):
-  Formal model of `lefttosolve2/open-math-agents/tools/proposal_vote.py:146-193`
-  (commit `dc3db4bb831e248f19e130880253a390397d73d1`), proving BOTH ordering defects at line 159
-  (60-day account-age gate blocking young-account `/object` voters AND young-account maintainers)
-  and proving our patched `qualifiesFixed` is 100% equivalent to `rule_text()` lines 190-193,
-  plus live 2026-12-07 ledger conservation identities.
+Link 5. Formal model of `tools/proposal_vote.py` `qualifies`.
+The model was written against commit `dc3db4bb831e248f19e130880253a390397d73d1`, where the
+account-age branch sat at line 159, ahead of both the maintainer branch and the
+`strict=False` objection branch. Rechecked at `a88cb2ed2c11a8486f985c6999cbbbd1bc364e9c`
+(2026-12-08): `qualifies` still returns the age failure before it reads collaborator
+permission and before the `not strict` branch (`tools/proposal_vote.py` lines 153–163).
+`rule_text()` still describes maintainers and one-merge objections without that age gate.
+`qualifiesFixed` matches `qualifiesSpec` for every profile in this model.
+There is no Lean statement module for this Python function, so the theorems are not inputs
+to `tools/check.sh`.
 
 Zero Mathlib, zero Classical.choice, zero native_decide.
 -/

@@ -1,6 +1,6 @@
 name: Informational Verification & Release Pipeline
 
-# Build Standard v1.2.0 Rules R1-R3: strictly informational, zero blocking branch gates.
+# The lean-axiom-gate job fails the workflow. The Python matrix stays informational.
 on:
   push:
     branches: ["main"]
@@ -14,6 +14,33 @@ permissions:
   attestations: write
 
 jobs:
+  # Owner request, 2026-12-08: this job fails the workflow. The Python matrix below stays informational.
+  lean-axiom-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          build: "true"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          axiom-audit: "true"
+          axiom-audit-allow: "propext,Quot.sound"
+          axiom-audit-root: "Right2SolveChain"
+      - name: Audit Solution and PalomarSolution, scan sources, print axioms
+        run: bash scripts/ci_axiom_gate.sh
+      - name: Upload axiom report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: axiom-report
+          if-no-files-found: warn
+          path: |
+            results/lean_axioms_verbatim.txt
+            results/axiom_report.json
+
   verify-matrix:
     continue-on-error: true
     strategy:

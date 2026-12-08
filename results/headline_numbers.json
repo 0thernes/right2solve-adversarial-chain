@@ -1,0 +1,38 @@
+{
+  "phrases": [
+    "70 audited theorems",
+    "13 with no axioms",
+    "observed axioms `Quot.sound, propext`",
+    "Classical.choice count 0",
+    "16 refutation rows",
+    "counterexample 6, degenerate_witness 2, statement_drift 6, vacuous_hypothesis 2",
+    "disproof_on_main 10, solution_on_main 2, unfixed_on_main 3, vacuous_solution_on_main 1",
+    "LTS-ready 0",
+    "exact upstream negations 0",
+    "a88cb2ed2c11a8486f985c6999cbbbd1bc364e9c"
+  ],
+  "audited_theorems": 70,
+  "zero_axiom_theorems": 13,
+  "observed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "classical_choice_count": 0,
+  "refutation_rows": 16,
+  "by_kind": {
+    "counterexample": 6,
+    "degenerate_witness": 2,
+    "statement_drift": 6,
+    "vacuous_hypothesis": 2
+  },
+  "by_upstream_status": {
+    "disproof_on_main": 10,
+    "solution_on_main": 2,
+    "unfixed_on_main": 3,
+    "vacuous_solution_on_main": 1
+  },
+  "lts_ready": 0,
+  "negates_exact_upstream_type": 0,
+  "lts_commit": "a88cb2ed2c11a8486f985c6999cbbbd1bc364e9c",
+  "leanchecker": "PASS"
+}

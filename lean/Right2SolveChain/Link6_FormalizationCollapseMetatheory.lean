@@ -5,24 +5,30 @@ Copyright (c) 2026 Alexander Stephen Donahue
 Link 6: Formalization-Collapse Metatheory & `tools/review_vote.py:507-514` Soundness
 (Zero Mathlib, Zero `Classical.choice`, strictly `[]`/`[propext, Quot.sound]` axioms).
 
-Mechanizes the live 2026-12-07 full-catalog audit findings across `lefttosolve2/open-math-agents`
-(HEAD `f3d9fe87`, 53,820 proofs / 16,315 review-queue entries):
-  1. Record-Field Prop Vacuum (`wpc-hilbert-twelfth-problem` PR #171287): free `Prop` fields in
-     existential structures are universally inhabited by `True.intro`.
-  2. Unconstrained Model Refutation (`wpc-final-state-conjecture` PR #204181,
-     `wp-bost-conjecture` PR #203976): universal quantification over unconstrained predicate
-     records is unconditionally refutable by `evolvesTo := fun _ _ => False` even when valid
-     physical models exist.
-  3. Operator-Precedence Collapse (`wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron`
-     PR #182329): for every `n >= 3`, `j + 1 % n != i` diverges from `(j + 1) % n != i` at
-     `(i, j) = (0, n - 1)`.
-  4. Choice-Hypothesis Non-Enforcement (`mse-2014146`): adding `(forall P, P \/ ~P) -> Q` never
-     prevents classical proofs of `Q`.
-  5. General-Dimension Circulant Row/Column-Sum Invariance (`mo-208955` PR #41052): for every
-     `n >= 1` and nonnegative vector `a`, every row sum and column sum of `RowCirculant a` equals
-     `sum a`, making `||RowCirculant a||_2 = sum a` an elementary Schur-test / Davis (1979) corollary.
-  6. `tools/review_vote.py:507-514` Split-Brain Bug: `community_review.json` allows recording
-     `flagged` without clearing `checked`, whereas the fixed transition preserves disjointness.
+Local metatheorems. They are not `¬ (type_of% @OMA.S_<id>.main)` and they do not import
+LTS statement modules. The 2026-12-08 recheck of `lefttosolve2/open-math-agents` at
+`a88cb2ed2c11a8486f985c6999cbbbd1bc364e9c` is recorded in `refutations.json`.
+  1. `wpc-hilbert-twelfth-problem`: a record with free `Prop` fields is inhabited by `True`.
+     The statement on main is still that shape, and `proofs/wpc-hilbert-twelfth-problem.lean`
+     is the inhabitant `⟨⟨fun z => z, True, True⟩, True.intro, True.intro⟩`.
+  2. `wpc-final-state-conjecture`: this file refutes a local copy whose evolution returns `Nat`.
+     The statement on main uses `FinalState`. Its disproof is the unconstrained
+     `evolvesTo := fun _ _ => False` model in `proofs/wpc-final-state-conjecture.lean`.
+     This file does not prove `¬ OMA.S_wp_bost_conjecture.main`. That disproof is a separate
+     two-point model already in `proofs/wp-bost-conjecture.lean`.
+  3. Holyhedron precedence: for every `n ≥ 3`, `j + 1 % n` and `(j + 1) % n` differ at
+     `j = n - 1`. The statement on main still contains the unparenthesized clause
+     `j + 1 % n`. `proofs/wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron.lean`
+     is a disproof of that formalization. This theorem is only the parse fact.
+  4. `mse-2014146`: `Q → ((∀ P, P ∨ ¬P) → Q)` does not mention Euclidean domains. The file
+     `proofs/mse-2014146.lean` on main is a solution that uses the excluded-middle hypothesis
+     in the Euclidean argument. This theorem is not a disproof of that statement.
+  5. `mo-208955`: every row sum and every column sum of the local circulant equals `∑ a`.
+     That is not the operator-norm claim `‖RowCirculant a‖ = ∑ a`, and it is not a disproof.
+     `proofs/mo-208955.lean` on main is a solution of the norm statement.
+  6. `tools/review_vote.py`: `apply_finding` still writes `flagged` or `known` without removing
+     `checked` (rechecked at `a88cb2ed`, function `apply_finding`). The fixed transition in
+     this file clears `inChecked`.
 -/
 import Right2SolveChain.Core
 

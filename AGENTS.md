@@ -1,10 +1,10 @@
 # AGENTS.md — Canonical Agent Instructions (`right2solve-adversarial-chain`)
 
 ## Purpose
-`right2solve-adversarial-chain` (`v1.1.0`, `https://github.com/0thernes/right2solve-adversarial-chain`) is a zero-overlap, six-link adversarial formal-errata, disproof, continuum-refutation, and live-catalog soundness verification repository targeting `lefttosolve.com`, `wiki.lefttosolve.com`, and `github.com/lefttosolve2/open-math-agents` (live snapshots pinned `2026-12-07`, HEAD `dc3db4bb` & `f3d9fe87`, wiki commit `5886597c`).
+`right2solve-adversarial-chain` (`v1.2.0`, `https://github.com/0thernes/right2solve-adversarial-chain`) is a zero-overlap, six-link formal refutation and positive-theorem repository targeting `lefttosolve.com`, `wiki.lefttosolve.com`, and `github.com/lefttosolve2/open-math-agents` (snapshot `2026-12-07`; rechecked `2026-12-08` at `a88cb2ed`).
 
 ## Build Standard v1.2.0 Hard Rules (`R1`–`R8`)
-- **R1–R3:** Zero commit/push friction. Commit straight to `main`. No branch protection, no commit/tag GPG signing requirement, no git hooks, no blocking CI gates; CI is strictly informational.
+- **R1–R3:** Zero commit/push friction. Commit straight to `main`. No branch protection, no commit/tag GPG signing requirement, no git hooks. The Python matrix in `.github/workflows/ci.yml` is informational. The `lean-axiom-gate` job fails on `sorry`, `admit`, `native_decide`, or an axiom outside `{propext, Quot.sound}` (owner instruction, 2026-12-08).
 - **R4:** No Dependabot/Renovate, no PR templates, no Copilot instructions, no CodeRabbit, no FUNDING files.
 - **R5–R6:** Never fabricate metrics, counts, citations, axiom outputs, hashes, or test passes. Every reported figure must come from an executed command on the current tree.
 - **R7:** Classify every audit finding as strictly one of: `bug`, `error`, `issue`, `problem`, `concern`, `dilemma`, `conflict`, `gap`, `hole`, `blindspot`.
