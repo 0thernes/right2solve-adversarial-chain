@@ -5,6 +5,8 @@ Format follows Keep a Changelog and Semantic Versioning (`VERSION`).
 
 ## [Unreleased]
 
+- **Root integrity re-seal.** `CHECKSUMS.sha256` / `MANIFEST.sha256` were regenerated with `scripts/generate_checksums.py` over all tracked files except the four seal files, the same file set rule as the v1.1.0 seal. 27 stale entries were refreshed and the 21 files added in v1.2.0 and later are now listed (173 entries, was 152). `MANIFEST.sha256.tsq` / `MANIFEST.sha256.tsr` were refreshed with a new DigiCert RFC 3161 timestamp obtained through the relay `https://rfc3161.ai.moda/digicert`, because `timestamp.digicert.com` did not answer from the sealing machine. The v1.1.0 timestamp stays in git history at `e524563`.
+
 - **CITATION.cff.** Added `alias: "0thernes"` to the author entry (Alexander Stephen Donahue, ORCID `0009-0006-8168-9648`), matching `0thernes/right2solve`.
   `CHECKSUMS.sha256` / `MANIFEST.sha256` were already stale before this change (27 entries mismatched, from the v1.2.0 edits). They were not regenerated, so the DigiCert RFC 3161 timestamp on `MANIFEST.sha256` stays valid for the v1.1.0 snapshot it sealed.
 
